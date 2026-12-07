@@ -108,4 +108,39 @@
 | **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
 | **All-Degree $\mathrm{UKP}_2$ (Phase 1) + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
+---
+
+## Round 36 (Single-Agent `gemini-4-neon-xhigh` — Wall A Strike: Sharp Slicing, Zooming $\Delta_1$-Cones, Wild Cartier `(O2)` $D_t$-Proof, & Discovery of Minimal $\Pi_2$ Axiom `(A5)_D^{\mathrm{ord}}`)
+
+- **Date:** 2026-12-07
+- **Agent:** `r36-wall-a-surface-drop` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R36_WALL_A_SURFACE_SLICING_AND_ZOOM_DROP.md` + `lab/lab_r36_wall_a_surface_slicing_and_zoom_drop.py` (`1,897` lines, `68` defs, `146` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r36_wall_a_surface_slicing_and_zoom_drop.py` $\implies$ **`LAB_R36_WALL_A_SURFACE_SLICING_AND_ZOOM_DROP_PASS s1=3 s2=4 s3=3 s4=3 total=13`** (`EXIT = 0`, `1.40s`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 56/56` (`BAD = []`)**.
+
+### Headline Breakthroughs (9 Proved Theorems + 4 Hostile Self-Catches `SC-1..SC-4`)
+1. **Thrust 1 (`Thms 1.1–1.4`, Sharp Slicing & Zooming $\Delta_1$-Cone Smooth-Pointlessness):**
+   - `Thm 1.1`: Shaves a full factor of 2 off curve slicing ($\tau_{\mathrm{slice}}(g; j, k) = 2\mu_{\mathrm{fib}}(g) - \min(\mu_j, \mu_k)$, giving $\tau_{\mathrm{slice}}(X_i) = \mu$ on all $D$ non-minimizing coordinates); kills `W13-WildAS` in **1 line** via nonlinear slice $g = X_1 X_2 - 1$ ($\delta_g = 2\gamma + 1 > 2\gamma = \tau_{\mathrm{slice}}$).
+   - `Thms 1.2–1.4`: Proves center-independence of $G(\rho)$, catches `SC-1` (true slicing margin $\mu - S_i$ is invariant at $G = 2\rho$), and proves under **pure `(A1)` alone** that on EVERY positive weight ray $\mathbf{c} + \lambda \mathbf{w} \in \prod S_j^-$, the $\Delta_1$-coarsened quasihomogeneous cone $\{H_{m_*}^{(\Delta_1; \mathbf{w}, \mathbf{c})} = 0\}$ has **zero smooth $\mathbb{F}_p((t))$-points** (`SC-2` locks $t$-term retention) — yielding **1-shot pure-`(A1)` knockouts of `W17`** (even & odd $\omega_2$) and **peeled `W18-EllPhi`**!
+2. **Thrust 2 (`Thms 2.1–2.3`, $(m=2, s=1)$ Polar Elimination & Complete Wild $p$-Torsion `(O2)` Resolution):**
+   - `Thm 2.1` & `Thm 2.2`: Factor-of-2 sharpening of `R35 Thm B1` AND **100% elimination of the polar/critical $Z = 0$ caveat** via nonzero $u_1 \in \mathcal{O}_{K^*} \setminus \{0\}$ with $v(u_1) > \gamma_1$.
+   - `Thm 2.3` (`SC-3` self-catch!): Proves `R34 Thm 2.4(3)`'s $X^{p\omega_1} + t X^{2p\omega_1}$ **IS absorbed** into $\Gamma_{M_1^{\mathrm{alg}}}$ via nonlinear $W^p - s W - s = 0$ (all $p \ge 2$) as are all $\frac{p}{p-1}$-gapped tails; conversely proves via canonical $p$-basis derivation $D_t$ + norm-1 continuity of $\zeta\frac{d}{d\zeta}$ on $K^*(\zeta)^h$ that rank-3 $s = X^{p\omega_2} + t X^{p\omega_2 + \omega_1}$ has **ZERO $p$-torsion** in $\Gamma_{M_1^{\mathrm{alg}}}/\Gamma_{M_1}$ and isolates genuine $(m=2, s=1)$ `(O2)` strictly to accumulating Cartier tails below $\frac{p}{p-1}\eta$.
+3. **Thrust 3 (`Thm 3.1` & `Thm 3.2`, Exact Pure-$T_{\mathrm{imp}}$ 6-Condition Core & Discovery of Universal $\Pi_2$ Axiom `(A5)_D^{\mathrm{ord}}`):**
+   - `Thm 3.1`: Pinches pure-$T_{\mathrm{imp}}$ Wall A to a sharp 6-condition single-ball-locked below-critical core (`W30-CoupledE`/`W30-CurvedAniso`).
+   - **`Thm 3.2` (GAME-CHANGING ARCHITECTURAL DISCOVERY — `(A5)_D^{\mathrm{ord}}` / `(D-ORD-t^k)`):** Dropping regularity, flatness, and nonstandard moduli yields a $\Pi_2$ projective refutation schema $t^{k_q} D_q(\mathbf{x}) \equiv \sum_{a + |\mathbf{I}| = k_q + 1} t^a C_{q, a, \mathbf{I}} \mathbf{x}^{\mathbf{I}} \pmod{I(\mathcal{Y})}$ ($D_q(\mathbf{0}) \in \mathcal{O}^\times$ at every $q \in \mathcal{Y}_s(\mathbb{F}_p)$) that:
+     - Is **unconditionally sound in arbitrary rank for BOTH cofinal AND non-cofinal `(A1)`-extensions** (immune to `Thm S6(2)` mult-$p$ awakening; needs ZERO `(R4)`!);
+     - Is **pointwise complete over $\mathbb{F}_p((t))$** unconditionally at $D = 2$ (Cossart–Piltant, $k_q = 1$) and `[Conditional on RoS]` for all $D \ge 3$;
+     - **Uniformly collapses ALL THREE `Thm S6` surface bosses** (`W13-Empty` $\Theta(\gamma)$ blowups $\to$ deg-2 `k = 1`, `7/7` $\mathbb{P}^2(\mathbb{F}_2)$; genuine 2D `W30-AnisoEmpty` $\to$ `k \in {2, 4}`, `52/52` $\mathbb{P}^2(\mathbb{F}_3) \times \mathbb{P}^1(\mathbb{F}_3)$; $\Theta(\log_2 \beta)$ AS tower $S_N^{\mathrm{guard}} \to$ existential $w_{\mathrm{ultra}}^{(N)}$ + `Thm S1` automatic `(D-ORD-t^1)` sealing `SC-4`).
+
+### Strict Anti-Creep Odds Ledger (Wave 36)
+
+| Target | W0 | R32 | R33 | R34 | R35 | **R36 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `77%` | `78%` | `79%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `89%` | `90%` | `91%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) pending independent Round 37 audit of R36 AND testing whether `(A5)_2^{\mathrm{ord}}` admits uniform computable complexity bounds $(M_0, B, K)$ on the remaining 6-condition Wall A core (`W30-CoupledE` / `W30-CurvedAniso` / general $D = 2$ surfaces)!)*
+
+
 

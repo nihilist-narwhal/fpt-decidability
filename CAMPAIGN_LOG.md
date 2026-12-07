@@ -42,3 +42,34 @@
    - **Strike 1 (Roquette–ZR Sub-Abhyankar Kill):** Attack `G1`'s exact sole remaining valuative walls across ALL $n, d, p$: **`(O1)` Wild Defect** and **`(O2)` Infinite $p$-Torsion Key-Poly Towers** (and link directly to `G3`'s Period-2 $D_X = p$ self-similar tower!).
    - **Strike 2 (Unified All-$n$ Wild + Curved-Tame Handoff):** Wire `G4`'s `Obs MC-DegRaise-Curved` ($d < p \to d' > p$) directly into `G5`'s arbitrary-degree Kronecker–Schwarz–Zippel $T = t^p$ / $n$-D Helly wild engine!
    - **Formal Harvest:** Once `G1/G3/G4/G5` seal, harvest R32 (`M1–M4`) + R33 (`G1–G6`) into permanent monographs in `phase2_ukp3/` & `notes/` and bank into `README.md`.
+
+---
+
+## Round 34 (Single-Agent `gemini-4-neon-xhigh` Grand Strike — Sub-Abhyankar `(O1)` Wild Defect & `(O2)` Torsion Assault)
+
+- **Date:** 2026-12-07
+- **Agent:** `r34-zr-defect-killer` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R34_ZR_SUBABHYANKAR_O1_O2_ASSAULT.md` + `lab/lab_r34_zr_subabhyankar_o1_o2_assault.py` (`1,997` lines, `66` defs, `118` assertions)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r34_zr_subabhyankar_o1_o2_assault.py` $\implies$ **`LAB_R34_ZR_SUBABHYANKAR_O1_O2_ASSAULT_PASS s1=4 s2=4 s3=3 s4=3 total=14`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 18/18` (`BAD = []`)**. *(Pending independent `xhigh` Phase-B hostile audit in Round 35.)*
+
+### Headline Breakthroughs (`[Proved here]` — Pending Independent Referee Audit)
+1. **Sharp Outcome A vs. Outcome B Resolution (`Thms 2.2(1) & 2.3(1)`):**
+   - **Pure `(A1)` alone (without `(A2)`): STRICT OUTCOME B** — genuine `(O1)` wild-defect phantom valuations exist in $\mathcal{X}_t(\mathcal{O}_{K_0}^2)$ (Kuhlmann 2001 + rank-2 AS defect).
+   - **Full $T_{\mathrm{imp}} = \text{(A1)–(A5)}$ (and every $K^* \equiv \mathbb{F}_p((t))$): 100% 2-VAR OUTCOME A** — `T17-AllDeg-UKP2` + `Theorem K-Hull` + `G1 Thm 1.3` kills **ALL** $n = 2$ phantoms across **ALL $d \ge 1, p \ge 2$**, yielding $\Phi^{\mathcal{O}}_{T_{\mathrm{imp}}}(2, d, p) < \infty$! *(R35 referee MUST rigorously audit `K-Hull` $\models \text{(A1)–(A4)}$ compatibility with `T17-AllDeg-UKP2`!)*
+2. **`Thm 1.1` (`G1 Thm 2.1` Audit & 3 Real Gap Patches):** Patched **Gap 1A** (rank-1 higher-rank quotient cone via lex functionals $\phi_1 + \varepsilon\phi_2 + \dots$), **Gap 1D** (reducible standard étale $h(T)$ localization unit cofactor $s(\mathbf{z}, T) \in \mathcal{O}_M[T]$), and **Gap 1E** (explicit inseparable defectlessness $e((M^h)^{1/p}/M^h) = p^{n+1}$).
+3. **`Thm 1.2` (`ABHYANKAR-CODIM1-PROJECTION-KILL`) & `Cor 1.3` (`2VAR-DOUBLE-IMMEDIATE-EQUIV` + 10-Line `ALL-TAME-2VAR-KILL`):** Kills **EVERY** phantom valuation $w \in \mathcal{X}_t(\mathcal{O}_{K^*}^n)$ having ANY Abhyankar $(n-1)$-projection across **ALL $n \ge 2, d \ge 1, p \ge 2$** inside pure `(A1)+(A2)` (zero separability/monicity assumption!). At $n = 2$, gives an instant 10-line proof of $\Phi^{\mathcal{O}}_{(A1)+(A2)}(2, \min(\deg_X, \deg_Y) < p, p) < \infty$.
+4. **`Thm 2.1` (`RANK-1-ALL-N-KILL` & `STANDARD-JACOBIAN-IMMEDIATE-KILL`):** Kills 100% of Rank-1 phantoms across ALL $n, d, p$, and kills EVERY $\Delta_1$-smooth plane curve of ANY degree $d \ge 1$ and ANY prime $p \ge 2$ in arbitrary rank!
+5. **`Thm 2.2(2–3)` & `Thm 2.4` (`CUT-LOCKING`, `JACOBIAN-CUT-DOMINATION`, `TAME-O2-CATCH` & `TAME-O2-ABSORPTION`):** `(A2)` forces exact affine cut-locking $a S_\alpha = b S_\beta + c$ ($\Delta(S_\alpha) = \Delta(S_\beta)$) and $2 v(\partial_{X_k} F(\mathbf{a}^*)) > \mathcal{S}_\Psi$; caught a real omission in `G1 Thm 2.2(4)` (infinite tame $\ell = 2 \neq p = 3$ torsion exists in $\mathcal{X}_t(\mathcal{O}_{K^*}^3)$!) and proved ALL defectless tame torsion is absorbed via Hensel $N$-th roots, isolating true `(O2)` strictly as Cartier-obstructed wild $p$-torsion.
+6. **`Thm 3.1` (`G3-PERIOD2-ONE-SHIFT-COLLAPSE` — COMPLETE DEMOLITION OF `G3` `W1-Obs-3`):** Proved `G3`'s unbounded Period-2 $D_X = p$ tower ($\alpha_k = (2^{k+1} + (-1)^k)/3 \to \infty$) is NEITHER `(O1)` nor `(O2)`: ONE degree-1 shift $\widetilde{Q} = Q_2 - s_0(c_{\mathrm{even}} P + (-1 + c_{\mathrm{odd}}) Y)$ collapses it for ALL odd $p \ge 3$ and arbitrary nonstandard rank to a **2-switch, 3-leaf, ZERO-`C2`, ZERO-basepoint Formal-Rank-2 Zero-Krull certificate** (collapsing verbatim `G3 Check 2C` from `deg 171 -> deg 1`!).
+
+### Strict Anti-Creep Odds Ledger (Wave 34)
+
+| Target | W0 | R30 | R31 | R32 | R33 | **R34 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `72%` | `75%` | `77%` | `78%` | **`79%` (`+1%`)** | **`91%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `83%` | `86%` | `89%` | `90%` | **`91%` (`+1%`)** | **`91%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ (Phase 1)** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held to `+1%` pending independent hostile referee verification of R34's `Thms 1.1–3.2` — especially `Thm 2.3(1)` `K-Hull` + `T17-AllDeg-UKP2` compatibility — in Round 35!)*
+

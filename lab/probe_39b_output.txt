@@ -1,0 +1,47 @@
+
+##############################################################################
+# PROBE 39B — FULL Th(F_p((t)),t): MIXED tr.deg=2 rr=1 & (H,v_s) SHOWDOWN
+##############################################################################
+
+==============================================================================
+PART [39B-1]: THM. 39C.1(a) (A39A-3) — MIXED tr.deg=2, rr=1 REGIME I
+==============================================================================
+    [RegI-p2] p=2: K_pi defectless base + immediate wild fiber (A39A-3 M_1^* shift 0->1), ORIG == 0 mod t^130!
+    [RegI-p3] p=3: K_pi defectless base + immediate wild fiber (A39A-3 M_1^* shift 0->2), ORIG == 0 mod t^130!
+    [RegI-p5] p=5: K_pi defectless base + immediate wild fiber (A39A-3 M_1^* shift 0->4), ORIG == 0 mod t^130!
+  [PASS 39B-1] Thm. 39C.1(a) & A39A-3 (mixed tr.deg=2, rr=1 Regime I pi-first closure) verified!
+
+==============================================================================
+PART [39B-2]: THMS. 39C.1(b)/39C.2 (TRAP 39-3) — Z[1/p] & pi-FIRST VS x-FIRST
+==============================================================================
+    [Sep-p2 ] p=2: Z[1/p] tower exact; x-first k^h(x_Liouv)^h has deg-2 insep defect (u_1^p=x-P_1); pi-first ORIG == 0 mod t^130!
+    [Sep-p3 ] p=3: Z[1/p] tower exact; x-first k^h(x_Liouv)^h has deg-3 insep defect (u_1^p=x-P_1); pi-first ORIG == 0 mod t^130!
+    [Sep-p5 ] p=5: Z[1/p] tower exact; x-first k^h(x_Liouv)^h has deg-5 insep defect (u_1^p=x-P_1); pi-first ORIG == 0 mod t^130!
+  [PASS 39B-2] Thms. 39C.1(b) & 39C.2 (Regime II Z[1/p] & pi-first vs. x-first separation) verified!
+
+==============================================================================
+PART [39B-3]: THM. 39D.1 PART I (A39A-5) — 6 ADVERSARIAL (H,w)/(H,v_s) TESTS
+==============================================================================
+    [Adv-p2 ] p=2: A39A-5 F_1 (2,2k)<(3,0), F_2 (p,pk+1)<(2p,1), (H,v_s) F_4 & F_6 (root-free) max=1!
+    [Adv-p3 ] p=3: A39A-5 F_1 (2,2k)<(3,0), F_2 (p,pk+1)<(2p,1), (H,v_s) F_4 & F_6 (root-free) max=1!
+    [Adv-p5 ] p=5: A39A-5 F_1 (2,2k)<(3,0), F_2 (p,pk+1)<(2p,1), (H,v_s) F_4 & F_6 (root-free) max=1!
+    [Adv-3x ] p=3: 3-term F_3 global max=(7,1)>(6,0) at (s,s) & accumulating F_5 max=26/27 attained!
+  [PASS 39B-3] Thm. 39D.1 Part I & A39A-5 (all 6 adversarial (H,w)/(H,v_s) Ext_2 tests) verified!
+
+==============================================================================
+PART [39B-4]: THM. 39D.1 PART II — SPHERICAL COMPLETENESS & p-BASIS EXT_2
+==============================================================================
+    [Sph-p2 ] p=2: p-basis split exact (v_s=p*min_i), unbounded v_t=-50 blocked on non-unit alpha_1 (max v_s=0)!
+    [Sph-p3 ] p=3: p-basis split exact (v_s=p*min_i), unbounded v_t=-50 blocked on non-unit alpha_1 (max v_s=0)!
+    [Sph-p5 ] p=5: p-basis split exact (v_s=p*min_i), unbounded v_t=-50 blocked on non-unit alpha_1 (max v_s=0)!
+  [PASS 39B-4] Thm. 39D.1 Part II (spherical completeness & p-basis Ext_2 audit on (H, v_s)) verified!
+
+==============================================================================
+PART [39B-5]: THM. 39D.2 — CLASS-V MULTI-TAIL & WITT-W_2 TRANSFER H -> K_0
+==============================================================================
+    [ClsV-p2] p=2: two-tail (m=3, d_w=5) & W_2 tail (d_w2=3) smooth inf-point -> ORIG K_0 == 0 mod t^120!
+    [ClsV-p3] p=3: two-tail (m=2, d_w=4) & W_2 tail (d_w2=7) smooth inf-point -> ORIG K_0 == 0 mod t^120!
+    [ClsV-p5] p=5: two-tail (m=2, d_w=6) & W_2 tail (d_w2=21) smooth inf-point -> ORIG K_0 == 0 mod t^120!
+  [PASS 39B-5] Thm. 39D.2 (Class-V coupled multi-tail & Witt-W_2 transfer H -> V^{sm}(K_0)) verified!
+
+ALL 5 SUITES IN PROBE 39B PASSED (100% ZERO-FLOAT, ZERO-MOD, ORIGINAL EQUATIONS VERIFIED)!

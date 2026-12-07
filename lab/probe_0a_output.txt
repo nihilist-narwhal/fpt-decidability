@@ -1,0 +1,428 @@
+==============================================================================
+PROBE 0A — EXACT HAAR-MEASURE DECAY LAB OVER F_p((t))
+==============================================================================
+
+[1] Verifying Artin-Schreier Psi_m characterization against explicit solver + GF(p) linear algebra...
+  PASS p=2, M=6, N=8: checked all 128 negative/const patterns (+ nonzero pos terms); exact solvable = 8 = 2^3 (100% match with GF(2) linear system & explicit y)
+  PASS p=3, M=4, N=6: checked all 243 negative/const patterns (+ nonzero pos terms); exact solvable = 3 = 3^1 (100% match with GF(3) linear system & explicit y)
+  PASS p=5, M=3, N=5: checked all 625 negative/const patterns (+ nonzero pos terms); exact solvable = 1 = 5^0 (100% match with GF(5) linear system & explicit y)
+
+[2] Cross-checking brute-force enumeration vs plain DFS vs nonsingular-shortcut DFS...
+  PASS t^-6 W (p=2)                        : mu=1/16         (DFS nodes: plain=58, fast=2)
+  PASS t^-7 W^3 (p=2)                      : mu=5/32         (DFS nodes: plain=152, fast=152)
+  PASS t^-8 (W^3+W^2) (p=2)                : mu=7/64         (DFS nodes: plain=292, fast=232)
+  PASS t^-7 (W^3+tW) (p=2)                 : mu=1/32         (DFS nodes: plain=60, fast=60)
+  PASS t^-6 (W^2+W)/(1+W+W^2) (p=2)        : mu=1/16         (DFS nodes: plain=58, fast=2)
+  PASS t^-7 W^2/(1+tW) (p=2)               : mu=1/16         (DFS nodes: plain=60, fast=60)
+  PASS t^-5 (W^3+W^2) (p=3)                : mu=4/81         (DFS nodes: plain=165, fast=132)
+  PASS t^-4 (W^2+2tW)/(1+tW) (p=3)         : mu=2/81         (DFS nodes: plain=51, fast=51)
+  PASS t^-3 (W^3+2W) (p=5)                 : mu=1/625        (DFS nodes: plain=20, fast=5)
+
+[3] Sanity Checks over F_2((t)):
+  t^-1 W                : mu = 1/4
+  t^-1 W + 1            : mu = 1/4
+  t^-1 W + t^-1         : mu = 1/4
+  t^-1 W + t^-1 + 1     : mu = 1/4
+  Exact partition verified: sum mu = 1, covered 4/4 cosets.
+  t^-1 W^3 on tF_2[[t]]: mu = 1; on 1+tF_2[[t]]: mu = 0; on F_2[[t]]: mu = 1/2
+  [Auditor N=1 trap check] locked t^-1 W^2 on tF_2[[t]]: mu=1; locked t^-1(W^2-W)^2 (deg 4!): mu=1; locked t^-1(W^2-W)^3 (deg 6): mu=1; locked t^-1(W^5-W)^2 (p=5, deg 10): mu=1!
+
+[4] Linear Family f(W) = t^{-M}(a W + b) (a != 0 mod t):
+  Exact formula verified: mu(t^{-M}(aW + b)) = p^{-(M - floor(M/p) + 1)}
+  p=2 (limit rate 1-1/2 = 1/2): M=1:p^-2, M=2:p^-2, M=3:p^-3, M=4:p^-3, M=5:p^-4, M=6:p^-4, M=7:p^-5, M=8:p^-5 ...
+  p=3 (limit rate 1-1/3 = 2/3): M=1:p^-2, M=2:p^-3, M=3:p^-3, M=4:p^-4, M=5:p^-5, M=6:p^-5, M=7:p^-6, M=8:p^-7 ...
+  p=5 (limit rate 1-1/5 = 4/5): M=1:p^-2, M=2:p^-3, M=3:p^-4, M=4:p^-5, M=5:p^-5, M=6:p^-6, M=7:p^-7, M=8:p^-8 ...
+
+[5] Monomials f(W) = t^{-M} W^d (d = 2..7, p = 2, 3, 5):
+  Cross-check PASSED 100%: exact_monomial_haar == exact DFS for all p in {2,3,5}, d in 2..7!
+
+  --- p = 2: t^{-M} W^d (exact mu and rate -log_p(mu)/M) ---
+  d  | locked?   | M=5  (rate) | M=6  (rate) | M=10 (rate) | M=11 (rate) | M=12 (rate) | M=15 (rate)
+  --------------------------------------------------------------------------------------------------
+  2  | p∤M only  |    0.600000 |    0.500000 |    0.400000 |    0.545455 |    0.333333 |    0.533333
+  3  | all M     |    0.335614 |    0.446345 |    0.354057 |    0.321870 |    0.378381 |    0.369371
+  4  | p∤M only  |    0.400000 |    0.333333 |    0.300000 |    0.272727 |    0.250000 |    0.266667
+  5  | all M     |    0.400000 |    0.305012 |    0.291254 |    0.257280 |    0.220204 |    0.260836
+  6  | p∤M only  |    0.200000 |    0.333333 |    0.167807 |    0.181818 |    0.223173 |    0.200000
+  7  | all M     |    0.200000 |    0.152090 |    0.195561 |    0.166370 |    0.164803 |    0.194169
+  Exact asymptotic rates at M=60 (p|M if p|60) and M=61 (p∤M):
+    d=2: M=60 rate=0.266667 (1/d=0.500000); M=61 (locked) rate=0.508197
+    d=3: M=60 rate=0.340258 (1/d=0.333333); M=61 (locked) rate=0.334680
+    d=4: M=60 rate=0.150000 (1/d=0.250000); M=61 (locked) rate=0.262295
+    d=5: M=60 rate=0.215008 (1/d=0.200000); M=61 (locked) rate=0.209957
+    d=6: M=60 rate=0.173836 (1/d=0.166667); M=61 (locked) rate=0.180328
+    d=7: M=60 rate=0.147082 (1/d=0.142857); M=61 (locked) rate=0.147163
+
+  --- p = 3: t^{-M} W^d (exact mu and rate -log_p(mu)/M) ---
+  d  | locked?   | M=4  (rate) | M=6  (rate) | M=9  (rate) | M=10 (rate) | M=12 (rate) | M=15 (rate)
+  --------------------------------------------------------------------------------------------------
+  2  | all M     |    0.750000 |    0.636224 |    0.529309 |    0.581734 |    0.563649 |    0.516441
+  3  | p∤M only  |    0.500000 |    0.500000 |    0.333333 |    0.400000 |    0.333333 |    0.333333
+  4  | all M     |    0.500000 |    0.329633 |    0.332504 |    0.297780 |    0.333126 |    0.262313
+  5  | all M     |    0.250000 |    0.329633 |    0.221945 |    0.300000 |    0.249931 |    0.266648
+  6  | p∤M only  |    0.250000 |    0.333333 |    0.201927 |    0.200000 |    0.250000 |    0.187823
+  7  | all M     |    0.250000 |    0.165423 |    0.221945 |    0.193496 |    0.166644 |    0.199994
+  Exact asymptotic rates at M=60 (p|M if p|60) and M=61 (p∤M):
+    d=2: M=60 rate=0.512302 (1/d=0.500000); M=61 (locked) rate=0.503904
+    d=3: M=60 rate=0.250000 (1/d=0.333333); M=61 (locked) rate=0.344262
+    d=4: M=60 rate=0.266625 (1/d=0.250000); M=61 (locked) rate=0.262172
+    d=5: M=60 rate=0.216662 (1/d=0.200000); M=61 (locked) rate=0.212751
+    d=6: M=60 rate=0.179110 (1/d=0.166667); M=61 (locked) rate=0.180328
+    d=7: M=60 rate=0.150000 (1/d=0.142857); M=61 (locked) rate=0.147536
+
+  --- p = 5: t^{-M} W^d (exact mu and rate -log_p(mu)/M) ---
+  d  | locked?   | M=4  (rate) | M=5  (rate) | M=10 (rate) | M=11 (rate) | M=15 (rate) | M=16 (rate)
+  --------------------------------------------------------------------------------------------------
+  2  | all M     |    0.750000 |    0.596086 |    0.599604 |    0.543675 |    0.532018 |    0.562252
+  3  | all M     |    0.500000 |    0.399207 |    0.399984 |    0.363276 |    0.400000 |    0.374990
+  4  | all M     |    0.500000 |    0.399207 |    0.299997 |    0.272727 |    0.266667 |    0.312500
+  5  | p∤M only  |    0.250000 |    0.400000 |    0.300000 |    0.272727 |    0.266667 |    0.250000
+  6  | all M     |    0.250000 |    0.199841 |    0.199999 |    0.181746 |    0.200000 |    0.187500
+  7  | all M     |    0.250000 |    0.199841 |    0.199999 |    0.181818 |    0.200000 |    0.187500
+  Exact asymptotic rates at M=60 (p|M if p|60) and M=61 (p∤M):
+    d=2: M=60 rate=0.516600 (1/d=0.500000); M=61 (locked) rate=0.507873
+    d=3: M=60 rate=0.350000 (1/d=0.333333); M=61 (locked) rate=0.344260
+    d=4: M=60 rate=0.266667 (1/d=0.250000); M=61 (locked) rate=0.262230
+    d=5: M=60 rate=0.183333 (1/d=0.200000); M=61 (locked) rate=0.213115
+    d=6: M=60 rate=0.183333 (1/d=0.166667); M=61 (locked) rate=0.180328
+    d=7: M=60 rate=0.150000 (1/d=0.142857); M=61 (locked) rate=0.147528
+
+[6] Nonlinear, Purely Inseparable, Near-wp, & Rational Families:
+
+  Family: t^-M (W^3 + W^2) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  3/8 |       0.471679 |         12
+    4 |   True |                 7/16 |       0.298161 |         32
+    5 |   True |                 3/16 |       0.483007 |         28
+    6 |   True |                 3/32 |       0.569173 |         56
+    7 |   True |                 3/32 |       0.487862 |         60
+    8 |   True |                 7/64 |       0.399081 |        232
+    9 |   True |                 3/64 |       0.490560 |        124
+   10 |   True |                7/128 |       0.419265 |        616
+   12 |   True |               15/256 |       0.341092 |       2024
+   14 |   True |                7/512 |       0.442332 |       2920
+   15 |   True |                3/512 |       0.494336 |       1020
+   16 |   True |              31/1024 |       0.315363 |      13928
+   17 |   True |               3/1024 |       0.495002 |       2044
+   18 |   True |              15/2048 |       0.394062 |      26216
+
+  Family: t^-M (W^3 + t W) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/8 |       1.000000 |         12
+    4 |   True |                 3/16 |       0.603759 |         24
+    5 |   True |                 1/16 |       0.800000 |         28
+    6 |   True |                 3/32 |       0.569173 |         56
+    7 |   True |                 1/32 |       0.714286 |         60
+    8 |   True |                 3/64 |       0.551880 |        120
+    9 |   True |                 1/64 |       0.666667 |        124
+   10 |   True |                3/128 |       0.541504 |        248
+   12 |   True |                3/256 |       0.534586 |        504
+   14 |   True |                3/512 |       0.529646 |       1016
+   15 |   True |                1/512 |       0.600000 |       1020
+   16 |   True |               3/1024 |       0.525940 |       2040
+   17 |   True |               1/1024 |       0.588235 |       2044
+   18 |   True |               3/2048 |       0.523058 |       4088
+
+  Family: t^-M (W^5 + W^3 + W) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/8 |       1.000000 |          2
+    4 |   True |                  1/8 |       0.750000 |          2
+    5 |   True |                 1/16 |       0.800000 |          2
+    6 |   True |                 1/16 |       0.666667 |          2
+    8 |   True |                 1/32 |       0.625000 |          2
+   10 |   True |                 1/64 |       0.600000 |          2
+   12 |   True |                1/128 |       0.583333 |          2
+   15 |   True |                1/512 |       0.600000 |          2
+   16 |   True |                1/512 |       0.562500 |          2
+   20 |   True |               1/2048 |       0.550000 |          2
+
+  Family: t^-M (W^5 + W^3) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/2 |       0.333333 |         26
+    4 |   True |                  3/8 |       0.353759 |         54
+    5 |   True |                 7/16 |       0.238529 |         82
+    6 |   True |                 3/16 |       0.402506 |        126
+    8 |   True |                  1/4 |       0.250000 |        462
+    9 |   True |                 7/64 |       0.354738 |        530
+   10 |   True |                  1/8 |       0.300000 |       1230
+   12 |   True |                 1/16 |       0.333333 |       3662
+   13 |   True |               13/256 |       0.330735 |       3474
+   14 |   True |                7/128 |       0.299475 |       7630
+   15 |   True |               13/512 |       0.353304 |       8594
+   16 |   True |                9/256 |       0.301880 |      25806
+
+  Family: t^-M W^2 (p=2, odd M locked) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                  1/2 |       1.000000 |          4
+    3 |   True |                  1/4 |       0.666667 |         12
+    5 |   True |                  1/8 |       0.600000 |         28
+    7 |   True |                 1/16 |       0.571429 |         60
+    9 |   True |                 1/32 |       0.555556 |        124
+   11 |   True |                 1/64 |       0.545455 |        252
+   13 |   True |                1/128 |       0.538462 |        508
+   15 |   True |                1/256 |       0.533333 |       1020
+   17 |   True |                1/512 |       0.529412 |       2044
+   19 |   True |               1/1024 |       0.526316 |       4092
+
+  Family: t^-M (W^2 + W)^2 = t^-M (W^4 + W^2) [F_2-vanishing + P'=0!] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                    1 |       0.000000 |          6
+    2 |  False |                  1/2 |       0.500000 |         14
+    3 |   True |                  1/2 |       0.333333 |         22
+    4 |  False |                  1/4 |       0.500000 |         46
+    5 |   True |                  1/4 |       0.400000 |         54
+    7 |   True |                  1/8 |       0.428571 |        118
+    9 |   True |                 1/16 |       0.444444 |        246
+   11 |   True |                 1/32 |       0.454545 |        502
+   13 |   True |                 1/64 |       0.461538 |       1014
+   15 |   True |                1/128 |       0.466667 |       2038
+   17 |   True |                1/256 |       0.470588 |       4086
+
+  Family: t^-M (W^2 + W)^4 = t^-M (W^8 + W^4) [mu=1 for M=1,3!!] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                    1 |       0.000000 |          6
+    3 |   True |                    1 |       0.000000 |         30
+    5 |   True |                  1/2 |       0.200000 |         94
+    7 |   True |                  1/2 |       0.142857 |        286
+    9 |   True |                  1/4 |       0.222222 |        798
+   11 |   True |                  1/4 |       0.181818 |       2334
+   13 |   True |                  1/8 |       0.230769 |       6430
+   15 |   True |                  1/8 |       0.200000 |      18718
+
+  Family: t^-M (W^2 + W) [all-F_2 roots, simple] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                  1/2 |       1.000000 |          2
+    2 |   True |                  1/4 |       1.000000 |          2
+    3 |   True |                  1/4 |       0.666667 |          2
+    4 |   True |                  1/8 |       0.750000 |          2
+    5 |   True |                  1/8 |       0.600000 |          2
+    8 |   True |                 1/32 |       0.625000 |          2
+   10 |   True |                 1/64 |       0.600000 |          2
+   15 |   True |                1/256 |       0.533333 |          2
+   20 |   True |               1/2048 |       0.550000 |          2
+
+  Family: t^-M (W^3 + W + 1) [irreducible over F_2] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                    0 |    +inf (mu=0) |          2
+    2 |   True |                  1/8 |       1.500000 |          4
+    3 |   True |                    0 |    +inf (mu=0) |          2
+    4 |   True |                 1/16 |       1.000000 |         16
+    5 |   True |                    0 |    +inf (mu=0) |          2
+    6 |   True |                 3/32 |       0.569173 |         56
+    8 |   True |                 3/64 |       0.551880 |        168
+   10 |   True |                1/128 |       0.700000 |         40
+   15 |   True |                    0 |    +inf (mu=0) |          2
+   16 |   True |               7/1024 |       0.449540 |       9832
+
+  Family: t^-M W^2 + t^-1 W (p=2, odd M locked vs even M unlocked) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/4 |       0.666667 |         12
+    4 |  False |                  1/4 |       0.500000 |         46
+    5 |   True |                  1/8 |       0.600000 |         28
+    6 |  False |                  1/8 |       0.500000 |        110
+    7 |   True |                 1/16 |       0.571429 |         60
+    8 |  False |                  1/8 |       0.375000 |        446
+    9 |   True |                 1/32 |       0.555556 |        124
+   10 |  False |                 1/16 |       0.400000 |        958
+   11 |   True |                 1/64 |       0.545455 |        252
+   12 |  False |                 1/16 |       0.333333 |       3838
+   13 |   True |                1/128 |       0.538462 |        508
+   14 |  False |                 1/32 |       0.357143 |       7934
+   15 |   True |                1/256 |       0.533333 |       1020
+
+  Family: t^-(2k+1) W^2 + t^-k W (near-wp locked, M=2k+1) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/4 |       0.666667 |         12
+    5 |   True |                  1/8 |       0.600000 |         28
+    7 |   True |                 1/16 |       0.571429 |         60
+    9 |   True |                 1/32 |       0.555556 |        124
+   11 |   True |                 1/64 |       0.545455 |        252
+   13 |   True |                1/128 |       0.538462 |        508
+   15 |   True |                1/256 |       0.533333 |       1020
+   17 |   True |                1/512 |       0.529412 |       2044
+
+  Family: t^-M W^3 + t^-1 W (p=3, 3∤M locked vs 3|M unlocked) (p=3)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    2 |   True |                  1/9 |       1.000000 |         15
+    3 |  False |                  1/9 |       0.666667 |         66
+    4 |   True |                  1/9 |       0.500000 |         69
+    5 |   True |                  1/9 |       0.400000 |        150
+    6 |  False |                 1/27 |       0.500000 |        849
+    7 |   True |                 1/27 |       0.428571 |        636
+    8 |   True |                 1/27 |       0.375000 |       1365
+    9 |  False |                 1/27 |       0.333333 |      22962
+   10 |   True |                 1/81 |       0.400000 |       5739
+   11 |   True |                 1/81 |       0.363636 |      12300
+
+  Family: t^-M (W^3 - W)^2 (p=3, all-F_3 double roots) (p=3)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                    1 |       0.000000 |         12
+    2 |   True |                  1/3 |       0.500000 |         39
+    3 |   True |                  1/3 |       0.333333 |         66
+    4 |   True |                  1/9 |       0.500000 |        147
+    5 |   True |                11/81 |       0.363468 |        390
+    6 |   True |                 1/27 |       0.500000 |        471
+    7 |   True |               11/243 |       0.402477 |       1200
+    8 |   True |               11/729 |       0.477168 |       2091
+    9 |   True |               11/729 |       0.424149 |       3630
+   10 |   True |              11/2187 |       0.481734 |       6303
+
+  Family: t^-M (W^3 + W^2) (p=3) (p=3)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    2 |   True |                 4/27 |       0.869070 |         15
+    3 |   True |                11/81 |       0.605781 |         24
+    4 |   True |                 4/81 |       0.684535 |         51
+    5 |   True |                 4/81 |       0.547628 |        132
+    6 |   True |               11/729 |       0.636224 |        159
+    7 |   True |                4/243 |       0.534020 |        402
+    8 |   True |                4/729 |       0.592268 |        699
+    9 |   True |              35/6561 |       0.529309 |       1212
+   10 |   True |               4/2187 |       0.573814 |       2103
+   11 |   True |               4/2187 |       0.521649 |       4344
+
+  Family: t^-M (W^5 - W) (p=5) (p=5)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                  1/5 |       1.000000 |          5
+    2 |   True |                 1/25 |       1.000000 |          5
+    3 |   True |                1/125 |       1.000000 |          5
+    4 |   True |                1/625 |       1.000000 |          5
+    5 |   True |               1/3125 |       1.000000 |          5
+    6 |   True |               1/3125 |       0.833333 |          5
+    7 |   True |              1/15625 |       0.857143 |          5
+    8 |   True |              1/78125 |       0.875000 |          5
+    9 |   True |             1/390625 |       0.888889 |          5
+   10 |   True |            1/1953125 |       0.900000 |          5
+
+  Family: t^-M W^5 (p=5, 5∤M locked) (p=5)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                  1/5 |       1.000000 |         10
+    2 |   True |                  1/5 |       0.500000 |         35
+    3 |   True |                  1/5 |       0.333333 |        160
+    4 |   True |                  1/5 |       0.250000 |        785
+    6 |   True |                 1/25 |       0.333333 |       7035
+    7 |   True |                 1/25 |       0.285714 |      22660
+    8 |   True |                 1/25 |       0.250000 |     100785
+    9 |   True |                 1/25 |       0.222222 |     491410
+   11 |   True |                1/125 |       0.272727 |    4397660
+
+  Family: t^-M W^2 / (1 + t W) (p=2) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/4 |       0.666667 |         12
+    4 |  False |                  1/8 |       0.750000 |         26
+    5 |   True |                  1/8 |       0.600000 |         28
+    6 |  False |                 3/16 |       0.402506 |        114
+    7 |   True |                 1/16 |       0.571429 |         60
+    8 |  False |                 3/32 |       0.426880 |        306
+    9 |   True |                 1/32 |       0.555556 |        124
+   10 |  False |                 3/64 |       0.441504 |       1010
+   11 |   True |                 1/64 |       0.545455 |        252
+   12 |  False |                3/128 |       0.451253 |       1458
+   13 |   True |                1/128 |       0.538462 |        508
+   15 |   True |                1/256 |       0.533333 |       1020
+
+  Family: t^-M W^3 / (1 + t W) (p=2) (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    3 |   True |                  1/4 |       0.666667 |         16
+    4 |   True |                 5/16 |       0.419518 |         24
+    5 |   True |                 5/16 |       0.335614 |         56
+    6 |   True |                 5/32 |       0.446345 |         72
+    7 |   True |                 5/32 |       0.382582 |        152
+    8 |   True |                11/64 |       0.317571 |        232
+    9 |   True |                 5/64 |       0.408675 |        408
+   10 |   True |               11/128 |       0.354057 |        616
+   11 |   True |               11/128 |       0.321870 |       1176
+   12 |   True |               11/256 |       0.378381 |       1640
+   13 |   True |               11/256 |       0.349274 |       2968
+
+  Family: t^-M (W^2 + W) / (1 + W + W^2) [irred denom, p=2] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    2 |   True |                  1/4 |       1.000000 |          2
+    3 |   True |                  1/4 |       0.666667 |          2
+    4 |   True |                  1/8 |       0.750000 |          2
+    5 |   True |                  1/8 |       0.600000 |          2
+    6 |   True |                 1/16 |       0.666667 |          2
+    8 |   True |                 1/32 |       0.625000 |          2
+   10 |   True |                 1/64 |       0.600000 |          2
+   12 |   True |                1/128 |       0.583333 |          2
+   15 |   True |                1/256 |       0.533333 |          2
+   20 |   True |               1/2048 |       0.550000 |          2
+
+  Family: t^-M (W^4 + W^2) / (1 + W^2 + W^4) [P'=Q'=0, p=2, odd M locked!] (p=2)
+    M | locked |             exact mu |   -log_p(mu)/M |  DFS nodes
+  ------------------------------------------------------------------
+    1 |   True |                    1 |       0.000000 |          6
+    3 |   True |                  1/2 |       0.333333 |         22
+    5 |   True |                  1/4 |       0.400000 |         54
+    7 |   True |                  1/8 |       0.428571 |        118
+    9 |   True |                 1/16 |       0.444444 |        246
+   11 |   True |                 1/32 |       0.454545 |        502
+   13 |   True |                 1/64 |       0.461538 |       1014
+   15 |   True |                1/128 |       0.466667 |       2038
+
+  [ADVERSARIAL TRAP TEST] Rational near-wp trap:
+  f_k(W) = (t^{-2k} W^2 - t^{-k} W) / (1 + t^{2k} W) over F_2((t)):
+  NOTE: f_k - wp(t^{-k} W / (1 + t^{2k} W)) = W^3 / (1 + t^{2k} W)^2 has v_0 = 0 (NOT locked in K(W)!)
+    k=1, M= 2: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=2, M= 4: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=3, M= 6: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=4, M= 8: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=5, M=10: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=6, M=12: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+    k=7, M=14: locked_in_K(W)=False | exact mu = 1/2 (CONSTANT 1/2!!)
+
+  AND its LOCKED twin f_k^lock(W) = (t^{-(2k+1)} W^2 - t^{-k} W) / (1 + t^{2k+1} W):
+    k=1, M= 3: locked_in_K(W)=True | exact mu =        1/4 | rate = 0.666667
+    k=2, M= 5: locked_in_K(W)=True | exact mu =        1/8 | rate = 0.600000
+    k=3, M= 7: locked_in_K(W)=True | exact mu =       1/16 | rate = 0.571429
+    k=4, M= 9: locked_in_K(W)=True | exact mu =       1/32 | rate = 0.555556
+    k=5, M=11: locked_in_K(W)=True | exact mu =       1/64 | rate = 0.545455
+    k=6, M=13: locked_in_K(W)=True | exact mu =      1/128 | rate = 0.538462
+
+  [ADVERSARIAL TEST] t^{-2k} (W^3 + W^2) vs t^{-2k} (t W^3 + W^2) [checking subtle lock]:
+    r=0, M= 6: locked=True  | mu=        3/32 | rate=0.569173
+    r=0, M= 8: locked=True  | mu=        7/64 | rate=0.399081
+    r=0, M=10: locked=True  | mu=       7/128 | rate=0.419265
+    r=0, M=12: locked=True  | mu=      15/256 | rate=0.341092
+    r=1, M= 6: locked=False | mu=        3/16 | rate=0.402506
+    r=1, M= 8: locked=False | mu=        3/32 | rate=0.426880
+    r=1, M=10: locked=False | mu=        7/64 | rate=0.319265
+    r=1, M=12: locked=False | mu=       3/128 | rate=0.451253
+    r=2, M= 6: locked=False | mu=        3/16 | rate=0.402506
+    r=2, M= 8: locked=False | mu=        7/32 | rate=0.274081
+    r=2, M=10: locked=False | mu=        3/64 | rate=0.441504
+    r=2, M=12: locked=False | mu=      15/128 | rate=0.257759
+    r=3, M= 6: locked=False | mu=         3/8 | rate=0.235840
+    r=3, M= 8: locked=False | mu=        1/16 | rate=0.500000
+    r=3, M=10: locked=False | mu=        7/32 | rate=0.219265
+    r=3, M=12: locked=False | mu=        3/64 | rate=0.367920
+
+[7] Exhaustive Scan over ALL Primitive Degree <= 4 Polynomials h_0(W) in F_2[W] at M = 7, 8, 9, 10:
+  M= 7: MAX mu among ALL locked deg<=4 in F_2[W] is      1/4 (rate=0.285714), achieved by: W^4, W^4 + 1
+  M= 8: MAX mu among ALL locked deg<=4 in F_2[W] is    11/64 (rate=0.317571), achieved by: W^3, W^3 + W^2 + W + 1, W^4 + W^3, W^4 + W^3 + W^2 + W
+  M= 9: MAX mu among ALL locked deg<=4 in F_2[W] is      1/8 (rate=0.333333), achieved by: W^4, W^4 + 1
+  M=10: MAX mu among ALL locked deg<=4 in F_2[W] is   11/128 (rate=0.354057), achieved by: W^3, W^3 + W^2 + W + 1, W^4 + W^3, W^4 + W^3 + W^2 + W
+
+[8] Exhaustive Scan over ALL Locked t^{-M}(P_0(W) + t P_1(W)), deg <= 3 over F_2 at M = 7, 8:
+  M=7: MAX mu =     7/32 (rate=0.313235), witness: P_0=W^3, P_1=W^2
+  M=8: MAX mu =    11/64 (rate=0.317571), witness: P_0=W^3, P_1=0
+
+PROBE 0A COMPLETE — ALL ASSERTIONS PASSED.

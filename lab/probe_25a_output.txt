@@ -1,0 +1,33 @@
+==============================================================================
+PART [25A-1]: EXACT VERIFICATION OF CARBON'S PROPOSITION SA.1 (p = 2, 3)
+==============================================================================
+    [SA.1] p=2, N=4 (M_top=25): ALL z_k (k=2..4) EXACT cancel, v_t(z_k) == p^((k-1)^2)(x_0-x_{k^2}), C_k & p^m | (x_0 + a_m) VERIFIED!
+    [SA.1] p=2, N=5 (M_top=36): ALL z_k (k=2..5) EXACT cancel, v_t(z_k) == p^((k-1)^2)(x_0-x_{k^2}), C_k & p^m | (x_0 + a_m) VERIFIED!
+    [SA.1] p=3, N=4 (M_top=25): ALL z_k (k=2..4) EXACT cancel, v_t(z_k) == p^((k-1)^2)(x_0-x_{k^2}), C_k & p^m | (x_0 + a_m) VERIFIED!
+    [SA.1] p=3, N=5 (M_top=36): ALL z_k (k=2..5) EXACT cancel, v_t(z_k) == p^((k-1)^2)(x_0-x_{k^2}), C_k & p^m | (x_0 + a_m) VERIFIED!
+  [PASS 25A-1] Carbon's Proposition SA.1 verified literally for p = 2, 3 (N = 4, 5)!
+
+==============================================================================
+PART [25A-2]: FROBENIUS-WEIL W_p(V), DEFINABLE D_t, & TEMKIN DESCENT (d = 4)
+==============================================================================
+
+--- [25A-2a] 4F-1 (char 2, d=4): Y^2 + t X_1^2 + X_2^2 X_3 + X_4^3 + t^3 = 0 ---
+    [4F-1] Original v(nabla F_1) = (Fraction(4, 1), 0) (w = 4) | W_2(V_1) min 2x2 minor = (Fraction(4, 1), 0) (EXACT CONSERVATION!)
+    [4F-1] J*D_t(P) + d_t F == 0 LITERAL | Temkin D_pi ~= A^4_(X_2,U_0,U_1,Z_2): w(M_*) DROPS 4 -> 0!
+
+--- [25A-2b] 4F-2 (char 2, d=4): Y^2 + t X_1^2 + t^2 X_2^2 + X_3^2 X_4 + t^5 = 0 ---
+    [4F-2] Original v(nabla F_2) = (Fraction(4, 1), 0) (w = 4) | W_2(V_2) min 2x2 minor = (Fraction(4, 1), 0) (EXACT CONSERVATION!)
+    [4F-2] J*D_t(P) + d_t F == 0 LITERAL | Temkin D_pi ~= A^4_(X_2,X_3,Z_0,Z_1): w(M_*) DROPS 4 -> 0!
+
+--- [25A-2c] 4F-4 (char 3, d=4): Y^3 + t X_1^3 + t^2 X_2^3 + X_3^3 X_4 + t^4 = 0 ---
+    [4F-4] Original v(nabla F_4) = (Fraction(6, 1), 0) (w = 6) | W_3(V_4) min 3x3 minor = (Fraction(6, 1), 0) (EXACT CONSERVATION!)
+    [4F-4] J*D_t(P) + d_t F == 0 LITERAL | Temkin D_pi ~= A^4_(X_3,Z_0,Z_1,Z_2): w(M_*) DROPS 6 -> 0!
+
+--- [25A-2d] 4F-5 (char 2, d=4): Y^2 + t X_1^2 + X_2^3 + X_3^3 + X_4^3 + t^3 = 0 (Generic vs Fermat) ---
+    [4F-5a generic] Original v(nabla F_5)=(Fraction(4, 1), 0) | W_2=(Fraction(4, 1), 0) | Temkin D_pi v(dG_5/dX_2)=(Fraction(0, 1), 0) (w: 4 -> 0!)
+    [4F-5b Fermat]  Original v(nabla F_5)=(Fraction(4, 1), 0) | W_2=(Fraction(4, 1), 0) | Temkin D_pi v(dG_5/dZ_2)=(Fraction(2, 1), 0) (w: 4 -> 2 HALVED!)
+  [PASS 25A-2] Frobenius-Weil EXACT Jacobian conservation law & Temkin p-alteration strict drop verified across 4F-1..4F-5!
+
+==============================================================================
+ALL PROBE 25A SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

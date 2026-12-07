@@ -1,0 +1,46 @@
+
+##############################################################################
+# PROBE 38B — FULL Th(F_p((t)),t): AE DEFINABILITY, IP/TP_2, & TRAKHTENBROT
+##############################################################################
+
+==============================================================================
+PART [38B-1]: THMS. 38C.1(a)/38C.2 (A38A-4) — wp, codim W(x), PUTNAM SQUARES
+==============================================================================
+    [Wcod-p2] p=2: codim W(x)==1+a-floor(a/p) exact (a=0..12, unit-invariant); t^-a-t^-b in wp <=> a/b in p^Z (56/400)!
+    [Wcod-p3] p=3: codim W(x)==1+a-floor(a/p) exact (a=0..12, unit-invariant); t^-a-t^-b in wp <=> a/b in p^Z (36/400)!
+    [Wcod-p5] p=5: codim W(x)==1+a-floor(a/p) exact (a=0..12, unit-invariant); t^-a-t^-b in wp <=> a/b in p^Z (28/400)!
+    [Putnam ] Putnam (1957) S={n^2} -> y=x^2 -> 2ab=(a+b)^2-a^2-b^2 exact across x<=25, a,b<=15!
+  [PASS 38B-1] Thms. 38C.1(a)/38C.2 & A38A-4 (wp, codim W(x), Putnam squares) verified!
+
+==============================================================================
+PART [38B-2]: THMS. 38C.1(b)/38C.2 (TRAP 38-4) — NORM COLLAPSE & OAP MAPS
+==============================================================================
+    [OAP-p2 ] p=2: norm Presburger ok; A_k kink exact; W(t^-a)<=W(t^-b) <=> a==b or b<a%p (10/100)!
+    [OAP-p3 ] p=3: norm Presburger ok; A_k kink exact; W(t^-a)<=W(t^-b) <=> a==b or b<a%p (13/100)!
+    [OAP-p5 ] p=5: norm Presburger ok; A_k kink exact; W(t^-a)<=W(t^-b) <=> a==b or b<a%p (22/100)!
+  [PASS 38B-2] Thms. 38C.1(b)/38C.2 & TRAP 38-4 (norm collapse, OAP maps, W(x) anti-chain) verified!
+
+==============================================================================
+PART [38B-3]: THM. 38D.1(a) (TRAP 38-5) — EXPLICIT IP (2^6) & TP_2 (4x4)
+==============================================================================
+    [IP/TP2 ] p=2: closed-form IP 64/64 (2^6, M=p^18) & TP_2 4x4 (256/256 paths) exact!
+    [IP/TP2 ] p=3: closed-form IP 64/64 (2^6, M=p^12) & TP_2 4x4 (256/256 paths) exact!
+    [IP/TP2 ] p=5: closed-form IP 64/64 (2^6, M=p^12) & TP_2 4x4 (256/256 paths) exact!
+  [PASS 38B-3] Thm. 38D.1(a) & TRAP 38-5 (explicit IP & TP_2 witnesses) verified!
+
+==============================================================================
+PART [38B-4]: THMS. 38D.1(b)/38D.2 (TRAP 38-6) — (R_a, E_{a,b}) & BILINEAR OBSTR
+==============================================================================
+    [Sidon-2] p=2 unscaled Sidon: 19/64 lbl (10/11 iso); p^R-scaled Sidon (p=2,3,5): 64/64 lbl (11/11 iso) via SINGLE b_G!
+  [PASS 38B-4] Thms. 38D.1(b)/38D.2 & TRAP 38-6 (well-definedness, subspace obstruction, Sidon 64/64) verified!
+
+==============================================================================
+PART [38B-5]: THM. 38D.2 (A38A-5) — WITT-W_2 THRESHOLD & NONLINEAR GRAPH SCAN
+==============================================================================
+    [A38A5-p2] p=2: W_2 FAILS at v(b_0)=-floor((n-1)/p)-1 (-2, n=4, v(b_1)=-3>=-3); OK at -2 (n=5)!
+    [A38A5-p3] p=3: W_2 FAILS at v(b_0)=-floor((n-1)/p)-1 (-3, n=9, v(b_1)=-7>=-8); OK at -2 (n=7)!
+    [A38A5-p5] p=5: W_2 FAILS at v(b_0)=-floor((n-1)/p)-1 (-5, n=25, v(b_1)=-21>=-24); OK at -2 (n=11)!
+    [Graph-2] p=2 4-vertex scans: cubic (x^2y+xy^2)b -> 23/64 lbl (9/11 iso); W_2 (A38A-5) -> 13/64 lbl (8/11 iso)!
+  [PASS 38B-5] Thm. 38D.2 & A38A-5 (sharp Witt-W_2 threshold & nonlinear/W_2 graph realizability) verified!
+
+ALL 5 SUITES IN PROBE 38B PASSED (100% ZERO-FLOAT, EXACT ARITHMETIC VERIFIED)!

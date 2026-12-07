@@ -1,0 +1,31 @@
+==============================================================================================
+PROBE 10B — WILD K3 S_{hard}^{(2)}, CHAR-3 NEGATIVE-w_c S_{wild,hard}^{(3)} & CARTIER S_9 LAB
+==============================================================================================
+
+[10B-1] Wild K3 Quartic S_{hard}^{(2)} subset P^3_H (wild_surface_wave9.md Prop. WS-2.4, p = 2):
+  * 1-step blow-up collapses S_{hard}^(2) for ALL integral a_0 (1:exact(s,0,0,1), a_{sqrt(2)}:w_c(Z)=5, 1+t+a_{sqrt(2)}:w_c(Z)=3, mod s^11)!
+  * Irrational point in S_{hard}^(2)(H_{sqrt(2)}) with LITERAL leading w_c(Z)=2*sqrt2 (mod s^9) slides 6/6 Pell into H!
+  * Negative a_0 = t^3*s^{-6}: leading s^{-4}-form X~^4+t*Y~^4+t^2*Z~^4+t^3 is 15/15 anisotropic => S_{hard}^{(2)}(H_R) = empty!
+
+[10B-2] Char-3 Wild Surface S_{wild, hard}^{(3)} ([9A-4]) in Negative-w_c Regime (w_c(Z) = -7/30):
+  * Verified exact char-3 decomposition identity on full 6-term a_{sqrt(2)} & unique balance
+    (w_c(X), w_c(Y), w_c(Z)) = (23/30, -7/30, -7/30)!
+  * Crossed critical threshold w_c=19/5 (Zone I -> Zone III linear Hensel) to EXACT H-POINT of
+    S_{wild,hard}^(3) verified literally mod s^(24/5) (terms: |X|=63, |Y|=60, |Z|=64)!
+  * Verified Zone II Artin-Schreier-type wall at exact w_c=19/5: Res_t((u^3+t*v^3+t^2*tau^3-tau) dt) == 0!
+
+[10B-3] Second-Order Cartier Surface S_9: X^9 + t^2*X^3 - X + t*U^3 + (-t^{-3}+t^2)*V^3 = a_0 (p = 3):
+  (a) BREAKTHROUGH: Ann_{Omega^1_{K_0}}(Im(S_9)) is INFINITE-DIMENSIONAL over F_3!
+      Verified basis omega_9^{(n)} for n in {0, 2, 3, 5, 6} (leading t^{3n} dt) solve ALL THREE
+      Cartier equations identically to degree 80 (firing first at t^{-1}, t^{-7}, t^{-10}, t^{-16}, t^{-19})!
+  (b) Exhaustive K_0 = F_3((t)) verification:
+      - 6-pole window (t^-1..t^-6): 729/729 EXACT match with ker(omega_9^(0)) (codim 1: 243/729 in Im)!
+      - 7-pole window (t^-1..t^-7): 2187/2187 EXACT match with ker(omega_9^(0)) cap ker(omega_9^(2)) (codim 2: 243/2187)!
+      - Explicitly verified t^{-7} (missed by om0, killed by om2) & t^{-10} (missed by om0,om2, killed by om3) NOT in Im(S_9)!
+  (c) Over H = F_3((t))((s^Q)) (resolving #109 Watchpoint #2):
+      - Positive accumulating a_0 = sum t^-1*s^(1-3^-k): SOLVES unconditionally in H (verified mod s^6, |X|=12)!
+      - Negative H_{<0}: constructed exact finite-sum POLYNOMIAL CARTIER WAVE Lambda_{q_0}(a_0) = sum Res_t(a_{3^k q_0}*eta_k)
+        (g_0=1, g_1=-t, g_2=t+t^4+t^16, verified exact through k=4): Lambda_{-1}(S_9(X,U,V)) == 0 identically,
+        while Lambda_{-1}(t^{-1}*s^{-1}) = 1 & Lambda_{-4/3}(sum t^{-1}*s^{-1-3^-k}) = 1 => UNCOUNTABLE COKERNEL ON H_{<0}!
+
+PROBE 10B COMPLETE — ALL WILD K3, CHAR-3 NEGATIVE-w_c & CARTIER S_9 TESTS PASSED.

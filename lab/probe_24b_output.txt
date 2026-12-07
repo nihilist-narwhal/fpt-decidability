@@ -1,0 +1,73 @@
+==============================================================================
+PART [24B-1]: TRIANGULAR & 2-WAY CYCLIC w_c <= 0 PELL-PINCH SYSTEMS ON H < H_R
+==============================================================================
+
+--- [24B-1a] Triangular w_c < 0 Perfect Coupling (alpha_2 = s^{-1/10}) & Imperfect Duality ---
+    [H_R check] X = s^{sqrt(2)}: ALL 24 terms of c_- X^(-1) + s^(-1/10) Z_+^* are strictly < 0 in F_2 (min exp = Rad(1+-1s2+0s3)) -> pure-backward H_R-point!
+    [Imperfect duality] t * s^(-1/10) Z_+^* injects t * s^(Rad(-17/20+1/2s2+0s3)) with t not in K_0^2 -> KILLS H_R ITSELF (2-line leading-valuation obstruction)!
+    [1a] q=13/10   | Z_+ (4b,0f) w_c=-1/10    | Z_- (25b,3f) w_c=-3/20    | PURE-H EXACT!
+    [1a] q=141/100 | Z_+ (4b,0f) w_c=-9/200   | Z_- (26b,2f) w_c=-41/200  | PURE-H EXACT!
+    [1a] q=283/200 | Z_+ (2b,2f) w_c=-17/400  | Z_- (31b,14f) w_c=-83/400  | PURE-H EXACT!
+    [1a] q=71/50   | Z_+ (1b,3f) w_c=-1/25    | Z_- (25b,21f) w_c=-21/100  | PURE-H EXACT!
+    [1a] q=143/100 | Z_+ (1b,3f) w_c=-7/200   | Z_- (19b,21f) w_c=-43/200  | PURE-H EXACT!
+    [1a] q=29/20   | Z_+ (1b,3f) w_c=-1/40    | Z_- (16b,21f) w_c=-9/40    | PURE-H EXACT!
+  [PASS 24B-1a] Triangular w_c < 0 Pell-pinch solved in pure H on 6/6 rational slides + imperfect duality verified!
+
+--- [24B-1b] 2-Way Cyclic Small-Product (alpha_1=s^{1/4}, alpha_2=s^{-1/10}, prod=+3/20 > 0) ---
+    [1b-res] Live discrete multi-step s^0-resonances caught at q=13/10 (m=0) & q=29/20 (m=2); avoided by q=131/100 & q=73/50!
+    [1b] q=131/100 | converged in 43 iters | w_c(Z_+, Z_-)=(-19/200, -31/200) | nonneg res === 0 mod s^3!
+    [1b] q=141/100 | converged in 43 iters | w_c(Z_+, Z_-)=(-9/200, -41/200) | nonneg res === 0 mod s^3!
+    [1b] q=283/200 | converged in 43 iters | w_c(Z_+, Z_-)=(-17/400, -83/400) | nonneg res === 0 mod s^3!
+    [1b] q=71/50   | converged in 43 iters | w_c(Z_+, Z_-)=(-1/25, -21/100) | nonneg res === 0 mod s^3!
+    [1b] q=143/100 | converged in 43 iters | w_c(Z_+, Z_-)=(-7/200, -43/200) | nonneg res === 0 mod s^3!
+    [1b] q=73/50   | converged in 43 iters | w_c(Z_+, Z_-)=(-1/50, -23/100) | nonneg res === 0 mod s^3!
+  [PASS 24B-1b] Iterative Branch-Switching CONVERGES on 6/6 rational slides for alpha_1*alpha_2 in m_{w_c}!
+
+--- [24B-1c] 2-Way Cyclic alpha_1*alpha_2 not in m_{w_c}: Naive Divergence vs Ore Collapse (TRAP 24-5B) ---
+    [1c-naive] Strictly DECREASING exponents e_n -> -1/10^+: ['-9/200', '-29/400', '-69/800', '-149/1600', '-309/3200'] (NOT well-ordered!)
+    [1c-sym] q=131/100 | U (1b,365f), Z_+ (6b,2866f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-sym] q=141/100 | U (2b,364f), Z_+ (11b,3096f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-sym] q=283/200 | U (2b,364f), Z_+ (11b,3312f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-sym] q=71/50   | U (2b,363f), Z_+ (11b,3088f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-sym] q=143/100 | U (2b,363f), Z_+ (11b,3077f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-sym] q=73/50   | U (2b,363f), Z_+ (11b,3047f) | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=13/10   | n_back_terms= 0, w_c(Z_+)=-1/10     | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=141/100 | n_back_terms=12, w_c(Z_+)=-61/400   | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=283/200 | n_back_terms=12, w_c(Z_+)=-123/800  | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=71/50   | n_back_terms=12, w_c(Z_+)=-31/200   | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=143/100 | n_back_terms=12, w_c(Z_+)=-63/400   | ORIGINAL cyclic nonneg res === 0 mod s^8!
+    [1c-asy] q=29/20   | n_back_terms=12, w_c(Z_+)=-13/80    | ORIGINAL cyclic nonneg res === 0 mod s^8!
+  [PASS 24B-1c] Exact Ore elimination shatters BOTH symmetric & asymmetric alpha_1*alpha_2 not in m_{w_c} (TRAP 24-5B)!
+
+--- [24B-1d] TRAP 24-5(B) Nonlinear (w_c > 0) & X-Dependent Cyclic (w_c < 0) Stress-Tests ---
+    [1d] q=13/10   | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+    [1d] q=141/100 | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+    [1d] q=283/200 | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+    [1d] q=71/50   | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+    [1d] q=143/100 | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+    [1d] q=29/20   | NL Hensel OK mod s^4 | X-dep cyclic PURE-FWD EXACT === 0 mod s^4 (0 back terms!)
+  [PASS 24B-1d] Nonlinear w_c > 0 & X-dependent w_c < 0 cyclic systems solved in pure H on 6/6 slides!
+
+==============================================================================
+PART [24B-2]: (Ch-b2) BRANCH-SWITCHING LAB OVER E_rad (p = 2, 3; TRAP 24-5A)
+==============================================================================
+
+--- [24B-2a] Exact Thm. 23B.2(3) Defect-p Witness Inside E_rad (p = 2, 3) ---
+    [2a] p=2: LITERAL P(a_k) == -s^(-sqrt(2)/p^k) verified k=1..4; w_c(P_1(a_k)) = -sqrt(2)/p^k -> 0^- (unattained in E_rad, attained at 0 in H_R)!
+    [2a] p=3: LITERAL P(a_k) == -s^(-sqrt(2)/p^k) verified k=1..4; w_c(P_1(a_k)) = -sqrt(2)/p^k -> 0^- (unattained in E_rad, attained at 0 in H_R)!
+  [PASS 24B-2a] Thm. 23B.2(3) defect-p witness verified literally in HahnRadElem for p = 2, 3!
+
+--- [24B-2b] Rational Slide Collapse (TRAP 24-5A): 1-Step (p=2,3) & 2-Step Nested Tower (p=2) ---
+    [2b-1step] p=2: ALL 4/4 slides q in Q_{>0} -> y_q = sum s^(-q/p^j) ALREADY in pure H (well-ordered in Q_{<0}, attains w_c(P_{1,q}) = 0)!
+    [2b-1step] p=3: ALL 4/4 slides q in Q_{>0} -> y_q = sum s^(-q/p^j) ALREADY in pure H (well-ordered in Q_{<0}, attains w_c(P_{1,q}) = 0)!
+    [2b-2step] p=2 nested defect-4 tower: LITERAL wp(sum s^(-g/2^{2m})) == sum s^(-g/2^k) verified in BOTH H_R & pure H (4/4 slides)!
+  [PASS 24B-2b] 1-step (p=2,3) & 2-step nested (Ch-b2) towers over E_rad collapse into pure H!
+
+--- [24B-2c] Coupled Pell-Pinch (Ch-b2) Attainment F_p(X, Y) = Y^p - Y - c_+ X - t^{-1} (p=2,3) ---
+    [2c] p=2: ALL 6/6 rational slides q in (1, 3/2) \ {r_k^+} -> Branch-Switching Y(q) in PURE H attains EXACT F_2(s^q, Y(q)) == -t^(-1) (w_c = 0)!
+    [2c] p=3: ALL 6/6 rational slides q in (1, 3/2) \ {r_k^+} -> Branch-Switching Y(q) in PURE H attains EXACT F_3(s^q, Y(q)) == -t^(-1) (w_c = 0)!
+  [PASS 24B-2c] Coupled Pell-Pinch (Ch-b2) attainment via Branch-Switching verified for p = 2, 3!
+
+==============================================================================
+ALL PROBE 24B SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

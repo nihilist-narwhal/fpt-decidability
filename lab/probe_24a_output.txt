@@ -1,0 +1,120 @@
+==============================================================================
+PART [24A-1]: WALL 2S-I (MID-BAND), WALL 2S-II (STAGE-1) & TATE ORE FACTOR
+==============================================================================
+
+--- [24A-1a] Non-Constant Tate Ore Factorization & Above-Stall Law ---
+    [Ore-NC] X = 0                      | mu1=2  , w_c(alpha)=4  , len(alpha)= 3 | w_c(f)=6 == mu1 + 4 EXACT!
+    [Ore-NC] X = 1                      | mu1=2  , w_c(alpha)=4  , len(alpha)=73 | w_c(f)=6 == mu1 + 4 EXACT!
+    [Ore-NC] X = t                      | mu1=2  , w_c(alpha)=4  , len(alpha)=93 | w_c(f)=6 == mu1 + 4 EXACT!
+    [Ore-NC] X = s^(1/2) + t            | mu1=2  , w_c(alpha)=4  , len(alpha)=495 | w_c(f)=6 == mu1 + 4 EXACT!
+    [Ore-NC] X = t^(-1) + s [O_{H,w_c}] | mu1=3  , w_c(alpha)=3  , len(alpha)=22 | w_c(f)=8 == mu1 + 5 EXACT!
+  [PASS Ore-NC] Non-constant Tate Ore factorization & above-stall valuation law verified mod s^20!
+
+--- [24A-1b] Wall 2S-I (Mid-Band eta=5): Provably Zero-Free Lock (2SI-c) ---
+    [2SI-c] X = 0 [ATTAINS (5,1)]    | inner max_wc = (3, 3) | exact max_wc(f) = 5
+    [2SI-c] X = 1 [P(1)=0]           | inner max_wc = (3, 3) | exact max_wc(f) = 5
+    [2SI-c] X = t [y0=t^2+t]         | inner max_wc = (3, 3) | exact max_wc(f) = 5
+    [2SI-c] X = t^(-1) [O_{H,w_c}]   | inner max_wc = (3, 3) | exact max_wc(f) = 5
+    [2SI-c] X = s^(1/2) + t          | inner max_wc = (3, 3) | exact max_wc(f) = 5
+  [PASS 2SI-c] Mid-band Wall 2S-I (2SI-c) provably zero-free on BOTH rings, exact max w_c = 5 ((5, 1) at (0, 0))!
+
+--- [24A-1c] Wall 2S-I Breakthrough: Ore-Pullback + C_hi'(X) Exact Zero (2SI-d) ---
+    [2SI-d] Pre-Hensel climb w_c(f) = 11 > 10 = Gamma_ceil!
+    [2SI-d] LITERAL EXACT ZERO (X_*, Y_*) in O_{H,v}^2: v_H(X_*)=(Fraction(0, 1), 1), v_H(Y_*)=(Fraction(1, 1), 1), ORIGINAL f === 0 mod s^18, t^48!
+  [PASS 2SI-d] Ore-pullback + C_hi'(X) smashes right through mid-band Wall 2S-I where Thm. W23.3 Picard stalled!
+
+--- [24A-1d] Wall 2S-II (Strict Stage-1 rho_*=0 < rho_crit=2): Lock (2SII-b) & Lift (2SII-c) ---
+    [2SII-b] (0, t) [ATTAINS (2,1)]       | v_H(f) = (Fraction(2, 1), 1) | w_c(f) = 2
+    [2SII-b] (x_ell, t+t^2) [on E(K_0)]   | v_H(f) = (Fraction(2, 1), 1) | w_c(f) = 2
+    [2SII-b] (x_ell+s, t+t^2) [off E]     | v_H(f) = (Fraction(2, 1), 1) | w_c(f) = 2
+    [2SII-b] (t^(-2), t^(-3)) [O_{H,w_c}] | v_H(f) = (Fraction(0, 1), -2) | w_c(f) = 0
+    [2SII-b] (1, t) [off E]               | v_H(f) = (Fraction(0, 1), 0) | w_c(f) = 0
+  [PASS 2SII-b] Strict Stage-1 Wall 2S-II (2SII-b) provably zero-free on BOTH rings, max w_c = 2 ((2, 1) at (0, t))!
+    [2SII-c] Pre-Hensel climb w_c(f) = 17 > 16 = Gamma_ceil!
+    [2SII-c] LITERAL EXACT ZERO (X_*, Y_*) in O_{H,v}^2: v_H(X_*)=(Fraction(2, 1), 1), v_H(Y_*)=(Fraction(0, 1), 2), ORIGINAL f === 0 mod s^20, t^48!
+  [PASS 2SII-c] Strict Stage-1 Frobenius-descent lift verified literally on ORIGINAL f mod s^20, t^48!
+
+--- [24A-1e] Audit 24A TRAP 24-1(A) Swiss-Cheese Affinoid Pole Check ---
+    [TRAP 24-1A] U = 0  | F(U, y_1) === 0 mod s^16 | min v_t([s^8]y_1) = -15
+    [TRAP 24-1A] U = 1  | F(U, y_1) === 0 mod s^16 | min v_t([s^8]y_1) = 0
+    [TRAP 24-1A] U = t  | F(U, y_1) === 0 mod s^16 | min v_t([s^8]y_1) = -15
+  [PASS TRAP 24-1A] Unbounded (U^2 + t)^{-(2^{k+1}-1)} poles confirmed (v_t = -15 at s^8 for U=0) -> Swiss-cheese O_H<U, R^{-1}> required!
+
+==============================================================================
+PART [24A-2]: GENERAL CHAR-3 BIVARIATE CUBICS Y^3 + B(X) Y^2 + C(X) Y + D(X)
+==============================================================================
+
+--- [24A-2a] Negative-w_c(B) Tate-Hensel Factorization (C3-1) ---
+    [C3-1] X = 0 [ATTAINS (-1,1)]    | w_c(u)=-1 , len(beta)= 4 | v_H(disc)=(Fraction(0, 1), 1) (ODD v_t -> NO root!)
+    [C3-1] X = 1                     | w_c(u)=-1 , len(beta)=23 | v_H(disc)=(Fraction(0, 1), 1) (ODD v_t -> NO root!)
+    [C3-1] X = t                     | w_c(u)=-1 , len(beta)=43 | v_H(disc)=(Fraction(0, 1), 1) (ODD v_t -> NO root!)
+    [C3-1] X = s^(1/2) + t           | w_c(u)=-1 , len(beta)=104 | v_H(disc)=(Fraction(0, 1), 1) (ODD v_t -> NO root!)
+    [C3-1] X = t^(-1) [O_{H,w_c}]    | w_c(u)=-1 , len(beta)=44 | v_H(disc)=(Fraction(0, 1), -1) (ODD v_t -> NO root!)
+  [PASS C3-1] Negative-w_c(B) Tate-Hensel factorization verified mod s^10, t^24; provably zero-free, max w_c = -1!
+
+--- [24A-2b] Colliding-Slope Tie Smooth-Zero Trap (C3-2a) ---
+    [C3-2a] LITERAL EXACT ZERO at tie X = s^(1/2): v_H(Y_*)=(Fraction(0, 1), 0), ORIGINAL f === 0 mod s^16, t^48!
+  [PASS C3-2a] Colliding-slope tie root confirmed on ORIGINAL unrescaled cubic!
+
+--- [24A-2c] Provably Zero-Free Colliding-Slope B(0)=0 & w_c(B)<0 (C3-2b) ---
+    [C3-2b] (0, 0) [B=0, ATTAINS (3,1)]            | v_H(f) = (Fraction(3, 1), 1) | w_c(f) = 3
+    [C3-2b] (1, 1) [w_c(B)=-1]                     | v_H(f) = (Fraction(-3, 1), 0) | w_c(f) = -3
+    [C3-2b] (s^(1/3), 1) [w_c(B)=0 tie]            | v_H(f) = (Fraction(0, 1), 0) | w_c(f) = 0
+    [C3-2b] (s^(2/3), s) [w_c(Q_3)=3 tie]          | v_H(f) = (Fraction(3, 1), 0) | w_c(f) = 3
+    [C3-2b] (s^(2/3)*t^(-1), s*t^(-1)) [O_{H,w_c}] | v_H(f) = (Fraction(3, 1), -9) | w_c(f) = 3
+    [C3-2b] (s, s) [w_c(B)=2]                      | v_H(f) = (Fraction(3, 1), 0) | w_c(f) = 3
+  [PASS C3-2b] Colliding-slope B(0)=0 & w_c(B)<0 cubic provably zero-free on BOTH rings, max = (3, 1)!
+
+--- [24A-2d] Non-Constant Co-Dominant Wild-Wild Char-3 Cubic (C3-3) ---
+    [C3-3]  (0, 0) [ATTAINS (3,0)]               | v_H(f) = (Fraction(3, 1), 0) | w_c(f) = 3
+    [C3-3]  (1, s)                               | v_H(f) = (Fraction(3, 1), 0) | w_c(f) = 3
+    [C3-3]  (t^(-1), s*t^(-1)) [m=1, W^3 dom]    | v_H(f) = (Fraction(3, 1), -3) | w_c(f) = 3
+    [C3-3]  (t^(-1), s) [m=1, t x^3 dom]         | v_H(f) = (Fraction(3, 1), -2) | w_c(f) = 3
+    [C3-3]  (t^(-2), s*t^(-2)) [m=2, W^3 dom]    | v_H(f) = (Fraction(3, 1), -6) | w_c(f) = 3
+    [C3-3]  (t^(-2), s*t^(-1)) [m=2, t x^3 dom]  | v_H(f) = (Fraction(3, 1), -5) | w_c(f) = 3
+  [PASS C3-3] Non-constant wild-wild char-3 cubic provably zero-free on BOTH rings, max = (3, 0)!
+
+==============================================================================
+PART [24A-3]: n = 3 CURVE-CONCENTRATION BENCHMARKS (CUSPIDAL, INSEP, GENUS-1)
+==============================================================================
+
+--- [24A-3a] Red Team #406 Cuspidal-Cubic Curve Concentration (N3-1) ---
+    [N3-1] Off-curve r=1 (s^3, 0)           | max_v = (Fraction(12, 1), 1) | max_wc = 12
+    [N3-1] Off-curve r=3/2 (s^{9/2}, 0)     | max_v = (Fraction(18, 1), 1) | max_wc = 18
+    [N3-1] Off-curve r=5/3 (s^5, 0)         | max_v = (Fraction(20, 1), 0) | max_wc = 20
+    [N3-1] On cusp u=1 (1, 1) [ATTAINS 20]  | max_v = (Fraction(20, 1), 0) | max_wc = 20
+    [N3-1] On cusp u=t (t^3, t^2) [ATTAINS] | max_v = (Fraction(20, 1), 0) | max_wc = 20
+    [N3-1] On cusp u=t^(-1) [O_{H,w_c}]     | max_v = (Fraction(20, 1), 0) | max_wc = 20
+    [N3-1] Origin (0, 0) [ATTAINS (20,0)]   | max_v = (Fraction(20, 1), 0) | max_wc = 20
+  [PASS N3-1] Cuspidal-cubic benchmark provably zero-free on BOTH rings, exact max = (20, 0)!
+
+--- [24A-3b] Inseparable Curves: Isolated Conic (N3-2a) & Cuspidal (N3-2b) ---
+    [N3-2a] Unique K_0-pt (t, 0) [ATTAINS] | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2a] Perturbed (t + s^2, s^2)       | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2a] Generic (1, 1)                 | max_v = (Fraction(0, 1), 1) | max_wc = 0
+    [N3-2a] Coarse (t^(-1), t^(-2))        | max_v = (Fraction(0, 1), -5) | max_wc = 0
+  [PASS N3-2a] Isolated-point inseparable conic provably zero-free on BOTH rings, max = (8, 0) at (t, 0, 0)!
+    [N3-2b-root] Unguarded Y^2 + s^4 Y + (X_1^2 + t X_2^3)^2 + s^8(1 + t X_2^2) HAS LITERAL ZERO (s^2, 0, s^4)!
+    [N3-2b-lock] u = 1 (t^2, t)                         | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2b-lock] u = t (t^5, t^3) [t-drift]             | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2b-lock] u = t^2 (t^8, t^5) [t-drift]           | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2b-lock] u = t^4 (t^{14}, t^9) [t-drift]        | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-2b-lock] u = t^(-1) (t^(-1), t^(-1)) [coarse]   | max_v = (Fraction(8, 1), -1) | max_wc = 8
+    [N3-2b-lock] u = t^(-2) (t^(-4), t^(-3)) [coarse]   | max_v = (Fraction(8, 1), -5) | max_wc = 8
+    [N3-2b-lock] Off-curve (t^2 + s^2, t) [s^2-thick]   | max_v = (Fraction(8, 1), 0) | max_wc = 8
+  [PASS N3-2b] Inseparable cuspidal X_1^2 + t X_2^3 = 0 thickening-root vs t-guarded lock (max w_c = 8) verified!
+
+--- [24A-3c] Genus-1 Elliptic Curve E: X_1^2 + X_1 + X_2^3 + t X_2 = 0 (N3-3) ---
+    [N3-3 lock] E(K_0) t-drift k=1: v_t(X_2)=1, v_t(X_1)=2 | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-3 lock] E(K_0) t-drift k=2: v_t(X_2)=2, v_t(X_1)=3 | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-3 lock] E(K_0) t-drift k=4: v_t(X_2)=4, v_t(X_1)=5 | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-3 lock] E(K_0) t-drift k=8: v_t(X_2)=8, v_t(X_1)=9 | max_v = (Fraction(8, 1), 0) | max_wc = 8
+    [N3-3 L_inf] Coarse v_t->-infty m=1 (t^-3, t^-2): max_v=(Fraction(0, 1), -5) | max_wc=0
+    [N3-3 L_inf] Coarse v_t->-infty m=2 (t^-6, t^-4): max_v=(Fraction(0, 1), -11) | max_wc=0
+    [N3-3 lock] t-adic limit P_* = (0, 0) in E(K_0): max_v = (Fraction(8, 1), 0) | max_wc = 8 [ATTAINS!]
+    [N3-3 lift] Smooth tubular lift (T=t, V=s^4*(T+t*X_1)): LITERAL EXACT ZERO in O_{H,v}^3 (v_H(X_1)=(Fraction(0, 1), 2), v_H(Y)=(Fraction(4, 1), 4), ORIGINAL === 0 mod s^16, t^48)!
+  [PASS N3-3] Genus-1 elliptic t-adic compactness lock & smooth tubular coordinate lift verified!
+
+==============================================================================
+ALL PROBE 24A SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

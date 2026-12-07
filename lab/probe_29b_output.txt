@@ -1,0 +1,45 @@
+
+##############################################################################
+# PROBE 29B — SEXTIC 4-FOLDS, GM4 DOUBLE QUADRICS, KUMMER BUNDLES, & (MinJac)
+##############################################################################
+
+==============================================================================
+PART [29B-1]: CROWN JEWEL 29-A — ODD-p SEXTIC DOUBLE FOURFOLDS (p = 3, 5)
+==============================================================================
+    [A-m4-p3] Sextic double 4-fold m = 4 (aniso Delta_4) -> conic bundle over P^3: ORIGINAL == 0 mod t^24, d/dZ = 2 t^3!
+    [A-m4-p5] Sextic double 4-fold m = 4 (aniso Delta_4) -> conic bundle over P^3: ORIGINAL == 0 mod t^24, d/dZ = 2 t^3!
+    [A-m2]   Sextic double 4-fold m = 2 (aniso Delta_2, dim C_0 = 2 <= 3): ORIGINAL == 0 mod t^24, d/dZ = 2 t^2!
+    [A-oct]  Octic double 4-fold m = 6 -> conic bundle over P^3: ORIGINAL deg-8 == 0 mod t^24, d/dZ = 2 t^4!
+  [PASS 29B-1] Crown Jewel 29-A sextic (and octic m = 6) double fourfolds verified!
+
+==============================================================================
+PART [29B-2]: CROWN JEWEL 29-B — GUSHEL-MUKAI DOUBLE QUADRICS & TRAP 29-TANGENT
+==============================================================================
+    [GM-sm]  TRAP 29-TANGENT + Audit 29A A29A-2 verified symbolically: mult(Delta_4)=1, m_0=4 -> Z_1 | A_3 ->
+             W_1^4 | R_4(stereo) -> QUARTIC double 4-fold (Cor. 27A.4) lifts to ORIGINAL (2,4) GM4 mod t^24!
+    [GM-sg]  Q_bar_2 in W_Q^{sing}(K_0): conic bundle over 3-fold B_3 lifts to ORIGINAL (2,4) system mod t^24!
+  [PASS 29B-2] Crown Jewel 29-B Gushel-Mukai double quadrics & TRAP 29-TANGENT verified!
+
+==============================================================================
+PART [29B-3]: CROWN JEWEL 29-C — PRIME-TO-p DIAGONAL & KUMMER BUNDLES
+==============================================================================
+    [K-iso]  Verified 1 + m_{H,w_c} subset (H^x)^m (mod s^12) via exact Newton for (p,m) in {(2,3),(3,4),(5,3)}!
+    [K-ani]  Mod-m valuation-coset anisotropy verified for (2,3) [3 cosets], (3,4) [0/8 F_3-zeros x 4 cosets], (5,3)!
+    [K-bund] r = 3 diagonal cubic bundle (p=2, m=3) ORIGINAL == 0 mod t^34 & r = 2 Kummer covers
+             ((2,3) and (3,4)) BOTH rigidity (m|a_i) & smooth K_0-lift (a_1=1) verified mod t^24!
+  [PASS 29B-3] Crown Jewel 29-C universal prime-to-p diagonal/Kummer bundle transfer verified!
+
+==============================================================================
+PART [29B-4]: RESONANT-CORE h_1 != 0 & (MinJac) + TRAP 29-QUINTIC-DEGREE
+==============================================================================
+    [Res-h1] d = 5 quartic 100% {t,2t}-locked on sig=0, rescued by h_1(0)=1!=0: EXACT ORIGINAL == 0, dF/dU_1 = t^3!
+    [Res-Q5] TRAP 29-QUINTIC-DEGREE (d=4 quintic m=2, r=1, CUBIC in X_0): smooth ray lift -> ORIGINAL == 0 mod t^24!
+  [PASS 29B-4] Resonant-core h_1 != 0 & TRAP 29-QUINTIC-DEGREE lifts verified!
+
+==============================================================================
+PART [29B-5]: COR. M29.3 — d = 5 ODD-p (2, 3) CI IN P^7 -> QUARTIC H_4 IN P^6
+==============================================================================
+    [d5-23]  7/7 symbolic minors Delta_{0,j}(P) === L_1^3 dH_4/dZ_j (mod H_4) + smooth lift to ORIGINAL d=5 (2,3) in P^7 mod t^20!
+  [PASS 29B-5] Cor. M29.3 d = 5 (2, 3) CI -> d = 5 quartic H_4 projection verified!
+
+ALL 5 SUITES IN PROBE 29B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

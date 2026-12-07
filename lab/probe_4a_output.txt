@@ -1,0 +1,108 @@
+========================================================================================
+PART 1: NON-POLYNOMIAL LEAST-VALUATION PRINCIPLE TESTS IN H = F_p((t))((s^Q))
+        (Accumulating-support parameters x_0 = sum_{k=1}^K s^{q_k} t^{n_k}, q_k -> 1)
+========================================================================================
+
+--- Prime p = 2 ---
+
+  [1A] Counterexample 1B sets [x0^-1, 1 + w*x0)_H (K=4, q_k = 1 - 2^(-k), q_1 = 1/2):
+    w = 1                                v=(0, 0)     | [x0^-1,1+wx0)=1 | [x0u^-1,1+wx0u)=1 | [s^-1 w, x0u)=0
+    w = t                                v=(0, 1)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=0
+    w = t^2                              v=(0, 2)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=0
+    w = s^(1/p) t^-1                     v=(1/2, -1)  | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^2) t^-1                   v=(1/4, -1)  | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^3) t^-1                   v=(1/8, -1)  | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^4) t^-1                   v=(1/16, -1) | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = t + s^(1/p^3) t^-1 [SMUGGLE!]    v=(0, 1)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    -> DIAGNOSIS (1A): On monomials [s^-1 w, x0u)!=0 hits (p^-k,-1) -> (0,+infty),
+       BUT non-monomial smuggling w = 1 + s^(p^-3) t^-1 attains EXACT MIN (0, 0)!
+
+  [1B] Artin-Schreier & Swan-conductor sets (x0 = sum s^(1-p^-k) t, a0 = sum s^(-p^-k) t):
+    x=s^0 t^0        v=(0, 0)     | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=1
+    x=s^0 t^1        v=(0, 1)     | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(1/2) t^0    v=(1/2, 0)   | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(1/2) t^1    v=(1/2, 1)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(1/2) t^2    v=(1/2, 2)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(3/4) t^0    v=(3/4, 0)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^1 t^0        v=(1, 0)     | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    -> EXACT MIN of {v(x) >= 0 : x^-1 x0 not in wp(H)} is (1/2, 1) (ATTAINED at first term q_1 = 1/2!)
+    -> EXACT MIN of {v(x) >= 0 : forall u in O_H, [a0, 1+xu)_H = 0} is (1/2, 0) (ATTAINED!)
+
+  [1C] Exact c_{0,0}(z) = [z, t)_H, lambda_0-fixed H_fix, & nonlinear resonant [w^-1, 1 + a0*w)_H:
+    PASS: c_{0,0}(z) == [z, t)_H verified identically across all k=1..4!
+    Nonlinear k=2 resonance: w = s^(2/2) t^-2 => [w^-1, 1+a0*w)_H = 1
+    Low-v check on [w^-1, 1+a0*w)_H: w=1:1, w=t:0, w=t^2:0, w=1+t:1 | smuggle t+s^(2/2)t^-2: 0
+    PASS: lambda_0-fixed elements h_{q, +/-1} = sum s^(q*2^r) t^(+/-2^r) verified in H (all q > 0)!
+
+--- Prime p = 3 ---
+
+  [1A] Counterexample 1B sets [x0^-1, 1 + w*x0)_H (K=4, q_k = 1 - 3^(-k), q_1 = 2/3):
+    w = 1                                v=(0, 0)     | [x0^-1,1+wx0)=1 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=0
+    w = t                                v=(0, 1)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=0
+    w = t^2                              v=(0, 2)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=0
+    w = s^(1/p) t^-1                     v=(1/3, -1)  | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^2) t^-1                   v=(1/9, -1)  | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^3) t^-1                   v=(1/27, -1) | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = s^(1/p^4) t^-1                   v=(1/81, -1) | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    w = t + s^(1/p^3) t^-1 [SMUGGLE!]    v=(0, 1)     | [x0^-1,1+wx0)=0 | [x0u^-1,1+wx0u)=0 | [s^-1 w, x0u)=1
+    -> DIAGNOSIS (1A): On monomials [s^-1 w, x0u)!=0 hits (p^-k,-1) -> (0,+infty),
+       BUT non-monomial smuggling w = 1 + s^(p^-3) t^-1 attains EXACT MIN (0, 0)!
+
+  [1B] Artin-Schreier & Swan-conductor sets (x0 = sum s^(1-p^-k) t, a0 = sum s^(-p^-k) t):
+    x=s^0 t^0        v=(0, 0)     | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=2
+    x=s^0 t^1        v=(0, 1)     | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(2/3) t^0    v=(2/3, 0)   | x^-1*x0 in wp? True  | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(2/3) t^1    v=(2/3, 1)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(2/3) t^2    v=(2/3, 2)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^(8/9) t^0    v=(8/9, 0)   | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    x=s^1 t^0        v=(1, 0)     | x^-1*x0 in wp? False | [x^-1 x0, 1+xu)=0 | [a0, 1+xu)=0
+    -> EXACT MIN of {v(x) >= 0 : x^-1 x0 not in wp(H)} is (2/3, 1) (ATTAINED at first term q_1 = 2/3!)
+    -> EXACT MIN of {v(x) >= 0 : forall u in O_H, [a0, 1+xu)_H = 0} is (1/3, 0) (ATTAINED!)
+
+  [1C] Exact c_{0,0}(z) = [z, t)_H, lambda_0-fixed H_fix, & nonlinear resonant [w^-1, 1 + a0*w)_H:
+    PASS: c_{0,0}(z) == [z, t)_H verified identically across all k=1..4!
+    Nonlinear k=2 resonance: w = s^(2/3) t^-2 => [w^-1, 1+a0*w)_H = 1
+    Low-v check on [w^-1, 1+a0*w)_H: w=1:1, w=t:0, w=t^2:0, w=1+t:1 | smuggle t+s^(2/3)t^-2: 0
+    PASS: lambda_0-fixed elements h_{q, +/-1} = sum s^(q*3^r) t^(+/-3^r) verified in H (all q > 0)!
+
+========================================================================================
+PART 2: n = 4 POLYNOMIAL EXTREMALITY CANDIDATES IN H[X_1, X_2, X_3, X_4] (p = 2, 3)
+========================================================================================
+  Verified exact anisotropic degree-4 norm forms N_4(F_16/F_2) [16/16] and N_4(F_81/F_3) [81/81]!
+
+  [Candidate 4.1] 4-Variable Balanced AKP Norm Form (p = 2, N_4(F_16/F_2)):
+    Along s^q ray (q -> 0^+):  v(F_4.1) = (8 - 4q, 0) -> (8, -infty)
+    Fine-floor witness (X=t, Z=s t^-1 in O_H): v(F_4.1) = (8, -4) == EXACT GLOBAL MAX (8, -4)!
+
+  [Candidate 4.2] 4-Variable Tate Genus-Change Product D_1 x D_2 (p = 3, N_4(F_81/F_3)):
+    Along s^q ray (q -> 0^+):  v(F_4.2) = (8 - 4q, 0) -> (8, -infty)
+    Boundary witness (X=1, Z=s, W=s^(3/2) sqrt(1+t) in O_H): v(F_4.2) = (8, 0) (EXACT MAX (8, 0) ATTAINED!)
+
+  [Candidate 4.3] 4-Variable Zero-Cancellation Phi_4 Coupled System (p = 2):
+    Ray eps=1/2 : v(F_4.3) = (1, 1)
+    Ray eps=1/4 : v(F_4.3) = (3/2, 1)
+    Ray eps=1/8 : v(F_4.3) = (7/4, 1)
+    Ray eps=1/16: v(F_4.3) = (15/8, 1)
+    At X_i = s^(1/2): v(F_4.3) = (2, 1) == EXACT GLOBAL MAX (2, 1) (beats entire ray!)
+
+  [Candidate 4.4] 4-Variable Cut-I Attack & Ray-Perturbation Jump (p = 2):
+    t-sequence k=1: v(F_4.4) = (4, 5) -> (4, +infty)
+    t-sequence k=2: v(F_4.4) = (4, 7) -> (4, +infty)
+    t-sequence k=3: v(F_4.4) = (4, 9) -> (4, +infty)
+    Boundary jump (X1=X3=1, X2=X4=s^2 in O_H^4): v(F_4.4) = (6, 3) == EXACT GLOBAL MAX (6, 3)!
+
+  [Candidate 4.5] 4-Variable Accumulating-Support Coefficient Polynomial (p = 2, q_k -> sqrt(2)-1):
+    p-basis closure check: X_1^2 + t X_2^2 = a_infty solved EXACTLY in O_H^2 via lambda_0, lambda_1!
+    Mod-4 obstruction test (a_obs = sum s^{q_k} t^2): capped at FIRST term q_1 = 2/5, exact max = (4/5, 4)!
+
+  [Candidate 4.6] 4-Variable Wild Artin-Schreier Product System (p = 2):
+    Along s^q ray (q -> 0^+): v(F_4.6) = (4 - 2q, 1) -> (4, -infty)
+    Fine-floor witness (X_2=t, X_4=s t^-1 in O_H): v(F_4.6) = (4, -1) == EXACT GLOBAL MAX (4, -1)!
+
+  [Candidate 4.7] @red-team-w4 §3 Target: 4-Var Polys with x_0 = sum s^(1-p^-k), x_1 = sum s^(1-p^-k) t^k:
+    p=2: x0_rt = sum_{k=1}^5 s^(1-2^-k) satisfies X^p - s^(p-1) X - s^(p-1) = -s^(2-2^-5) -> 0 in H!
+         Coupled 4-var N_4 system with x0, x1 at K=5: v(F) = (63/8, 0) -> +infty (EXACT ZERO in O_H^4 by spherical completeness!)
+    p=3: x0_rt = sum_{k=1}^5 s^(1-3^-k) satisfies X^p - s^(p-1) X - s^(p-1) = -s^(3-3^-5) -> 0 in H!
+         Coupled 4-var N_4 system with x0, x1 at K=5: v(F) = (2912/243, 0) -> +infty (EXACT ZERO in O_H^4 by spherical completeness!)
+
+PROBE 4A COMPLETE — ALL NON-POLYNOMIAL LEAST-VALUATION & n = 4 EXTREMALITY TESTS PASSED.

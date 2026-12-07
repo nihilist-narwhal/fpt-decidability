@@ -1,0 +1,98 @@
+==============================================================================
+[12A-1a] THEOREM WS-12.1 END-TO-END: DEGREE-5 WILD ACCUMULATING-SUPPORT
+         SURFACE V subset A^3_H (p = 2) WITH AN EXACT 3-COSET H_{sqrt(2)}-POINT
+==============================================================================
+Surface V subset A^3_H (deg 5, wild char 2, accumulating a_acc & b_acc in H):
+  M = w_c(F_Z(P*)) = 1*sqrt2 (coset +sqrt(2)+Q); 2M+1 = 1 + 2*sqrt2
+  2nd support elem of F_Z(P*) = 3 (coset 0+Q, DISJOINT from +sqrt(2)+Q!)
+  Strict well-ordered gap delta_gap = 3 + -1*sqrt2 (> 0)
+  Exact Q-cosets of P* below 2M+1: [Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1)] * sqrt(2) + Q (COUNT = 3!)
+  Support terms of Z* below 2M+1: 8 terms (includes all 6 accumulating b_acc terms in -sqrt(2)+Q!)
+  Fine v-valuations at P*: v(g3)=(4 + -1*sqrt2, 0) < v(g1)=(2*sqrt2, 0) < v(g2)=(2*sqrt2, 1)
+    (Note g1 and g2 share EXACT w_c = 2*sqrt(2) with v_t-tiebreak 0 < 1!)
+  [COARSE SLIDE FAILURE CHECK] q = 4 (|4 - sqrt(2)| > delta_gap): v_fine(F_Z) flipped to (Fraction(0, 1), 0) (from (sqrt(2), 0)!)
+
+  Exact Rational Sliding + Newton-Hensel Lift Table (Theorem WS-12.1):
+  q_n       | w_c(F_Z) | w_c(F(P0)) > 2*M_q | w_c(Delta Z) > w_c(g3) | F(Q) mod s^10 | Fine v-ineqs
+  ----------+----------+--------------------+------------------------+---------------+-------------
+  7/5       | 7/5      | 28/5    > 14/5     | 21/5      > 13/5       | EXACT 0       | PRESERVED!
+  17/12     | 17/12    | 67/12   > 17/6     | 25/6      > 31/12      | EXACT 0       | PRESERVED!
+  41/29     | 41/29    | 162/29  > 82/29    | 121/29    > 75/29      | EXACT 0       | PRESERVED!
+  99/70     | 99/70    | 391/70  > 99/35    | 146/35    > 181/70     | EXACT 0       | PRESERVED!
+  239/169   | 239/169  | 944/169 > 478/169  | 705/169   > 437/169    | EXACT 0       | PRESERVED!
+  [PASS 12A-1a] 5/5 fine Pell slides lifted to exact smooth H-points preserving ALL fine v-ineqs & w_c-equalities!
+
+==============================================================================
+[12A-1b] CODIM-2 (2x2 JACOBIAN det J_{Z,W}) DEGREE-5 WILD SURFACE V subset A^4_H
+         WITH MULTI-BASIS (sqrt(2), sqrt(3)) POINT & EXACT COSET COLLISION CHECK
+==============================================================================
+Codim-2 wild surface V = {F_1 = F_2 = 0} subset A^4_H (deg 5, p = 2):
+  M = w_c(det J_{Z,W}(P*)) = -1 + 2*sqrt2 (coset 2*sqrt(2)+Q, v_t = 2)
+  2nd support elem of det J  = 2 (coset 0+Q, DISJOINT from 2*sqrt(2)+Q!)
+  Strict well-ordered gap delta_gap = 3 + -2*sqrt2 (~0.1716)
+  Finite Q-cosets of P* below 2M+1 = -1 + 4*sqrt2: 24 distinct cosets in Z*sqrt(2)+Z*sqrt(3)+Q
+  [EXACT COSET COLLISION CHECK] Coarse slide (3/2, 7/4): 2*(3/2)-1 = 2 collides with t*s^2
+    -> det J leading term FLIPS from (2*sqrt(2)-1, v_t=2) to (Fraction(2, 1), 1) (v_t=1)!
+
+  Multi-Basis (sqrt(2), sqrt(3)) -> (q_n, r_n) Slide + 2x2 Hensel Table:
+  (q_n, r_n)          | v_fine(det J)  | min w_c(F) > 2M     | 2x2 Hensel mod s^7  | v_fine(Y^2+t*s)
+  --------------------+----------------+---------------------+---------------------+--------------------
+  (7/5, 7/4)          | (9/5    , 2)   | 11/2    > 18/5      | EXACT (0, 0)        | (4/5, 2) < (1, 1)
+  (17/12, 19/11)      | (11/6   , 2)   | 5239/957 > 11/3      | EXACT (0, 0)        | (5/6, 2) < (1, 1)
+  (41/29, 26/15)      | (53/29  , 2)   | 2389/435 > 106/29    | EXACT (0, 0)        | (24/29, 2) < (1, 1)
+  (99/70, 71/41)      | (64/35  , 2)   | 228398/41615 > 128/35    | EXACT (0, 0)        | (29/35, 2) < (1, 1)
+  [PASS 12A-1b] 4/4 multi-basis slides lifted via exact 2x2 Multivariate Hensel to V^sm(H)!
+
+==============================================================================
+[12A-2] UNBOUNDED-DIOPHANTINE PELL SERIES VS. INFINITE-COSET ARTIN-SCHREIER
+        SERIES UNDER RATIONAL SLIDING + ALGEBRAIC EQUATION COLLAPSE TEST
+==============================================================================
+Part (a) Exact Pell-Convergent Unbounded-Diophantine Well-Ordered Hahn Series:
+  Branch (+): gamma_j^+ = 1 + Q_{2j+1}*sqrt(2) - P_{2j+1} in (0, 1), strictly increasing (j = 0..7)
+  Branch (-): gamma_j^- = 2 + P_{2j}   - Q_{2j}*sqrt(2)   in (1, 2), strictly increasing (j = 1..8)
+  Combined X_{2-sided} has well-ordered support of order type omega*2 strictly inside (0, 2)!
+
+  Slide q      | Side    | Branch (+) j=0..7 behavior        | Branch (-) j=1..8 behavior        | X_{2-sided} well-ordered?
+  -------------+---------+-----------------------------------+-----------------------------------+--------------------------
+  7/5          | q < s2  | PLUNGES to -33456/5 (<0!)         | escapes >2 to 80792/5             | BROKEN (inf = -infty!)
+  41/29        | q < s2  | PLUNGES to -5712/29 (<0!)         | escapes >2 to 13918/29            | BROKEN (inf = -infty!)
+  239/169      | q < s2  | PLUNGES to -816/169 (<0!)         | escapes >2 to 2716/169            | BROKEN (inf = -infty!)
+  3/2          | q > s2  | escapes >1 to 40392               | PLUNGES to -195021/2 (<0!)        | BROKEN (inf = -infty!)
+  17/12        | q > s2  | escapes >1 to 1156                | PLUNGES to -33437/12 (<0!)        | BROKEN (inf = -infty!)
+  99/70        | q > s2  | escapes >1 to 1224/35             | PLUNGES to -5601/70 (<0!)         | BROKEN (inf = -infty!)
+
+  Explicit drop trajectory at q = 41/29 (< sqrt(2)), Branch (+): ['24/29', '28/29', '28/29', '24/29', '0', '-140/29', '-956/29', '-5712/29']
+  Explicit drop trajectory at q = 17/12 (> sqrt(2)), Branch (-): ['23/12', '23/12', '19/12', '-5/12', '-145/12', '-961/12', '-5717/12', '-33437/12']
+  [PASS 12A-2a] Verified exact 1-sided vs 2-sided unbounded-Diophantine obstruction!
+
+Part (b) Infinite-Coset Artin-Schreier Series y_AS = sum_{k>=1} s^{-sqrt(2)/p^k} (p = 2, 3)
+         & End-to-End Bounded-Coefficient Sliding on Wild Surface V_AS / H (p = 2):
+  p = 2: 8/8 exponents {-sqrt(2)/2^k} lie in 8 DISTINCT Q-cosets strictly < 0;
+         under ALL slides q in {7/5, 17/12, 41/29, 99/70} (both < and > sqrt(2)!),
+         strict well-ordering & exact AS identity y^2 - y = s^{-q} hold with distortion <= |q-sqrt(2)|/2!
+  p = 3: 8/8 exponents {-sqrt(2)/3^k} lie in 8 DISTINCT Q-cosets strictly < 0;
+         under ALL slides q in {7/5, 17/12, 41/29, 99/70} (both < and > sqrt(2)!),
+         strict well-ordering & exact AS identity y^3 - y = s^{-q} hold with distortion <= |q-sqrt(2)|/3!
+
+  Wild Surface V_AS: X*Y^2 + X*Y + 1 + s^2*a_acc*Z^3 + s^2*t*Z = 0 (p = 2):
+    q = 7/5    : y_neg(K=10) AS residual = s^(7161/5120), y_pos Hensel residual = EXACT 0 (mod s^12), dF/dY = s^(7/5) != 0!
+    q = 17/12  : y_neg(K=10) AS residual = s^(5797/4096), y_pos Hensel residual = EXACT 0 (mod s^12), dF/dY = s^(17/12) != 0!
+    q = 41/29  : y_neg(K=10) AS residual = s^(41943/29696), y_pos Hensel residual = EXACT 0 (mod s^12), dF/dY = s^(41/29) != 0!
+    q = 99/70  : y_neg(K=10) AS residual = s^(101277/71680), y_pos Hensel residual = EXACT 0 (mod s^12), dF/dY = s^(99/70) != 0!
+  [PASS 12A-2b] Infinite-coset Artin-Schreier point slides cleanly into V_AS^sm(H)!
+
+Part (c) Explicit Wild Algebraic Surface V_Dioph / H Satisfied by X_{2-sided} (p = 2):
+         F_Dioph(X, Y, Z) = s^2*Z + Z^3 + s*a_acc*X^2*Z + s^3*Y*Z^2 + t*X^2*Y + s^4*b_acc*Y^3 + s^5 = 0
+  Exact smooth H_{sqrt(2)}-point P* = (X_{2-sided}, Y*, Z*) on V_Dioph:
+    M = w_c(F_Z(P*)) = 2 => 2M + 1 = 5; ALL 16 terms of X_{2-sided} lie in (0, 2) << 5!
+    Z* inherits 17 distinct Q-cosets below 2M + 1 = 5 (both + and - Pell multiples!).
+    [NAIVE LINEAR SLIDE FAILS] q = 41/29 : w_c(X_sl) = -5712/29 < 0, w_c(F_Z) collapsed 2 -> -45638/29, w_c(F(P0)) = -68457/29 << 2M!
+    [NAIVE LINEAR SLIDE FAILS] q = 17/12 : w_c(X_sl) = -33437/12 < 0, w_c(F_Z) collapsed 2 -> -33425/6, w_c(F(P0)) = -33419/6 << 2M!
+    [COLLAPSE INTO H SUCCEEDS] Finite-prefix slide (j=0,1 at q=41/29): w_c(X_trunc) = 24/29,
+      w_c(F_Z) = 2 preserved, exact Hensel lift F_Dioph(Q) == 0 mod s^10 in V_Dioph^sm(H)!
+  [PASS 12A-2c] Confirmed exact structural dichotomy: naive linear sliding fails on X_{2-sided},
+                yet free-coordinate unbounded Diophantine points still collapse into H!
+
+==============================================================================
+ALL PROBE 12A ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

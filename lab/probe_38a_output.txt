@@ -1,0 +1,51 @@
+
+##############################################################################
+# PROBE 38A — FULL Th(F_p((t)),t): ABHYANKAR, IMMEDIATE CURVES, HAHN, & OAP
+##############################################################################
+
+==============================================================================
+PART [38A-1]: THM. 38A.1 (TRAP 38-1) — ALL-DIM (n=2,3) PURE ABHYANKAR CLOSURE
+==============================================================================
+    [Abh-n2] p=2, m_2=3 (Bezout u_2=2,v_2=1): 2-fold wild AS surface ORIGINAL == 0 mod t^130 (prec>2*24)!
+    [Abh-n2] p=3, m_2=2 (Bezout u_2=1,v_2=1): 2-fold wild AS surface ORIGINAL == 0 mod t^130 (prec>2*27)!
+    [Abh-n2] p=5, m_2=2 (Bezout u_2=1,v_2=2): 2-fold wild AS surface ORIGINAL == 0 mod t^130 (prec>2*45)!
+    [Abh-n3] p=2: 3-fold coupled wild AS (pi_1,pi_2,pi_3) ORIGINAL == 0 mod t^130!
+    [Abh-n3] p=3: 3-fold coupled wild AS (pi_1,pi_2,pi_3) ORIGINAL == 0 mod t^130!
+  [PASS 38A-1] Thm. 38A.1 & TRAP 38-1 (all-dim n=2,3 pure Abhyankar closure) verified!
+
+==============================================================================
+PART [38A-2]: THM. 38A.2(a) — KUMMER PARAMETER-SWAP & TRAP 38-2 COUNTEREXAMPLE
+==============================================================================
+    [TRAP38-2] p=2 cubic P(X)=(X-1)(X^2+X+t^-1+u) (2 not| 3): wild deg-2 AS factor irreducible over k^h(u)^h!
+    [Swap-p2] (p=2, m=3): y=x_Liouv -> Kummer x=(1+y^p-y)^(1/3) in k^h(y)^h, ORIG == 0 mod t^130 (gv=0)!
+    [Swap-p3] (p=3, m=2): y=x_Liouv -> Kummer x=(1+y^p-y)^(1/2) in k^h(y)^h, ORIG == 0 mod t^130 (gv=0)!
+    [Swap-p5] (p=5, m=2): y=x_Liouv -> Kummer x=(1+y^p-y)^(1/2) in k^h(y)^h, ORIG == 0 mod t^130 (gv=0)!
+  [PASS 38A-2] Thm. 38A.2(a) & TRAP 38-2 (Kummer parameter-swap collapse) verified!
+
+==============================================================================
+PART [38A-3]: THM. 38A.2(b) — BIDIRECTIONAL WILD CURVES & (Y^p-Y)-t(X^p-X)
+==============================================================================
+    [Bidir-p2] p=2 (M=24,25): rank=24/25 codim=1, M=25 codim=1 (Lambda(im)=0), immediate ORIG == 0 mod t^120!
+    [Bidir-p3] p=3 (M=24,25): rank=16/25 codim=9, M=25 codim=10 (Lambda(im)=0), immediate ORIG == 0 mod t^120!
+    [Bidir-p5] p=5 (M=25,24): rank=10/26 codim=16, M=24 codim=16 (Lambda(im)=0), immediate ORIG == 0 mod t^120!
+  [PASS 38A-3] Thm. 38A.2(b) (bidirectional wild immediate defect curves & cokernel law) verified!
+
+==============================================================================
+PART [38A-4]: THM. 38B.1 (A38A-2) — PUISEUX & TWISTED AS HAHN SPECIALIZATION
+==============================================================================
+    [Puis-d4] d=4, p in {2,3,5}: Puiseux s^(1/3)->t^5 specialized & Hensel-lifted ORIG == 0 mod t^120 (gv=0)!
+    [Puis-d5] d=5, p in {2,3,5}: Puiseux s^(1/3)->t^5 specialized & Hensel-lifted ORIG == 0 mod t^120 (gv=0)!
+    [Twist-p2] p=2: s_0=(t^-12-t^-6)^-1, ORIG == 0 mod t^120 (gv=0); multi-tail s_0^-3 & tower z_0 not in wp!
+    [Twist-p3] p=3: s_0=(t^-18-t^-6)^-1, ORIG == 0 mod t^120 (gv=0); multi-tail s_0^-2 & tower z_0 not in wp!
+    [Twist-p5] p=5: s_0=(t^-30-t^-6)^-1, ORIG == 0 mod t^120 (gv=0); multi-tail s_0^-2 & tower z_0 not in wp!
+  [PASS 38A-4] Thm. 38B.1 & A38A-2 (Puiseux/twisted-AS specialization & multi-tail obstructions) verified!
+
+==============================================================================
+PART [38A-5]: THM. 38B.2 (TRAP 38-3, A38A-3, 38E-PRE-1) — RIGIDITY & OAP
+==============================================================================
+    [Rig-p2] p=2: A38A-3 orbit law exact (mix=1 in wp, t not in wp); A38A-8 k^h OAP ok & M<H_3 rel.alg.cl non-OAP ([M:M^p]=p)!
+    [Rig-p3] p=3: A38A-3 orbit law exact (mix=1 in wp, t not in wp); A38A-8 k^h OAP ok & M<H_3 rel.alg.cl non-OAP ([M:M^p]=p)!
+    [Rig-p5] p=5: A38A-3 orbit law exact (mix=1 in wp, t not in wp); A38A-8 k^h OAP ok & M<H_3 rel.alg.cl non-OAP ([M:M^p]=p)!
+  [PASS 38A-5] Thm. 38B.2 (TRAP 38-3, 38E-PRE-1 non-OAP M<H_3, & K_0 vs H AE audit) verified!
+
+ALL 5 SUITES IN PROBE 38A PASSED (100% ZERO-FLOAT, ORIGINAL EQUATIONS VERIFIED)!

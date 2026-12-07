@@ -1,0 +1,13 @@
+# Lean / Lake build cache (7.3 GB locally — rebuild via `lake exe cache get` in cloud when Lean resumes)
+lean/.lake/
+.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,53 @@
+
+##############################################################################
+# PROBE 28A — CHAR-2 QUARTIC ENDGAME, MODE-IV TEMKIN, GABBER/SPRINGER & (MinJac)
+##############################################################################
+
+==============================================================================
+PART [28A-1]: WEAPON 1A — CHAR-2 CASE 0A (F_2 = U_1^2) -> 0B / S_3^{cone}
+==============================================================================
+    [1A-i]   Case 0A shifted L_1 != 0 (rank B_{T_2} = 2): ORIGINAL == 0 mod t^24, dF/dX_0 = t^2!
+    [1A-ii]  Case 0A subcase (i) (b=0, C_3'!=0 via shift Y1''=Y1'+v_1): ORIGINAL == 0 mod t^22, dF/dV_2 = t^4!
+    [1A-iii] Case 0A subcase (ii) (b=0, C_3'=0 -> 3-fold S_3^{cone} in P(2,1,1,1,1)): ORIGINAL == 0 mod t^24, dF/dX_0 = t^3!
+    [1A-iv]  Case 0A subcase (iii) (b = v_2 != 0 -> Case 0B F_2 = Y1''^2 + t v_2^2): ORIGINAL == 0 mod t^22!
+  [PASS 28A-1] All 4 Weapon-1A Case-0A branches verified on ORIGINAL char-2 d = 4 quartics!
+
+==============================================================================
+PART [28A-2]: WEAPON 1B — ALL-DEGREE (deg=8) UPGRADE CRUSHING S_3^{Br}
+==============================================================================
+    [S3-Br]  Verified S_3^{Br} = y_1^2 + t y_2^2 + w_2 y_1 + w_2^2 has 0 primitive K_0-roots (Brauer-locked)!
+    [1B-a]   Weapon 1B rank-4 T_2 (deg-8 B) crushes S_3^{Br}: ORIGINAL == 0 mod t^32, dF/dU_1 = t^3!
+    [1B-b]   Weapon 1B ANISOTROPIC rank-2 Form-2B (deg-8 B, odd-b_i trick): ORIGINAL == 0 mod t^44, dF/dU_2 = t^14!
+    [1B-c]   Norm-class rigidity: even-b_i eps_h = t gives v_H(h) = (2, 1) (odd v_t -> NOT a norm of L_{K_2^*}/K_2^*)!
+  [PASS 28A-2] Weapon 1B all-degree (deg=8) crushing of S_3^{Br} & norm rigidity verified!
+
+==============================================================================
+PART [28A-3]: WEAPON 1C — 2-BASIS BIJECTIVITY & OBSTACLES I & II PROBE
+==============================================================================
+    [1C-a]   2-basis bijection (256/256 mod t^8) + global nabla f_4 != 0 lift: ORIGINAL == 0 mod t^28, dF/dV_2 = t^3!
+    [1C-b]   Obstacle I PROBE (honoring TRAP 28-2(3) / A28A-3): sigma-odd (d/dsig=w_2^4), sigma-even non-square
+             (d/dw_3=sig^2 w_2^5), AND genuine all-even tower (1+sig^4)y_1^2+t y_2^2+w_2^2+sig^3 w_3^{10}=0
+             (collapsed in 1 step by rational absorption y_1=w_2/(1+sig^2)) ALL lift smoothly mod t^32!
+    [1C-c]   Obstacle II PROBE: deg-2 Brauer cone y_1^2 + w_2^2 y_1 + w_2^4 + t(y_2')^2 has 0 roots with
+             w_2 in O^x (ell_1=ell_2=0, Q_2=0, Weapon 1B bypassed!), while global escape (1,1,1,1,0,0) is smooth!
+  [PASS 28A-3] Weapon 1C & honest Obstacle I/II computational probe complete!
+
+==============================================================================
+PART [28A-4]: PROP. SA-28.1 (MODE-IV K_0^{1/p^m}-SMOOTH) & GABBER/SPRINGER
+==============================================================================
+    [4a]     Mode-IV point in C_0(M) (M = K_2^*(Z), t^{1/2} not in M -> TRAP 28-MODE-IV!) verified mod s^8,
+             specializes to cusp (t^{1/2}, 0) in C_0^{sing}(L_0); K_0^{1/2}-smooth Temkin Y_tilde_1 (m=1)
+             deforms U = 0 -> U = t^{1/2} giving LITERAL SMOOTH K_0^{1/2}-POINT (X=t, Y=t^{1/2}) on C_0!
+    [4b]     TRAP 28-GABBER + Springer (EKM 2008, Cor. 18.5, odd deg at p=2): on non-Galois 2^3=8=2+3+3 fiber,
+             anisotropic q_4 has 0/4095 primitive roots over odd-deg F_8((t)), vs. immediate root (1,w,0,0) over F_4((t))!
+  [PASS 28A-4] Prop. SA-28.1 Mode-IV smooth rescue & Springer odd-degree fiber bonus verified!
+
+==============================================================================
+PART [28A-5]: T_ext (MinJac) ON EXACT-d (s=0) TWISTED DESCENT D^{main}
+==============================================================================
+    [D-main] Singular mult-3 Q_tilde=(0,0,0) on dim-2 D^{main}: b^3 + b c^2 + t c^3 = 0 (J = 0):
+             (MinJac) drop v_H(dg/db): (Fraction(2, 1), 0) -> (Fraction(0, 1), 2); pi_0(R_0) in U(K_0) (Im_w==0 mod t^24, d_u=t^4)!
+    [D-obst] Honest Mode-III obstruction: D^{aniso} = b^2+bc+c^2+t(b^3+c^3) has 0/3 F_2-tangent rays!
+  [PASS 28A-5] T_ext (MinJac) exact-d twisted-descent lift & honest Mode-III boundary verified!
+
+ALL 5 SUITES IN PROBE 28A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

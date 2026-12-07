@@ -1,0 +1,49 @@
+
+##############################################################################
+# PROBE 36A — ALL-DIM WALLS A & B: p^b-INDUCTION, CARTIER A_M, CUSP-NORM, NO
+##############################################################################
+
+==============================================================================
+PART [36A-1]: SA-36.1 (THM. W36.1) — FLAG-1 MOORE U_P RESCUE & TRAP 36-1/36-2
+==============================================================================
+    [Flag1]  3D counterexample V_3 (p=2,3,5): dim(V_3^{I_bar})=1 (NO 2D quotient!) -> Moore U_P/I_bar ~= A^2_K!
+    [T36-1]  Non-split C_8 -> C_2 (d=2, p=2): exact order 8, d(gamma^2)=[[1,1],[0,1]], I_{sigma_0}=s^2*w*<w,s>
+             strictly non-principal at [1:0]; U_L invariant z^=v^2+v+t^{-1}*alpha_1 drops |I|: 4->2 (mod t^100)!
+  [PASS 36A-1] SA-36.1 (Thm. W36.1) Flag-1 rescue & TRAP 36-1/36-2 verified!
+
+==============================================================================
+PART [36A-2]: SA-36.1 (THM. W36.2) — INTERMEDIATE ORDER-p QUOTIENT INDUCTION
+==============================================================================
+    [Cp3-2]  Non-split C_8 -> C_2 (p=2) & C_27 -> C_3 (p=3): exact Witt W_2 order p^3, tangent-trivial,
+             smooth intermediate W_1=U_1/Z (w_2=u_2^p - u_1^{2p(p-1)} u_2) drops |I|: p^2->p (mod t^100)!
+    [Mix23]  Mixed-order non-split C_4 x C_2 -> C_2 (d=3, p=2, r=2<3): central Z=<g_2> drops |I|: 4->2 (mod t^100)!
+  [PASS 36A-2] SA-36.1 (Thm. W36.2) intermediate order-p quotient induction verified!
+
+==============================================================================
+PART [36A-3]: SA-36.2 (THM. S36.1) — CARTIER-FROBENIUS & ALL-(D,M) A_M ESCAPE
+==============================================================================
+    [A_M]    (D=2, M=1, d=3, p=2): det(A_M)=+1 (3 blowups) -> ORIGINAL == 0 mod t^100 (dF/dX_2 val=8)!
+    [A_M]    (D=3, M=2, d=4, p=2): det(A_M)=+1 (4 blowups) -> ORIGINAL == 0 mod t^100 (dF/dX_2 val=16)!
+    [A_M]    (D=5, M=3, d=4, p=3): det(A_M)=+1 (6 blowups) -> ORIGINAL == 0 mod t^150 (dF/dX_2 val=81)!
+    [A_M]    (D=3, M=4, d=5, p=3): det(A_M)=+1 (7 blowups) -> ORIGINAL == 0 mod t^177 (dF/dX_2 val=108)!
+    [A_M]    (D=2, M=2, d=4, p=5): det(A_M)=+1 (7 blowups) -> ORIGINAL == 0 mod t^335 (dF/dX_2 val=250)!
+    [A_M]    (D=5, M=3, d=5, p=5): det(A_M)=+1 (8 blowups) -> ORIGINAL == 0 mod t^460 (dF/dX_2 val=375)!
+  [PASS 36A-3] SA-36.2 (Thm. S36.1) Cartier-Frobenius & all-(D,M) SL_2(Z) escape verified!
+
+==============================================================================
+PART [36A-4]: SA-36.2 (THM. S36.2a) — SINGULAR-G_1 CUSP-NORM & TRAP 36-3 PARITY
+==============================================================================
+    [cusp-p2] (d=3, p=2): 512/512 1-step fail, pivot=(w_0, v_{2,1}) [det=+1] -> ORIGINAL == 0 mod t^105 (v(L)=1, dF/dX_2 val=26)!
+    [cusp-p3] (d=4, p=3): 512/512 1-step fail, pivot=(w_0, v_{1,1..2}) [det=2] -> ORIGINAL == 0 mod t^127 (v(L)=1, dF/dX_2 val=57)!
+    [cusp-p5] (d=5, p=5): 512/512 1-step fail, pivot=(w_0, v_{1,1..4}) [det=4] -> ORIGINAL == 0 mod t^271 (v(L)=9, dF/dX_2 val=195)!
+  [PASS 36A-4] SA-36.2 (Thm. S36.2a) singular-G_1 cusp-norm drop & TRAP 36-3 verified!
+
+==============================================================================
+PART [36A-5]: SA-36.2 (THM. S36.2b) — GLOBAL p^m*Gamma_v OBSTRUCTION-1 NO
+==============================================================================
+    [NO-p2]  Y^4 + t*N_{F_16/F_2}(X_1..X_4) = 0: 15/15 nonzero F_2^4 anisotropic, dN/dX_1!=0 -> V^{sm}(K)=empty!
+    [NO-p3]  Y^3 + t*N_{F_27/F_3}(X_1..X_3) = 0: 26/26 nonzero F_3^3 anisotropic, dN/dX_1!=0 -> V^{sm}(K)=empty!
+    [NO-p5]  Y^5 + t*N_{F_3125/F_5}(X_1..X_5) = 0: 3124/3124 nonzero F_5^5 anisotropic, dN/dX_1!=0 -> V^{sm}(K)=empty!
+  [PASS 36A-5] SA-36.2 (Thm. S36.2b) global p^m*Gamma_v Obstruction-1 NO certificates verified!
+
+ALL 5 SUITES IN PROBE 36A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

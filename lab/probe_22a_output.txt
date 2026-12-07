@@ -1,0 +1,66 @@
+==============================================================================
+PART [22A-1]: HIGH-DEGREE deg C = 4, 5, 6, 7 CHAR-2 & CHAR-3 AS SWEEP
+              SHARP p | D vs. p \nmid D CASE-R3 P_infty LAW (TRAP 22-1)
+==============================================================================
+
+--- [22A-1a] Case-R3 P_infty Law on W^p - W + t X^D + 1 = 0 (D = 4, 5, 6, 7; p = 2, 3) ---
+    [p=2, D=4 (p | D)]  1 - 4*m === 1 != 0 (mod 2) forall m>=1 => 100% ANISOTROPIC over F_2((t)) EVEN AT P_infty!
+    [p=2, D=6 (p | D)]  1 - 6*m === 1 != 0 (mod 2) forall m>=1 => 100% ANISOTROPIC over F_2((t)) EVEN AT P_infty!
+    [p=3, D=6 (p | D)]  1 - 6*m === 1 != 0 (mod 3) forall m>=1 => 100% ANISOTROPIC over F_3((t)) EVEN AT P_infty!
+    [p=2, D=5 (p\nmid D)] EXPLICIT K_0-POINT AT P_infty! X = t^-1 + t^2 + t^3 | W = t^-2 + t^-1 + t^8 + t^11 + ... | ORIGINAL === 0 mod t^48!
+    [p=2, D=7 (p\nmid D)] EXPLICIT K_0-POINT AT P_infty! X = t^-3 + t^12 + t^17 | W = t^-10 + t^-5 + t^10 + t^25 + ... | ORIGINAL === 0 mod t^48!
+    [p=3, D=4 (p\nmid D)] EXPLICIT K_0-POINT AT P_infty! X = t^-1 + 2*t + 2*t^2 | W = 2*t^-1 + 2*t^3 + t^5 + t^8 + ... | ORIGINAL === 0 mod t^48!
+    [p=3, D=5 (p\nmid D)] EXPLICIT K_0-POINT AT P_infty! X = t^-2 + t^6 + t^7 | W = 2*t^-3 + 2*t^-1 + t^7 + 2*t^8 + ... | ORIGINAL === 0 mod t^48!
+    [p=3, D=7 (p\nmid D)] EXPLICIT K_0-POINT AT P_infty! X = t^-1 + 2*t^3 + 2*t^5 | W = 2*t^-2 + t^6 + 2*t^10 + 2*t^16 + ... | ORIGINAL === 0 mod t^48!
+  [PASS 22A-1a] Sharp p | D vs. p \nmid D Case-R3 P_infty law verified across D = 4, 5, 6, 7 (p = 2, 3)!
+
+--- [22A-1b] High-Degree Anisotropic (p | D) Lacunary Extremality Sweep (AS2-D4, AS2-D6, AS3-D6) ---
+    [AS2-D4] X = 0                       | max_v = (Fraction(1, 1), 1)  | max_wc = 1
+    [AS2-D4] X = 1                       | max_v = (Fraction(0, 1), 1)  | max_wc = 0
+    [AS2-D4] X = t^(-1) [O_{H,w_c}]      | max_v = (Fraction(0, 1), -3) | max_wc = 0
+    [AS2-D4] X = x4_{1} [cut 1/4]        | max_v = (Fraction(3, 2), 1)  | max_wc = 3/2
+    [AS2-D4] X = x4_{2} [cut 3/8]        | max_v = (Fraction(63, 32), 1) | max_wc = 63/32
+    [AS2-D4] X = x4_* [ATTAINS (2,0)!]   | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [AS2-D6] X = 0                       | max_v = (Fraction(1, 1), 1)  | max_wc = 1
+    [AS2-D6] X = 1                       | max_v = (Fraction(0, 1), 1)  | max_wc = 0
+    [AS2-D6] X = t^(-1) [O_{H,w_c}]      | max_v = (Fraction(0, 1), -1) | max_wc = 0
+    [AS2-D6] X = y_{*,1} [cut 1/2]       | max_v = (Fraction(3, 2), 1)  | max_wc = 3/2
+    [AS2-D6] X = y_* [ATTAINS (2,0)!]    | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [AS3-D6] X = 0                       | max_v = (Fraction(2, 1), 1)  | max_wc = 2
+    [AS3-D6] X = 1                       | max_v = (Fraction(0, 1), 1)  | max_wc = 0
+    [AS3-D6] X = t^(-1) [O_{H,w_c}]      | max_v = (Fraction(0, 1), -2) | max_wc = 0
+    [AS3-D6] X = x3_{1} [cut 2/3]        | max_v = (Fraction(8, 3), 1)  | max_wc = 8/3
+    [AS3-D6] X = x3_* [ATTAINS (3,0)!]   | max_v = (Fraction(3, 1), 0)  | max_wc = 3
+  [PASS 22A-1b] High-degree anisotropic (p | D) lacunary families AS2-D4, AS2-D6, AS3-D6 ALL attain exact max (2,0)/(3,0) on BOTH (H, v) & (H, w_c)!
+
+==============================================================================
+PART [22A-2]: CHAR-2 GENUINE Y-CUBICS (TRAP 22-2), CHAR-3 NON-CONST B(X) Y^2,
+              AND n = 3 WILD DEGREE-3 EXTREMALITY SWEEP
+==============================================================================
+
+--- [22A-2a] Char-2 Genuine Y-Cubics: Out-of-O Root + TRAP 22-2 Double Critical Root ---
+    [C2Y3-1 Non-monic] (sY+1)*f_HC^(3) + s^3 X Y^2: linear root s^-1 outside O_{H,w_c}, attains exact (2, 0) at (y_*, x_*): (Fraction(2, 1), 0)!
+    [C2Y3-2a TRAP 22-2 square lc(P)] W^3 + s^2 W + s^3(1 + t X^3): zoom W=s+delta gives EXACT delta^3 + s delta^2 + s^3(1+tX^3), 100% zero-free on ALL H^2, max = (3, 0)!
+    [C2Y3-2b TRAP 22-2 non-sq lc(P)] Exact barycenter Y=W+sX reduces Y^3+sXY^2+(s^2X^2+ts^2)Y+... -> W^3+ts^2 W+ts^3+t^2 s^3 X^3, 100% zero-free on ALL H^2, attains exact max (3, 1)!
+  [PASS 22A-2a] Char-2 genuine Y-cubics (non-monic + TRAP 22-2 square & non-square lc(P)) verified 100% exactly!
+
+--- [22A-2b] Char-3 Non-Constant B(X) Y^2 (Thm. M21.1 Residual) ---
+    [C3-ncB] X=0, Y=0 [ATTAINS (4,1)]     | v_H(f) = (Fraction(4, 1), 1)
+    [C3-ncB] X=-s [B(-s)=0], Y=0          | v_H(f) = (Fraction(4, 1), 1)
+    [C3-ncB] X=s^(1/3), Y=s^(4/3) [bal]   | v_H(f) = (Fraction(4, 1), 0)
+    [C3-ncB] X=s^(1/3), Y=2*s^(4/3)       | v_H(f) = (Fraction(4, 1), 0)
+    [C3-ncB] X=t^(-1), Y=s*t^(-1)         | v_H(f) = (Fraction(3, 1), -3)
+    [C3-ncB] X=s^(7/5), Y=s^(17/12)       | v_H(f) = (Fraction(4, 1), 1)
+  [PASS 22A-2b] Char-3 non-constant B(X)=-(sX+s^2) cubic provably zero-free on ALL H^2 (8/8 F_3-aniso), attaining exact max (4, 1)!
+
+--- [22A-2c] n = 3 Wild Degree-3 Sweep (Char-2 O_{H,v} vs O_{H,w_c} Split & Char-3 All-H^3 Lock) ---
+    [W3-c2 p=2,n=3] O_{H,v}^3: 100% zero-free attaining (2,0) (drift u=t^-2 -> (Fraction(2, 1), -3)) | O_{H,w_c}^3: Z=t^-2+t+t^2 lifts EXACT ZERO on ORIGINAL f === 0 mod s^16!
+    [W3-c3 p=3,n=3] X=x3_*, Z=0 [ATTAINS (3,0)]   | max_v = (Fraction(3, 1), 0) | max_wc = 3
+    [W3-c3 p=3,n=3] X=x3_*, Z=1                   | max_v = (Fraction(3, 1), 0) | max_wc = 3
+    [W3-c3 p=3,n=3] X=x3_*, Z=t^(-2) [O_{H,w_c}]  | max_v = (Fraction(3, 1), -4) | max_wc = 3
+    [W3-c3 p=3,n=3] X=x3_*+s*t^(-1), Z=t^(-1)     | max_v = (Fraction(3, 1), -2) | max_wc = 3
+  [PASS 22A-2c] n = 3 wild degree-3 sweep verified (char-2 sharp O_{H,v} vs O_{H,w_c} split & char-3 all-O^3 lock)!
+
+==============================================================================
+ALL PROBE 22A CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

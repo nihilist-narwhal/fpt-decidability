@@ -1,0 +1,78 @@
+==============================================================================
+[14B-1] MOONSHOT TARGET M1: EXACT SYMBOLIC ITERATED lambda_alpha ON
+        WAVE-11 DEGENERACY-I WILD CYCLIC NORM FIBRATIONS (p = 2)
+==============================================================================
+  1. Regime M1-A (Unit Fiber Z_1=1+W_1, b=t + u_2^2 + t*u_3^2):
+     - Naive direct lambda_0, lambda_1: ord=(2, 2), Jacobian rank = 0/2 (multiplicity conserved!)
+     - Base-twist w_k = u_k^2 (Thm. M3.3): ord=(1, 1), Jacobian rank = 2/2 (SMOOTH W_Temkin AT 0!)
+  2. Regime M1-B (Non-Unit Fiber z_0, Z_1 in m, 4th-Power Base b = u_2^4 + t*u_3^4):
+     - 1-step base-twist w_k = u_k^2:      ord=(2, 2), Jacobian rank = 0/2 (still singular!)
+     - 2-step iterated lambda (W_k=u_k^4): ord=(1, 1), Jacobian rank = 2/2 (SMOOTH W^(2) AT 0!)
+  3. Regime M1-C (SHARP OBSTRUCTION: K_0^2-Aligned Base b = t + t^2*u_2^2 + u_3^2):
+     - Base-twist w_k = u_k^2: ord=(1, 2), Jacobian rank = 1/2 < 2 (SINGULAR!)
+       (Confirms Thm. M3.3 closes Degeneracy-I iff a base coeff lies in K_0 \ K_0^p; K_0^p-aligned base stays singular!)
+  [PASS 14B-1] Moonshot Target M1 exact reach & exact boundary verified!
+
+==============================================================================
+[14B-2] MOONSHOT TARGET M3: Thm. M4.1 WILD DEFECT & GLOBAL NON-LINEAR
+        w_c-ISOMETRIC SLIDING OF COUPLED (y, x, s) ON SINGULAR 4-FOLDS
+==============================================================================
+  1. Thm. M4.1 Exact Wild Artin-Schreier Defect Ratio (p=2, ell=3 & p=3, ell=2):
+     Verified w_c(x_{r+1}-x_r) / w_c(y_{r+1}-y_r) == p != 1 identically for r = 1..8!
+  2. Model M3-A (Singular 4-Fold V_{M3A} in A^5, p = 2, ell = 3):
+     Smooth H-point P: alpha_acc = 2/3 < 8/3 = 2*M_jac (naive Krasner truncation misses for ALL K!);
+     Global non-linear AS-preserving w_c-isometric slide lands in V_{M3A}^{sm}(H_{alg-disc}) (K=1..3, mod s^8)
+     AND transfers directly to exact smooth Q_0 in V_{M3A}^{sm}(F_2((t))) (mod t^20, dF/dX = 1+t)!
+  3. Model M3-B (Coupled 2-Equation Singular 4-Fold V_{M3B} in A^6, p = 2, ell = 3):
+     Coupled smooth H-point P (det J_{X,V} = s^6, alpha_acc = 2/3 < 2*M_jac) slides globally
+     and w_c-isometrically into V_{M3B}^{sm}(H_{alg-disc}) (K=1..3, G_1=G_2==0 mod s^10)!
+  [PASS 14B-2] Moonshot Target M3 global non-linear w_c-isometric sliding verified!
+
+==============================================================================
+[14B-3] EXACT d = 2 MIXED-B2 (p | I_L(C_{eta_1})) REFINED SWAN CONDUCTOR
+        & FEROCIOUS CONDUCTOR-COLLAPSE LAB (p = 2, 3)
+==============================================================================
+  Characteristic p = 2 (inside ferocious L' = H(alpha), alpha^p - alpha = t*s^{-2}):
+    Linear ranks at D=[2, 4, 6, 8, 12]:
+      Type I   [s^{-3}*W, rsw != 0]:            [1, 3, 5, 7, 11]  (EXACT D-1!)
+      Type IIA [s^{-2}*W^2+s^{-3}*W -> reduced]: [1, 3, 5, 7, 11]  (EXACT D-1, wp-reduction verified!)
+      Type IIB [s^{-2}*t*W^2, FEROCIOUS COLLAPSE]: [1, 3, 5, 7, 11]  (EXACT D-1, FULL SLOPE 1!)
+    Nonlinear density mu_D (D=1..9, deg d=3):
+      Type I   [s^{-3}*(W^d+t*W+1)]:      ['1/2', '1/4', '1/8', '1/16', '1/32', '1/64', '1/128', '1/256', '1/512']
+      Type IIB [s^{-2}*t*(1+W^2+W^d)]:    ['1', '1/2', '1/4', '1/8', '1/16', '1/32', '1/64', '1/128', '1/256']
+  Characteristic p = 3 (inside ferocious L' = H(alpha), alpha^p - alpha = t*s^{-3}):
+    Linear ranks at D=[2, 4, 6, 8, 12]:
+      Type I   [s^{-4}*W, rsw != 0]:            [1, 3, 5, 7, 11]  (EXACT D-1!)
+      Type IIA [s^{-3}*W^3+s^{-4}*W -> reduced]: [1, 3, 5, 7, 11]  (EXACT D-1, wp-reduction verified!)
+      Type IIB [s^{-3}*t*W^3, FEROCIOUS COLLAPSE]: [1, 3, 5, 7, 11]  (EXACT D-1, FULL SLOPE 1!)
+    Nonlinear density mu_D (D=1..6, deg d=2):
+      Type I   [s^{-4}*(W^d+t*W+1)]:      ['1/3', '2/9', '2/27', '2/81', '2/243', '2/729']
+      Type IIB [s^{-3}*t*(1+W^3+W^d)]:    ['1', '1/3', '1/9', '1/27', '1/81', '1/243']
+  [PASS 14B-3] Mixed-B2 Type I, Type II-A, and Ferocious Type II-B decay verified!
+
+==============================================================================
+[14B-4] EXACT CHAR-2 F_2((t))(T) QUADRATIC-FORM LOCAL-GLOBAL & RADICAL LAB
+        (Mission 14B + #188 Audit 14A: Smooth dim R_B=1 vs Singular dim R_B=3)
+==============================================================================
+  1. Smooth Type-(2, 1) Char-2 Forms (n = 5, dim R_B = 1, O(Q_T) = Sp_4) over F_2((t))(T):
+     b=t, a=T                            : local=v_T (odd v_T(T)=1)   -> LOCALLY ANISOTROPIC at v_T!
+     b=t, a=t*T                          : local=v_T (odd v_T(tT)=1)  -> LOCALLY ANISOTROPIC at v_T!
+     b=t, a=T^2+t [insep!]               : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+     b=t, a=T^2+T+1 [sep!]               : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+     b=t, a=t*(T^2+T+1)                  : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+     b=t, a=(1+t)*T^2+t                  : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+     b=T^2+t, a=t*(T^2+T+1) [twisted!]   : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+     b=T^2+t, a=(T^2+t)*(T^2+T+1)        : local=ALL places           -> GLOBALLY ISOTROPIC (exact F_2[t][T] witness!)
+  2. Singular Type-(1, 3) Char-2 Forms (n = 5, dim R_B = 3, non-reductive O(Q_T), #188 Trap A):
+     - q_2(0,1) + t*X_2^2 + T*X_3^2 + t*T*X_4^2:         ANISOTROPIC locally at v_T (2-basis {1,t,T,tT})!
+     - q_2(0,1) + t*X_2^2 + (T^2+T+1)*(X_3^2+t*X_4^2):   GLOBALLY ISOTROPIC via (T, 1, 0, 1, 0)!
+     - q_2(0,1) + t*X_2^2 + (T^2+t)*(X_3^2+t*X_4^2):     GLOBALLY ISOTROPIC via (T, 0, 1, 1, 0)!
+  3. Non-Singular Type-(3, 0) (n = 6, dim R_B = 0) & 2-Basis Control (n = 4):
+     - q_4(0..3) + T*q_2(4,5):       locally anisotropic at v_T (odd v_T(T)=1);
+     - q_4(0..3) + (T^2+t)*q_2(4,5): GLOBALLY ISOTROPIC via (T, 0, 1, 0, 1, 0)!
+     - 100% LGP consistency across all 13 char-2 F_2((t))(T) benchmarks (0 LGP counterexamples found!)
+  [PASS 14B-4] Char-2 F_2((t))(T) quadratic-form local-global & radical lab verified!
+
+==============================================================================
+ALL PROBE 14B ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

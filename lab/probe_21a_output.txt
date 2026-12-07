@@ -1,0 +1,83 @@
+==============================================================================
+PART [21A-1]: ALL-n ODD-p (n=3,4,5; p=3,5) & CHAR-2 (n=3,4) QUADRATICS
+              UNIMODULAR DIAGONALIZATION / SYMPLECTIC BLOCK LAB
+==============================================================================
+
+--- [21A-1a] Odd-p Unimodular GL_n(O)-Diagonalization (p = 3, 5; n = 3, 4, 5) ---
+    [Q-odd-3 p=3,n=3 O_{H,w_c}] diag vals = [(Fraction(1, 1), 0), (Fraction(1, 1), 0), (Fraction(2, 1), 2)] (100% GL_3(O) unimodular!)
+    [Q-odd-3 p=3,n=3 O_{H,v} ] diag vals = [(Fraction(1, 1), 0), (Fraction(1, 1), 0), (Fraction(2, 1), 2)] (100% GL_3(O) unimodular!)
+    [Q-odd-4 p=5,n=4 O_{H,w_c}] diag vals = [(Fraction(0, 1), 0), (Fraction(0, 1), 0), (Fraction(0, 1), 1), (Fraction(0, 1), 1)] (maximal C_2(2)=4 anisotropic norm form!)
+    [Q-odd-4 p=5,n=4 O_{H,v} ] diag vals = [(Fraction(0, 1), 0), (Fraction(0, 1), 0), (Fraction(0, 1), 1), (Fraction(0, 1), 1)] (maximal C_2(2)=4 anisotropic norm form!)
+  [PASS Q-odd-4] p=5, n=4 C_2(2)=4 boundary unimodularly diagonalized on BOTH O_{H,w_c} & O_{H,v}: verified exact universality zero (0,0,2s,0) of Q+ts^2, zero-free Q+t^-1 on O_{H,v}^4 (max (0,-1)), & zero-free n=3 X_1^2+2X_2^2+tX_3^2+2ts^2 on ALL H^3 (max (2,1))!
+  [PASS Q-odd-5] p=5, n=5 (> C_2(2)=4) unimodularly diagonalized & lifted isotropic (2,0,0,0,1) -> ORIGINAL f_5 == 0 mod s^16, t^44!
+
+--- [21A-1b] Char-2 Direct Min-Off-Diag GL_n(O) Symplectic Block-Diagonalization (n = 3, 4; TRAP 21-2) ---
+    [Q-c2-3 n=3 O_{H,w_c}] blocks = [(0, 1), (2,)] | diag vals = [(Fraction(0, 1), 0), (Fraction(0, 1), 1), (Fraction(0, 1), 2)], b_01 = (Fraction(1, 1), 0)
+    [Q-c2-3 n=3 O_{H,v} ] blocks = [(0, 1), (2,)] | diag vals = [(Fraction(0, 1), 0), (Fraction(0, 1), 1), (Fraction(0, 1), 2)], b_01 = (Fraction(1, 1), 0)
+    [Q-c2-3 TRAP 21-2(c) drift] X_1 = s^(1/2)*t^(-k) (k=1,2,4,8) -> v_H = [(Fraction(1, 1), -2), (Fraction(1, 1), -4), (Fraction(1, 1), -8), (Fraction(1, 1), -16)] (unbounded neg v_t, locked << (2,1)!)
+  [PASS Q-c2-3] Char-2 n=3 block-diagonalized on BOTH O_{H,w_c} & O_{H,v}; verified exact zero (s^(3/2),0,0) of Q+s^3 & zero-free (X_1^2+X_1 X_2+X_2^2)+t(X_3^2+sX_3+s^2) on ALL H^3 attaining max (2, 1)!
+    [Q-c2-4 n=4 O_{H,w_c}] blocks = [(0, 1), (2, 3)] | 2 anisotropic symplectic blocks (even/odd v_t separated)!
+    [Q-c2-4 n=4 O_{H,v} ] blocks = [(0, 1), (2, 3)] | 2 anisotropic symplectic blocks (even/odd v_t separated)!
+  [PASS Q-c2-4] Char-2 n=4 decoupled into 2 symplectic blocks; verified universality exact zero (0,0,s,0) of Q+ts^2 & zero-free Q+s^-1 on BOTH O_{H,v}^4 & O_{H,w_c}^4 attaining max (-1, 0)!
+  [PASS Q-c2-dom] Dominant off-diagonal w_c(b_12)=1 < min(w_c(a_1), w_c(a_2))=2 yields exact hyperbolic Hensel zero mod s^16!
+
+==============================================================================
+PART [21A-2]: WILD n = 2 SWEEP — NON-CONSTANT CHAR-2 DEG 3 (BOTH w_c & v)
+              & CHAR-3 NON-ADDITIVE Y-CUBICS VIA EXACT DEPRESSION alpha=C/B
+==============================================================================
+
+--- [21A-2a] Non-Constant (A(X), B(X)) Char-2 Deg 3 & Fine (H, v) Lift of f_{HC}^{(3)} ---
+    [NC-1] x = 0 [ATTAINS (2,0)]      | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-1] x = s [ATTAINS (2,0)]      | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-1] x = t*s [A(ts)=0]          | max_v = (Fraction(2, 1), 0)  | max_wc = None
+    [NC-1] x = s^2 [B(s^2)=0]         | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-1] x = t*s + s^(3/2)*t^(-2)   | max_v = (Fraction(2, 1), 0)  | max_wc = None
+    [NC-1] x = t*s + s^(3/2)*t^(-4)   | max_v = (Fraction(2, 1), 0)  | max_wc = None
+    [NC-1] x = 1                      | max_v = (Fraction(0, 1), 0)  | max_wc = 0
+    [NC-1] x = s^(1/2)*t^(-2)         | max_v = (Fraction(1, 1), -4) | max_wc = 1
+    [NC-1] x = s^(7/5)                | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-1] x = s^(17/12)              | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+  [PASS NC-1] Provably zero-free on O_{H,v}^2 (while O_{H,w_c} has Y~t^-1 root at & near A(ts)=0!), attains exact max (Fraction(2, 1), 0)!
+    [NC-2] x = 0 [ATTAINS (2,0)]      | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-2] x = 1                      | max_v = (Fraction(0, 1), 1)  | max_wc = 0
+    [NC-2] x = t^(-1) [O_{H,w_c}]     | max_v = (Fraction(0, 1), -1) | max_wc = 0
+    [NC-2] x = s                      | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-2] x = s*t^(-1)               | max_v = (Fraction(2, 1), -1) | max_wc = 2
+    [NC-2] x = s*t^(-3)               | max_v = (Fraction(2, 1), -5) | max_wc = 2
+    [NC-2] x = s^(1/2)*t^(-2)         | max_v = (Fraction(1, 1), -3) | max_wc = 1
+    [NC-2] x = s^(7/5)                | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+    [NC-2] x = s^(13/8)               | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+  [PASS NC-2] Irreducible non-constant A=1+sX, B=s(1+sX) zero-free on BOTH O_{H,v}^2 & O_{H,w_c}^2 (incl. X=t^-1), attains max (Fraction(2, 1), 0)!
+    [NC-3] X = 0                      | max_v = (Fraction(1, 1), 1)  | max_wc = 1
+    [NC-3] X = 1                      | max_v = (Fraction(0, 1), 1)  | max_wc = 0
+    [NC-3] X = y_{*,1} [cut 1/2]      | max_v = (Fraction(3, 2), 1)  | max_wc = 3/2
+    [NC-3] X = y_{*,2} [cut 3/4]      | max_v = (Fraction(63, 32), 1) | max_wc = 63/32
+    [NC-3] X = y_* [ATTAINS (2,0)!]   | max_v = (Fraction(2, 1), 0)  | max_wc = 2
+  [PASS NC-3] #340 f_{HC}^{(3)} climbs smoothly to exact fine (H, v) AND coarse (H, w_c) max (2, 0) at X = y_*!
+
+--- [21A-2b] Char-3 Non-Additive Y-Cubics via Exact Depression alpha = C/B & Reciprocal AS ---
+  [PASS NA3-1] Char-3 non-additive Y^3 - s Y^2 + s^3 + t s^4: reciprocal AS W^3 - W + 1 = 0 has c_{0,0}=1 locked (zero roots in H!), ATTAINS exact global max (3, 0) at Y = 0!
+    [NA3-2] x = 0                  | v(alpha)=None           | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), 3)
+    [NA3-2] x = 1                  | v(alpha)=(Fraction(2, 1), 1) | v(D_tilde)=(Fraction(3, 1), 0) | v(B^3)=(Fraction(3, 1), 0)
+    [NA3-2] x = -t*s [B(x)=0]      | B(x)=0 depressed -> v(D)=(Fraction(4, 1), 1), v(C)=(Fraction(4, 1), 2) (locked at (4, 1)!)
+    [NA3-2] x = s^(1/2)*t^(-1)     | v(alpha)=(Fraction(2, 1), 1) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(9, 2), -3)
+    [NA3-2] x = s^(1/2)*t^(-3)     | v(alpha)=(Fraction(2, 1), 1) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(9, 2), -9)
+    [NA3-2] x = s^(7/5)            | v(alpha)=(Fraction(12, 5), 0) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), 3)
+    [NA3-2 PL21-4 balance] X=s^(1/3), Y=s^(4/3): F_3-anisotropic v^3-wv^2+w^3 != 0 (8/8), direct val = (Fraction(4, 1), 0) < (4, 1)!
+  [PASS NA3-2] Exact char-3 depression alpha = C/B verified (2 B alpha + C === 0 mod 3) across B=0, balance scale, drifts & sqrt(2), capped & ATTAINED at (4, 1)!
+    [NA3-3] x = 0 [ATTAINS (4,1)]  | v(alpha)=None           | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), 3)
+    [NA3-3] x = 1                  | v(alpha)=(Fraction(2, 1), 1) | v(D_tilde)=(Fraction(3, 1), 0) | v(B^3)=(Fraction(3, 1), 0)
+    [NA3-3] x = s^(1/2)*t^(-1)     | v(alpha)=(Fraction(3, 2), 2) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), -6)
+    [NA3-3] x = s^(1/2)*t^(-3)     | v(alpha)=(Fraction(3, 2), 4) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), -18)
+    [NA3-3] x = s^(7/5)            | v(alpha)=(Fraction(12, 5), 0) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), 3)
+    [NA3-3] x = s^(13/8)           | v(alpha)=(Fraction(21, 8), 0) | v(D_tilde)=(Fraction(4, 1), 1) | v(B^3)=(Fraction(6, 1), 3)
+    [NA3-3 PL21-4 balance] X=s^(1/6), Y=s^(4/3): F_3-anisotropic v^3-w^2 v^2+w^6 != 0 (8/8), direct val = (Fraction(4, 1), 0) < (4, 1)!
+  [PASS NA3-3] Quadratic-B char-3 non-additive Y-cubic verified via exact alpha = C/B depression & balance scale, capped & ATTAINED at x = 0 with v_H = (4, 1)!
+    [NA3-4 Scale 1] Y^3 - s Y^2 + t s^4: tame quadratic locked by odd v_t at (4, 1) (at s^(3/2): (Fraction(4, 1), 0))!
+    [NA3-4 Scale 2] Y^3 - s Y^2 + s^3 + t s^4: reciprocal AS W^3 - W + 1 locked at (3, 0)!
+    [NA3-4 Scale 3] Y^3 - s^3 Y^2 + t s^2 Y + s^3 + t s^4: alpha = C/B = (Fraction(-1, 1), 1) NOT in O_{H,v}!, attains cube-dominated max (Fraction(3, 1), 1) at Y = -s!
+  [PASS NA3-4] TRAP 21-3 full 3-scale trichotomy & out-of-O critical point alpha = C/B verified 100% exactly!
+
+==============================================================================
+ALL PROBE 21A CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

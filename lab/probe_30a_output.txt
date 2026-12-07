@@ -1,0 +1,44 @@
+
+##############################################################################
+# PROBE 30A — ALL-DIM WALL A: MODE-IV JORDAN/NON-CM, KIRALY-LUTKEBOHMERT, SERRE
+##############################################################################
+
+==============================================================================
+PART [30A-1]: PROP. SA-30.1 — MODE-IV CODIM >= 2 & NON-CM QUOTIENTS
+==============================================================================
+    [1a]     d = 4, p = 2 Mode-IV double Jordan block: tau(P~_2)==sigma(P~_2), P_2^c in Y_0^{sm}(K_2^*), Q^c in Y_0^{sing}(K_0)!
+    [1b]     d = 4, p = 5 NON-CM 4x4 Jordan block (depth=3<4): Pascal Mode-IV lift verified, w_M=(0,1,2,3), I_1..I_3 in K_2^*!
+    [1c]     d = 6, p = 2 NON-CM triple Jordan block (depth=5<6): Mode-IV equivariance & codim-3 hit verified!
+  [PASS 30A-1] All 3 Prop. SA-30.1 Mode-IV codim >= 2 / non-CM witnesses verified!
+
+==============================================================================
+PART [30A-2]: N_I = R_w CHART STABILITY & EQUIVARIANT BLOWUP PRINCIPALIZATION
+==============================================================================
+    [2a]     N_I = R_w verified: p=2 w_M(tau(z)-z)=1 > 0; p=5 3 > 2!
+    [2b]     d = 4, p = 2 double Jordan block: 1-step blowup -> I'=(u_3) principal -> smooth K_0-lift on ORIGINAL Y_0!
+    [2c]     EXACT 3-STEP equivariant blowup principalization of NON-CM d=4, p=5 4x4 Jordan block:
+             ALL 4 differences divisible by v_3 with sigma(u_1)-u_1 = v_3*w_2 (w_2 unit!) -> I'''=(v_3) PRINCIPAL!
+  [PASS 30A-2] N_I = R_w stability & exact blowup principalization of Jordan / non-CM quotients verified!
+
+==============================================================================
+PART [30A-3]: KIRALY-LUTKEBOHMERT (2013) OVER SINGULAR {delta_1=0} IN d = 4
+==============================================================================
+    [KL13]   Singular hypersurface delta_1 = y_1^2+y_2^3+t y_3^4+y_1 y_2 y_3 in d = 4: I_{N_1}=(delta_1) principal
+             -> Z^2+Z=(t s^4)^{-1}: w_M(u_1)=0, res(u_1)=t^{-1/2} in K_0^{1/2}\K_0, X_1 -> t^{-1} in K_0 (Q^c SMOOTH)!
+  [PASS 30A-3] Kiraly-Lutkebohmert (2013) singular-hypersurface regularity in d = 4 verified!
+
+==============================================================================
+PART [30A-4]: DOWNSTAIRS WALL-A — SINGULAR {f_1=f_2=0} & SERRE (1968) (Z/2Z)^3
+==============================================================================
+    [4a]     d = 5 non-linear singular {f_1=f_2=0}: downstairs norm-linear lift (d/dX_1=f_2^2=t^4) -> ORIGINAL == 0!
+    [4b]     Char-2 (Z/2Z)^3 pseudoreflection quotient (Serre 1968 framework): C^2+x_3 x_4(x_3+x_4)C+x_3^2 A+x_4^2 B === 0!
+             (i) Downstairs (A,B)-linear lift smooth on ORIGINAL; (ii) Upstairs 1-step blowup -> I'_{<g_3>}=(x_3^2(1+v_4)) PRINCIPAL!
+  [PASS 30A-4] Downstairs Wall-A norm-linear & char-2 (Z/2Z)^3 (Serre 1968 framework) lifts verified!
+
+==============================================================================
+PART [30A-5]: WALL-A OBSTRUCTION #2 — NON-CYCLIC MINIMAL H-NORMAL IN A_4
+==============================================================================
+    [A4-obs] In H = (Z/2Z)^2 rtimes C_3 = A_4 (p=2, p nmid |Gamma_0|=3): 0/3 order-2 subgroups normal in H!
+  [PASS 30A-5] Non-cyclic minimal H-normal Wall-A Obstruction #2 verified!
+
+ALL 5 SUITES IN PROBE 30A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

@@ -1,0 +1,49 @@
+==============================================================================
+PART [19B-1]: (Ch-a) GENUS-1/2 WILD-DEFECT CURVES, (Ch-b) Z[1/2]*sqrt(2)
+              EMBEDDING & TRAP 19-1 DEFECT, AND #292 S_imm^{++} AUDIT
+==============================================================================
+
+--- [19B-1a] (Ch-a) Genus-1 Curve C_ell: (Z^2 + Z)(Y^2 + Y) = t & Genus-2 C_both ---
+    k=2: gamma_2 = 2*sqrt(2) - q_2 in (-2^(-2!), -2^(-2!-1)), sign=-1
+    k=3: gamma_3 = 3*sqrt(2) - q_3 in (-2^(-3!), -2^(-3!-1)), sign=-1
+    k=4: gamma_4 = 4*sqrt(2) - q_4 in (-2^(-4!), -2^(-4!-1)), sign=-1
+    k=5: gamma_5 = 5*sqrt(2) - q_5 in (-2^(-5!), -2^(-5!-1)), sign=-1
+  [PASS 1a-ell] Genus-1 C_ell: (Z^2+Z)(Y^2+Y)=t verified EXACT mod s^2 (442 terms, all in Q + Z*sqrt(2)!): wild deg-2 defect in Y-proj, Hensel-split in Z-proj, AND smooth K_0-point (y_k0, t^-1) verified mod t^42!
+  [PASS 1a-both] Genus-2 C_both: Y^2+Y=(Z^2+Z)^3 leaves unpeelable s^(5*g_2) + s^(2*g_2) in Q+Z*sqrt(2); H_R solution forces 2^(-r)*sqrt(2) denominators (first escape coeff 5/2*sqrt(2)) -> triggers (Ch-b)!
+
+--- [19B-1b] (Ch-b) Z[1/2]*sqrt(2) Tower, Pell Specializations, & TRAP 19-1 Defect ---
+    Pell q = 3/2    | tower x_m^2=x_{m-1} exact | 12-grid order preserved: False
+    Pell q = 7/5    | tower x_m^2=x_{m-1} exact | 12-grid order preserved: False
+    Pell q = 17/12  | tower x_m^2=x_{m-1} exact | 12-grid order preserved: False
+    Pell q = 41/29  | tower x_m^2=x_{m-1} exact | 12-grid order preserved: True
+    Pell q = 99/70  | tower x_m^2=x_{m-1} exact | 12-grid order preserved: True
+  [PASS 1b-defect] TRAP 19-1 verified: alpha_M = sum_{j=1}^M x_j^{-1} in H(x_M) subset E_inf satisfies wp(alpha_M) + x_0^{-1} = s^{-sqrt(2)/2^M} -> 0^- (independent AS defect over E_inf!)
+  [PASS 1b-split] Contrast verified: under EVERY rational specialization x_0 -> s^q, s^{-q} splits in maximal H via sum_{j>=1} s^{-q/2^j} (residual at -q/256 for M=8)!
+
+--- [19B-1c] #292 S_imm^{++}: Anti-Peel Audit, K_1-Prefix Compression, & Pure-DVR Lift ---
+    K=1: finite K_1-prefix (w(X3_K)=7/3) -> deg-4 etale fiber (dF/dX3=s0^15), ORIGINAL F_imm++ == 0 mod s0^(239/10)!
+    K=2: finite K_1-prefix (w(X3_K)=7/3) -> deg-4 etale fiber (dF/dX3=s0^15), ORIGINAL F_imm++ == 0 mod s0^(239/10)!
+    K=3: finite K_1-prefix (w(X3_K)=7/3) -> deg-4 etale fiber (dF/dX3=s0^15), ORIGINAL F_imm++ == 0 mod s0^(239/10)!
+  [PASS 1c] #292 S_imm++: Delta_trop = 20/3 re-verified; K=1,2,3 prefixes compress to deg-4 etale K_1-fibers (mod s0^(239/10)); AND nonzero pure-DVR (s0^7, s0, X3^*) lifts cleanly mod s0^56!
+
+==============================================================================
+PART [19B-2]: DEEP-JACOBIAN (2 M_J >= alpha_disc) & NON-RATIONAL INVARIANT
+              ENTANGLEMENT LAB (FRONTIER W18-B & TRAP 19-4(a))
+==============================================================================
+
+--- [19B-2.DJ1] #292 mu=0 Critical Ping-Pong 4-Fold V_ent (M_J = 54, 2 M_J = 108 >> 1!) ---
+    mu=0 ping-pong after 20 steps: (w4, w5) = (-1/3145728, -1/5242880) < (0, 0) (non-terminating!)
+    3-regime truncation crash (1,0), (0,1), (1,1) verified: 0 solutions in H^2 across all 3!
+  [PASS DJ-1] V_ent: 2-stage blow-up drops M_J: 54 -> 12 -> 0 (< alpha_disc/2 = 1/2);
+              Stage-2 2x2 Hensel (det J === 1) exact mod s^24 | pure-DVR (s,s,s,s) solves ORIGINAL G_1=G_2=0 mod s^48!
+
+--- [19B-2.DJ2] NEW Non-Rational omega^2-Invariant 4-Fold V_NR (M_J = 30, 2 M_J = 60 >> 1!) ---
+    3-regime truncation crash + empty local smooth K_0-slices on {X2=0} and {X3=0} verified!
+    Non-rational omega^2 cross-term s^(-16/15) verified in BOTH s^-4 I_1 and s^-4 I_2; [s^0] == (0, 0)!
+  [PASS DJ-2] V_NR: M_J=30 (2 M_J=60 >> 1), non-rational omega^2-invariants I_1, I_2 verified;
+              2-stage blow-up drops M_J: 30 -> 12 -> 0 (< 1/2), pole error -> 0^- (R=8: -1/240),
+              AND nonzero pure-DVR skeleton (s,s,s,s) solves ORIGINAL H_1=H_2=0 mod s^48!
+
+==============================================================================
+ALL PROBE 19B CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

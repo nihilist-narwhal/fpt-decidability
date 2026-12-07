@@ -1,0 +1,35 @@
+==============================================================================
+PART [22B-1]: CUBIC-IN-OMEGA (#374 Thm. M21.4) + w_c = 0 LOCK V_cub^(2)
+              SHOWDOWN LAB (HONORING TRAP 22-4!)
+==============================================================================
+
+--- [22B-1a] Smooth H-Point at X_1 = s on ORIGINAL F_i^{cub}, Step-1 Rigidity, & Gap-2 Destruction ---
+    [Smooth H-pt] ORIGINAL UNRESCALED F_1^{cub}..F_4^{cub} === 0 mod s^24 at X_1 = s (w_c(Y_i)=2, w_c(V_i)=7/4, dF_i/dY_i=s^5)!
+    [Step-1 Rigidity] det(M_Step1) = t^2 + t^7 + t^8 + t^10 + t^12 + t^13 (v_t=2 != 0, col1-2 minor v_t=1) => omega_gamma in K_0^4 & omega_0 in K_0^8!
+    [Gap-2 Destruction] Cross-orbit q = -9/4 kills w_1=1+t (lambda_1=1 + t + t^4 + t^8 + ... not in K_0^2); even w_1=(1+t)^4 hits neg absorber pollution w_c = -3/2 < 0!
+  [PASS 22B-1a] Homogenized 4-block cubic-in-Omega smooth H-point, Step-1 rigidity, & Gap-2 destruction verified!
+
+--- [22B-1b] LIVE w_c = 0 & w_c < 0 Showdown (Bare G_i vs. Homogenized F_i^{cub,+} + H_3) ---
+    [Bare G_i SHATTERED at X_1=t] Smooth F_2[[t]]-point in (m_{K_0,v_t}\{0})^9 | v_t(X_1,W_1..4,U_1..4) = [1, 2, 1, 1, 1, 1, 1, 1, 1] | ORIGINAL G_1..G_4 === 0 mod t^60, det J = t^12!
+    [Bare G_i^+ + H_3 SHATTERED at X_1=t^-1] v_t(X_1)=-1 solves H_3 & all 4 G_i^+ (showing X_1^{20} t^3 Y_i^4 is ESSENTIAL!)
+    [Exact F_2-LA Scan (1,023 pure-pole H_3-tails M=2..20, exact mod t^64)]
+      * (b_1..b_4)   + H_3: 0 / 1023 survivors (0/1023 TOTAL EXTINCTION!)
+      * (b_1..b_4^+) + H_3: 0 / 1023 survivors (0/1023 TOTAL EXTINCTION!) | b_4^+ c0-kills=0
+    [Full Infinite-Tail Exhaustion at M=4, c_1=1 (256 tails u in t F_2[[t]])] std=0/256, plus=0/256 => 100% UNCONDITIONAL K_0-extinction for ALL v_t(X_1) <= 6!
+  [PASS 22B-1b] Homogenized F_1^{cub}..F_4^{cub,+} + H_3 achieves 0/1023 pure-pole extinction (M=2..20) & 0/256 full-tail extinction at M=4 (unconditional K_0-extinction for all v_t(X_1) <= 6, all odd M, all M === 2 mod 4)!
+
+==============================================================================
+PART [22B-2]: GENUINE H < H_R (B3-i) MIXED (0, 1) 2D ALL-SLICE LAB
+              NAIVE v-OPEN BALL DISJOINTNESS vs. TWO-SIDED PELL SLIDING (TRAP 22-3)
+==============================================================================
+    [Smooth (B3-i) H_R-pt] X = s^sqrt(2): lifted EXACT smooth H_R-point! w_c(U - u_*) = Rad(5+4s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(5+6s2+0s3))!
+    [Pell slide q = 7/5   (< sqrt(2))] w_c(s^q - s^sqrt(2)) = Rad(7/5+0s2+0s3) < 2*sqrt(2) (naive ball empty!) | SLIDE -> smooth H-pt! w_c(U-u_q)=Rad(53/5+0s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(67/5+0s2+0s3))!
+    [Pell slide q = 41/29 (< sqrt(2))] w_c(s^q - s^sqrt(2)) = Rad(41/29+0s2+0s3) < 2*sqrt(2) (naive ball empty!) | SLIDE -> smooth H-pt! w_c(U-u_q)=Rad(309/29+0s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(391/29+0s2+0s3))!
+    [Pell slide q = 3/2   (> sqrt(2))] w_c(s^q - s^sqrt(2)) = Rad(0+1s2+0s3) < 2*sqrt(2) (naive ball empty!) | SLIDE -> smooth H-pt! w_c(U-u_q)=Rad(11+0s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(14+0s2+0s3))!
+    [Pell slide q = 17/12 (> sqrt(2))] w_c(s^q - s^sqrt(2)) = Rad(0+1s2+0s3) < 2*sqrt(2) (naive ball empty!) | SLIDE -> smooth H-pt! w_c(U-u_q)=Rad(32/3+0s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(27/2+0s2+0s3))!
+    [Pell slide q = 99/70 (> sqrt(2))] w_c(s^q - s^sqrt(2)) = Rad(0+1s2+0s3) < 2*sqrt(2) (naive ball empty!) | SLIDE -> smooth H-pt! w_c(U-u_q)=Rad(373/35+0s2+0s3), ORIGINAL G_mix === 0 mod s^(Rad(472/35+0s2+0s3))!
+  [PASS 22B-2] Genuine H < H_R (B3-i) surface G_mix confirmed: naive v-open Hensel ball misses H (TRAP 22-3), YET value-group sliding hits smooth H-points on ALL 5/5 two-sided Pell slices!
+
+==============================================================================
+ALL PROBE 22B CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

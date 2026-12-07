@@ -1,0 +1,46 @@
+
+##############################################################################
+# PROBE 33A — ALL-DIM WALLS A & B: NONLINEAR JET BLOWUP, V_d^(t), POLAR, HS
+##############################################################################
+
+==============================================================================
+PART [33A-1]: SA-33.1 — SINGLE ORBIT-BLOWUP PRINCIPALIZATION OF d sigma = I_d
+==============================================================================
+    [1a-nr]  Non-radial Case A (p=2, d=3): sigma*(u_j)=u_j/(1+u_j) -> 1 blowup at [t:1+t:1] gives I_sigma=<u_3> PRINCIPAL!
+    [1b-rd]  Radial Case B (p=2, d=3): sigma*(u_j)=u_j/(1+u_1+u_2+u_3) -> 1 blowup at [t:t:1] gives I_sigma=<u_3^2> PRINCIPAL!
+    [1c-C4]  Non-split C_4 (gamma*(u_j)=u_j/(1+alpha*u_j), gamma^2=sigma): I_sigma=<u_2> principal, s_1=u_1 u_2/(u_1+u_2) C_4-inv!
+  [PASS 33A-1] SA-33.1 single orbit-blowup principalization of tangent-trivial wild quotients verified!
+
+==============================================================================
+PART [33A-2]: SA-33.1 — NONLINEAR TRIANGULAR p^b-ARC ENGINE & RANK-1 TRAP
+==============================================================================
+    [2a-rk1] TRAP 33-RANK1-TANGENT-NONPRINCIPAL (d=4, p=2): height-2 I_sigma=<u_2,u_4^2> crushed by M_s-arc -> ORIGINAL == 0 mod t^60!
+    [2b-V4n] Nonlinear tangent-trivial V_4 (b=2, d=4): bottom-up M_s-arc satisfies g_1, g_2, g_1 g_2 & det = s^4(t+t^4) != 0 (avoids 3/3)!
+  [PASS 33A-2] SA-33.1 nonlinear triangular p^b-arc engine & rank-1 trap verified!
+
+==============================================================================
+PART [33A-3]: SA-33.2 — (p-1)-STEP AMBIENT BLOWUP RESOLVING V_d^{(t)}
+==============================================================================
+    [3a-43]  (d=4, p=3) V_4^{(t)}: 2-step blowup -> diag(1,t) at sigma=0 -> perturbed sigma=t^3 Newton-Hensel lifts ORIGINAL == 0 mod t^60!
+    [3b-82]  (d=8, p=2) V_8^{(t)}: 1-step blowup -> d/dy_7=1 at sigma=0 -> perturbed sigma=t^2 lifts ORIGINAL == 0 mod t^60 (dF/dX_5=t^6)!
+  [PASS 33A-3] SA-33.2 (p-1)-step ambient blowup resolution of V_d^{(t)} above V_d^{(t),sing}(K_0) verified!
+
+==============================================================================
+PART [33A-4]: SA-33.2 — UNIVERSAL POLAR B^q-SATURATION (p = 2, m = 2, q = 4)
+==============================================================================
+    [pol-B]  Polar W = A/B (p=2, m=2, q=4): B^4 === [B^4]_0*1 (ZERO tau^{1,2,3} parts, [B^4]_0 anisotropic norm);
+             A~ = B^3 A in O(V~) satisfies [A~]_c === [B^4]_0 * [W]_c (c=0..3) -> p_main absorbs 100% of polar syzygies!
+  [PASS 33A-4] SA-33.2 universal polar B^q-saturation verified!
+
+==============================================================================
+PART [33A-5]: SA-33.2 — ALL-HEIGHT m >= 2 LUCAS-HASSE-SCHMIDT KERNEL
+==============================================================================
+    [HS-p2m2] (p=2, m=2, q=4): 2 Lucas-HS operators D_tau^{(p^j)} well-defined, detect all 3/3 c>=1,
+              exact kernel transition Z^{p^r} (r=0..1 detected at j=r; Z^4 killed by all 2/2)!
+    [HS-p2m3] (p=2, m=3, q=8): 3 Lucas-HS operators D_tau^{(p^j)} well-defined, detect all 7/7 c>=1,
+              exact kernel transition Z^{p^r} (r=0..2 detected at j=r; Z^8 killed by all 3/3)!
+    [HS-p3m2] (p=3, m=2, q=9): 2 Lucas-HS operators D_tau^{(p^j)} well-defined, detect all 8/8 c>=1,
+              exact kernel transition Z^{p^r} (r=0..1 detected at j=r; Z^9 killed by all 2/2)!
+  [PASS 33A-5] SA-33.2 all-height m >= 2 Lucas-Hasse-Schmidt derivation kernel verified!
+
+ALL 5 SUITES IN PROBE 33A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

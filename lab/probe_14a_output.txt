@@ -1,0 +1,50 @@
+==============================================================================
+[14A-1] EXHAUSTIVE STRESS-TEST OF ALL 4 SURVIVING r = 4, n = 17 SUB-BANDS
+        (notes/c2_wave13.md §2.5) OVER K_0 = F_3((t))
+==============================================================================
+  Sub-Band 1 [s=3, m=2 Dual-Quadric Tangency, rank(q_4|_U) in {5,6}]: 12/12 EXACT SMOOTH K_0-ZEROS!
+    (Mechanisms: B_{q_4}(v^*, u_1)!=0 [6/6] closed-form u_1 linear pivot; B_{q_4}(v^*, u_1)==0 [6/6] jump to u_1 -> s(u_1)=2!)
+  Sub-Band 2 [s=3, m=1 Collapsed V_*(x): d_2<=8 & rank-4 aniso]: 18/18 EXACT SMOOTH K_0-ZEROS!
+    (Mechanisms: Wall 2a [9/9] point-jump to R_34; Wall 2b [9/9] activate Z_1=1 off V_* -> linear Z_3, Z_k, Z_16 + F_3((t)) quadratic!)
+  Sub-Band 3 [s=3, m=0 All-Order Cone-Hit Miss + deg M_3 Wall]:  15/15 EXACT SMOOTH K_0-ZEROS!
+    (Mechanism: point-jumping into rad(M_3) subset R_0 [dim >= 3] drops cuts on Q_1 -> Thm. C2-12.3(1)!)
+  Sub-Band 4A [s=2 Subcase 2.2, Q_1|_{H_0} aniso]:               12/12 EXACT SMOOTH K_0-ZEROS!
+  Sub-Band 4B [s=2 Subcase 2.3 d_2 in {13,14,15,16}, Q_1|_{H_0} aniso]: 16/16 EXACT SMOOTH K_0-ZEROS!
+    (Mechanism: activating L_3/L_4 hyperbolic planes kills Q_1 & Q_3/Q_4 linearly, leaving 2 quadrics in >= 12 vars!)
+  [PASS 14A-1] GRAND TOTAL ACROSS ALL 4 FINAL r=4 SUB-BANDS: 73/73 SMOOTH K_0-ZEROS (0 SURVIVORS!)
+
+==============================================================================
+[14A-2] HOSTILE (W-3a) & (W-3b) GLOBALLY SMOOTH CHAR-2 DEL PEZZO d = 4
+        BENCHMARKS (notes/wild_surface_wave13.md §3.3)
+==============================================================================
+  1. (W-3a) Globally Smooth Char-2 dP4 (Res != 0, w_c = 4):
+     bar Q_1 has e_4 in rad(bar Q_1), a_1*q_2(e_4)^2 = t omitted by q_1|_{H_0};
+     H_{sqrt(2)}-point P* (Z_2=s^sqrt(2)) verified mod s^10 -> lifts via s-blowup (Z_4~s, Z_1~s^2)
+     to EXACT SMOOTH Q in S_{W-3a}(H) on ORIGINAL Q_1=Q_2==0 mod s^14 (w_c(det J) = 1)!
+  2. (W-3b-i) [dim R_0 = 1, totally singular q_1|_{H_0} = Z_2^2 + t*Z_3^2]:
+     Globally smooth (Res != 0, w_c = 8); H_{sqrt(2)}-point verified mod s^10 ->
+     EXACT SMOOTH Q in S(H) on ORIGINAL Q_1=Q_2==0 mod s^14 (w_c(det J) = 1)!
+  2. (W-3b-ii) [dim R_0 = 2, totally singular q_1|_{H_0} = Z_2^2, M_1|_{R_0} == 0]:
+     Globally smooth (Res != 0, w_c = 12); H_{sqrt(2)}-point verified mod s^10 ->
+     EXACT SMOOTH Q in S(H) on ORIGINAL Q_1=Q_2==0 mod s^14 (w_c(det J) = 1)!
+  [PASS 14A-2] All (W-3a) & (W-3b) globally smooth char-2 dP4 models verified!
+
+==============================================================================
+[14A-3] DEPTH-2 NON-CONSTANT-K_0 C_4-WITT TOWERS & GENUINE WILD p-DEFECT
+        NON-SOLVABLE S_5 (CONTAINING A_5!) COVERS AT p = 2, 3, 5
+==============================================================================
+  1. Coupled Non-Constant-K_0 Depth-2 C_4-Witt Tower (p = 2):
+       a_1 = X^{-1} + t^{-1}*s^{5/3},  a_2 = (t^{-1}+t)*s^3*X
+       H_{sqrt(2)} splits (5/3 - sqrt(2) > 0); Trap BS-1 FAILS at q=2 (Phi_neg_s) & q=5/3 (Psi_s0);
+       Branch-Switching Sliding to ALL 6/6 Pell convergents in H: PASS!
+  2A. WILD p=2 S_5 x C_2 Cover (ram index 4=2^2 at X=0): X^2*Y^5 + Y^4 + X*Y^2 + (1 + t^{-1}*s^2*X)*Y + X^{-1} = 0
+      Cert over F_16: X=1 (5,), X=u (2,3), X=u^3 (1,4) => G_geom = S_5 (120); H_{sqrt(2)} + 6/6 Pell slides: PASS!
+  2B. WILD p=3 S_5 x C_3 Cover (ram index 3 at X=0): 2*X^2*Y^5 + X^2*Y^4 + Y^3 + 2*X*Y^2 + (-1+X+t^{-1}*s^2*X)*Y - X^{-1} = 0
+      Cert over F_9: {(5,), (2,3), (1,4)} => G_geom = S_5 (120); H_{sqrt(2)} + 6/6 Pell slides: PASS!
+  2C. WILD p=5 S_5 x C_5 Cover (ram index 5 at X=0): Y^5 - X*Y^2 + (-1 + X + t^{-1}*s^2*X)*Y - X^{-1} = 0
+      Cert over F_25: X=u (1,1,3), X=2u (5,), X=1+2u (1,4) => G_geom = S_5 (120); H_{sqrt(2)} + 6/6 Pell slides: PASS!
+  [PASS 14A-3] Depth-2 C_4-Witt + ALL 3 wild p-defect G_geom=S_5 covers (p=2,3,5; 18/18 Pell slides) verified!
+
+==============================================================================
+ALL PROBE 14A ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

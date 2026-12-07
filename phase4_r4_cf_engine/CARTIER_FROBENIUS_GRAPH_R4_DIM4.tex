@@ -1,0 +1,616 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,enumitem}
+\usepackage[margin=1in]{geometry}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Fp}{\mathbb{F}_p}
+\newcommand{\Ftwo}{\mathbb{F}_2}
+\newcommand{\A}{\mathbb{A}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Ocal}{\mathcal{O}}
+\newcommand{\mfrak}{\mathfrak{m}}
+\newcommand{\Eexc}{\mathcal{E}_{\mathrm{exc}}}
+\newcommand{\Utr}{\mathcal{U}_{\mathrm{tr}}}
+\newcommand{\res}{\operatorname{res}}
+\newcommand{\mult}{\operatorname{mult}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\triv}{\mathrm{triv}}
+\newcommand{\sm}{\mathrm{sm}}
+
+\title[Cartier--Frobenius Graph Slicing for $(\mathrm{R}4)$ in Dimension 4]{%
+  Valuation-Guided Birational Slicing and the Cartier--Frobenius Graph Reduction
+  for $(\mathrm{R}4)$ in Dimension 4 over $\Fp((t))$}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let $K_1 = \Fp((t))$ and let $(K_2, w)$ be a Henselian valued extension of
+$(K_1, \triv)$ with residue field $K_2 w = K_1$. To deduce $W(K_1) \neq \emptyset$
+from $W(K_2) \neq \emptyset$ for a smooth geometrically integral $4$-fold $W/K_1$
+(the dimension-$4$ case of Anscombe--Dittmann--Fehm's hypothesis $(\mathrm{R}4)$),
+full resolution of singularities of $W$ is unnecessary: by Cossart--Piltant
+resolution in dimension $\le 3$ and Pop largeness of $K_1$, it suffices to reach
+a smooth $3$-fold slice on any $K_1$-birational model of $W$.
+We prove: (1) a sharpened Hasse--Schmidt coordinate-slicing criterion
+(\emph{Lemma~$\mathrm{S1}^+$}) cutting the Hensel valuation threshold in half from
+$2 w_{\min J}$ to $w_{\min J}$; (2) exact weighted Jacobian transformation laws and
+an $\mathrm{S1}^+$ conservation law on anisotropic $t$-imperfect cones;
+(3) an explicit family of polynomial-Puiseux Zeno cascades on a fixed smooth $4$-fold
+proving that standard point blowups cannot admit any bounded-delay descent; and
+(4) a $6$-operation \emph{Dynamic Cartier--Frobenius Graph} reduction system
+$\mathcal{R}_{\mathrm{CF}}$ in $\A^{4+k}_{K_1}$, equipped with two excess-component-free
+exit theorems (\emph{Guard~7}), which reduces dimension-$4$ $(\mathrm{R}4)$ over
+$\Fp((t))$ to two discrete termination lemmas and certifies $25/25$ adversarial
+dimension-$4$ benchmarks symbolically.
+\end{abstract}
+
+%===============================================================================
+\section{Setup and the Dimension-3 Exit Bridge}
+%===============================================================================
+
+Throughout, let $p$ be prime, let $K_1 = \Fp((t))$ (so $[K_1 : K_1^p] = p$ with
+$p$-basis $\{1, t, \dots, t^{p-1}\}$), and let $(K_2, w)$ be a Henselian valued
+field extending $(K_1, \triv)$ with valuation ring $\Ocal_w := \Ocal_{K_2, w}$,
+maximal ideal $\mfrak_w$, value group $\Gamma_w = w(K_2^\times)$, and residue
+field $K_2 w = K_1$. Write $\res : \Ocal_w \to K_1$ for the canonical residue
+homomorphism; since $w|_{K_1^\times} = 0$, we have $K_1 \subset \Ocal_w$ and
+$\res|_{K_1} = \mathrm{id}_{K_1}$ (giving $\bar{a} := \res(a) \in K_1$ for every
+$a \in \Ocal_w$).
+
+\begin{lemma}[Algebraic closedness and the $\dim \le 3$ Cossart--Piltant exit]
+\label{lem:dim3-bridge}
+Let $(K_2, w)$ be a Henselian extension of $(K_1, \triv)$ with $K_2 w = K_1$,
+where $K_1 = \Fp((t))$.
+\begin{enumerate}[label=(\roman*)]
+  \item $K_1$ is relatively algebraically closed in $K_2$.
+  \item Let $S$ be a reduced $K_1$-scheme of finite type carrying a point
+    $Q_2 \in S(K_2)$ at which $S \to \Spec(K_1)$ is smooth of relative dimension
+    $d \le 3$. Let $S_0$ be the unique irreducible component of $S$ containing the
+    image of $Q_2$. Then $S_0$ is geometrically integral of dimension $d$ over
+    $K_1$, and $(S_0)_{\sm}(K_1)$ is Zariski-dense in $S_0$.
+  \item In particular, if $W/K_1$ is a $K_1$-variety birational to a $K_1$-scheme
+    $V$ via an isomorphism $V \cap U \xrightarrow{\sim} W_0 \subset W$ on a
+    Zariski-open $U \subset V$, and $S \subset V$ is a closed $K_1$-subscheme
+    carrying $Q_2 \in (S \cap U)(K_2)$ at which $S$ is $K_1$-smooth of dimension
+    $d \le 3$, then $W(K_1) \neq \emptyset$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(i) If $\alpha \in K_2$ is algebraic over $K_1$, the unique extension of the
+trivial valuation on $K_1$ to the finite extension $K_1(\alpha)$ is trivial.
+Hence $K_1(\alpha) \subset \Ocal_w$, and $\res|_{K_1(\alpha)} : K_1(\alpha) \to K_1$
+is a $K_1$-algebra injection, forcing $K_1(\alpha) = K_1$.
+
+(ii) Since $S \to \Spec(K_1)$ is smooth of relative dimension $d$ at $Q_2$, the
+open subscheme $S_{\sm} \cap S_0$ is nonempty, smooth of dimension $d$, and
+irreducible over $K_1$. Thus $L := H^0(S_{\sm} \cap S_0, \Ocal)$ is a finite
+separable field extension of $K_1$ (the constant field of $S_0$) admitting a
+$K_1$-embedding $L \hookrightarrow K_2$ via $Q_2$. By (i), $L = K_1$, so
+$S_{\sm} \cap S_0$ is geometrically connected and geometrically regular, hence
+$S_0$ is geometrically integral of dimension $d \le 3$ over $K_1$.
+
+By Cossart--Piltant resolution of singularities in dimension $\le 3$
+\cite{CP08,CP09,CP19}, $S_0$ admits a smooth projective birational model
+$\widetilde{S}_0 \to S_0$ over $K_1$ which is an isomorphism over
+$S_{\sm} \cap S_0$. Hence $Q_2$ lifts to $\widetilde{Q}_2 \in \widetilde{S}_0(K_2)$.
+By the valuative criterion of properness,
+$\widetilde{S}_0(K_2) = \widetilde{S}_0(\Ocal_w)$; composing with
+$\res : \Ocal_w \to K_1$ yields a $K_1$-point $Q_0 \in \widetilde{S}_0(K_1)$,
+which is smooth since $\widetilde{S}_0/K_1$ is smooth. Because $K_1 = \Fp((t))$
+is Henselian, hence large in the sense of Pop \cite{Pop96}, smooth $K_1$-points
+are Zariski-dense in $\widetilde{S}_0$, hence $(S_0)_{\sm}(K_1)$ is Zariski-dense
+in $S_0$.
+
+(iii) Since $Q_2 \in (S_0 \cap U)(K_2)$, the open set $S_0 \cap U$ is nonempty in
+$S_0$. By (ii), $(S_0)_{\sm}(K_1) \cap U \neq \emptyset$, mapping into $W(K_1)$.
+\end{proof}
+
+%===============================================================================
+\section{Sharpened Coordinate Slicing and Weighted Jacobian Laws}
+%===============================================================================
+
+\begin{theorem}[Sharpened Taylor--Hensel Coordinate Slicing: Lemma $\mathrm{S1}^+$]
+\label{thm:S1-plus}
+Let $F \in K_1[x_0, \dots, x_d]$ define $V = \{F = 0\} \subset \A^{d+1}_{K_1}$,
+and let $P = (a_0, \dots, a_d) \in \Ocal_w^{d+1}$. Set
+\[
+  w_{\min J} := \min_{0 \le k \le d} w\!\left(\frac{\partial F}{\partial x_k}(P)\right)
+  = w\!\left(\frac{\partial F}{\partial x_{k_*}}(P)\right),
+\]
+and assume $w_{\min J} < \infty$ and $w(F(P)) > 2 w_{\min J}$. If there exists an
+index $j \neq k_*$ such that
+\begin{equation}\label{eq:S1plus-cond}
+  w(a_j - \bar{a}_j) > w_{\min J},
+\end{equation}
+then there exists a unique $a'_{k_*} \in \Ocal_w$ with
+$w(a'_{k_*} - a_{k_*}) > w_{\min J}$ such that
+$P' := (a_0, \dots, a'_{k_*}, \dots, \bar{a}_j, \dots, a_d)$ satisfies
+$F(P') = 0$ and $w(\partial_{k_*} F(P')) = w_{\min J}$. In particular, $P'$ is a
+$K_1$-smooth $K_2$-point of the $(d-1)$-dimensional hypersurface slice
+$V \cap \{x_j = \bar{a}_j\} \subset \A^d_{K_1}$. For $d = 4$, if $V$ is birational
+to $W/K_1$ and $P$ avoids the birational exceptional locus $D$ with
+$w(a_j - \bar{a}_j) - w_{\min J} > w(D(P))$, then $W(K_1) \neq \emptyset$.
+\end{theorem}
+
+\begin{proof}
+Since $P \in \Ocal_w^{d+1}$ and $F$ has coefficients in $K_1 \subset \Ocal_w$
+with $w|_{K_1^\times} = 0$, we have $w_{\min J} \ge 0$, and every Hasse--Schmidt
+derivative $D_j^{(m)} G \in K_1[x_0, \dots, x_d]$ ($m \ge 0$, defined in all
+characteristics via $D_j^{(m)}(x_j^n) = \binom{n}{m} x_j^{n-m}$) satisfies
+$w((D_j^{(m)} G)(P)) \ge 0$.
+
+Put $\delta_j := \bar{a}_j - a_j \in \mfrak_w$, so $w(\delta_j) > w_{\min J} \ge 0$,
+and consider $g(z) := F(P + \delta_j e_j + z e_{k_*}) \in \Ocal_w[z]$. Expanding
+in $\delta_j$ at $z = 0$ gives
+\[
+  g(0) = F(P) + \frac{\partial F}{\partial x_j}(P)\,\delta_j
+         + \sum_{m \ge 2} (D_j^{(m)} F)(P)\,\delta_j^m.
+\]
+Here $w(F(P)) > 2 w_{\min J}$ by hypothesis;
+$w(\partial_j F(P)\,\delta_j) \ge w_{\min J} + w(\delta_j) > 2 w_{\min J}$ by
+definition of $w_{\min J}$; and for $m \ge 2$,
+$w((D_j^{(m)} F)(P)\,\delta_j^m) \ge m w(\delta_j) \ge 2 w(\delta_j) > 2 w_{\min J}$.
+Thus $w(g(0)) > 2 w_{\min J}$. Next,
+\[
+  g'(0) = \frac{\partial F}{\partial x_{k_*}}(P)
+          + \sum_{m \ge 1} \big(D_j^{(m)} \partial_{k_*} F\big)(P)\,\delta_j^m.
+\]
+For $m \ge 1$, $w((D_j^{(m)} \partial_{k_*} F)(P)\,\delta_j^m) \ge w(\delta_j) > w_{\min J}
+= w(\partial_{k_*} F(P))$, so the ultrametric equality gives
+$w(g'(0)) = w_{\min J}$. Therefore $w(g(0)) > 2 w(g'(0))$. By univariate Hensel's
+Lemma in $(K_2, w)$, there exists a unique $z_0 \in \Ocal_w$ with
+$w(z_0) \ge w(g(0)) - w_{\min J} > w_{\min J}$ such that $g(z_0) = 0$ and
+$w(g'(z_0)) = w_{\min J} < \infty$. Setting $a'_{k_*} := a_{k_*} + z_0$ gives
+$F(P') = 0$ and $\partial_{k_*} F(P') = g'(z_0) \neq 0$, so $V \cap \{x_j = \bar{a}_j\}$
+is $K_1$-smooth of dimension $d - 1$ at $P'$. Finally, if $w(P' - P) = \min(w(\delta_j), w(z_0))
+> w(D(P))$ (since $w(z_0) \ge \min(w(F(P)) - w_{\min J},\, w(\delta_j))$), then
+$D(P') \neq 0$, so Lemma~\ref{lem:dim3-bridge}(iii) gives $W(K_1) \neq \emptyset$.
+\end{proof}
+
+\begin{proposition}[Weighted Strict-Transform Jacobian Law and Point-Blowup Drop]
+\label{prop:weighted-jac}
+Let $F \in K_1[x_0, \dots, x_d]$ and $P = (a_0, \dots, a_d) \in \mfrak_w^{d+1}$
+with $F(P) = 0$ and $v_i := w(a_i) > 0$. Fix a center index $c$ ($0 < v_c < \infty$)
+and integer weights $w = (w_0, \dots, w_d) \in \Z_{\ge 0}^{d+1}$ with $w_c = 1$
+and $w_i v_c \le v_i$ for all $i$. Under the birational weighted blowup chart
+$\pi : \A^{d+1}_{K_1} \to \A^{d+1}_{K_1}$ given by $x_c = x'_c$ and
+$x_i = (x'_c)^{w_i} x'_i$ ($i \neq c$), let
+$m := \min_{\alpha \in \mathrm{supp}(F)} \langle \alpha, w \rangle$ and
+$F_{\mathrm{strict}}(x') := (x'_c)^{-m} F(\pi(x'))$, with lifted point
+$P' \in \Ocal_w^{d+1}$ ($a'_c = a_c$, $a'_i = a_i / a_c^{w_i}$).
+\begin{enumerate}[label=(\roman*)]
+  \item For every $k \neq c$,
+    \[
+      w\!\left(\frac{\partial F_{\mathrm{strict}}}{\partial x'_k}(P')\right)
+      = w\!\left(\frac{\partial F}{\partial x_k}(P)\right) - (m - w_k) v_c,
+    \]
+    while for $k = c$,
+    \[
+      \frac{\partial F_{\mathrm{strict}}}{\partial x'_c}(P')
+      = a_c^{-m}\!\left(\frac{\partial F}{\partial x_c}(P)
+        + \sum_{j \neq c} w_j \frac{a_j}{a_c} \frac{\partial F}{\partial x_j}(P)\right).
+    \]
+  \item \emph{(Unconditional point-blowup drop.)} For the standard point blowup
+    ($v_c = \min_i v_i$, $w = (1, \dots, 1)$, so $m = \mult_0(F)$): if $m = 1$,
+    then $0 \in V_{\sm}(K_1)$; if $m \ge 2$, then unconditionally
+    \[
+      w_{\min J}(P') \le w_{\min J}(P) - (m - 1) v_c.
+    \]
+  \item \emph{(Exceptional-divisor slicing.)} Slicing $F_{\mathrm{strict}} = 0$
+    along the exceptional divisor $\{x'_c = 0\}$ satisfies Theorem~\ref{thm:S1-plus}
+    whenever there exists $k \neq c$ with
+    $w(\partial_k F(P)) < (m - w_k + 1) v_c$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(i) Differentiating $(x'_c)^m F_{\mathrm{strict}}(x') = F(\pi(x'))$ at $P'$ (using
+$F_{\mathrm{strict}}(P') = 0$) gives
+$(x'_c)^m \partial_{x'_k} F_{\mathrm{strict}}(P') = (x'_c)^{w_k} \partial_{x_k} F(P)$
+for $k \neq c$, and the stated chain-rule formula for $k = c$.
+
+(ii) If $m = \mult_0(F) = 1$, some partial of $F$ is nonzero at $0 \in \A^{d+1}(K_1)$.
+Assume $m \ge 2$. If some $k \neq c$ attains $w(\partial_k F(P)) = w_{\min J}(P)$,
+(i) gives $w(\partial_{x'_k} F_{\mathrm{strict}}(P')) = w_{\min J}(P) - (m - 1)v_c$.
+Otherwise $c$ is the \emph{unique} index attaining $w_{\min J}(P)$, so for every
+$j \neq c$ we have $v_j \ge v_c$ and $w(\partial_j F(P)) > w(\partial_c F(P))$,
+whence $w((a_j/a_c) \partial_j F(P)) > w(\partial_c F(P))$. By the ultrametric
+triangle inequality, no cancellation occurs in $\partial_{x'_c} F_{\mathrm{strict}}(P')$,
+giving $w(\partial_{x'_c} F_{\mathrm{strict}}(P')) = w_{\min J}(P) - m v_c
+< w_{\min J}(P) - (m - 1) v_c$.
+
+(iii) Since $\bar{a}'_c = 0$ and $w(a'_c) = v_c$, Theorem~\ref{thm:S1-plus} applies
+with $j = c$ as soon as $\min_{k \neq c} w(\partial_{x'_k} F_{\mathrm{strict}}(P')) < v_c$,
+which by (i) is equivalent to $w(\partial_k F(P)) < (m - w_k + 1) v_c$.
+\end{proof}
+
+\begin{proposition}[The $\mathrm{S1}^+$ Conservation Law for Anisotropic $t$-Cones]
+\label{prop:conservation}
+Suppose $p = 2$, $P \in \mfrak_w^{d+1}$, and $F \in K_1[x_0, \dots, x_d]$ contains
+pure-square monomials $c_1 x_j^2$ and $c_2 x_{k_*}^2$ ($c_1, c_2 \in K_1^\times$,
+$j \neq k_*$). Under any weighted blowup $(c, w)$ with $c \notin \{j, k_*\}$ such
+that $w_j v_c < v_j$ (so $\bar{a}'_j = 0$ and $w(a'_j) = v_j - w_j v_c$):
+\[
+  w(a'_j) - w\!\left(\frac{\partial F_{\mathrm{strict}}}{\partial x'_{k_*}}(P')\right)
+  = \left(w(a_j) - w\!\left(\frac{\partial F}{\partial x_{k_*}}(P)\right)\right)
+    + (m - w_j - w_{k_*}) v_c
+  \;\le\; w(a_j) - w\!\left(\frac{\partial F}{\partial x_{k_*}}(P)\right).
+\]
+In particular, the $\mathrm{S1}^+$ margin $w(a_j) - w(\partial_{k_*} F(P))$ is
+non-increasing unless either (a) $w_j v_c = v_j$ (driving $x'_j$ to a unit so
+residue translation jumps $w(a'_j - \bar{a}'_j)$ upward), (b) $c = k_*$, or
+(c) a coupled $p$-basis Tschirnhaus shift eliminates $x_j^2$ or $x_{k_*}^2$.
+\end{proposition}
+
+\begin{proof}
+Since $x_j^2, x_{k_*}^2 \in \mathrm{supp}(F)$, the weighted multiplicity satisfies
+$m \le 2 w_j$ and $m \le 2 w_{k_*}$. Adding yields $2m \le 2(w_j + w_{k_*})$, i.e.\
+$m - w_j - w_{k_*} \le 0$. Combine $w(a'_j) = v_j - w_j v_c$ with
+Proposition~\ref{prop:weighted-jac}(i).
+\end{proof}
+
+%===============================================================================
+\section{The Zeno-Cascade Refutation of Standard Point Blowups}
+%===============================================================================
+
+Proposition~\ref{prop:weighted-jac}(ii) shows that standard point blowups decrease
+$w_{\min J}$ by at least $v_{\min}$ whenever $\mult_0(F) \ge 2$. In an archimedean
+value group such as $\Q$, however, $\sum v_{\min, n}$ can converge below $w_{\min J}(P_0)$.
+We prove constructively that even on a \emph{single fixed} smooth $4$-fold $W/K_1$
+at fixed initial Jacobian valuation $w_{\min J} = 6$, standard point blowups
+suffer unbounded Zeno delay, whereas coupled $p$-basis extraction plus one
+weighted blowup terminates in $2$ steps uniformly.
+
+\begin{theorem}[Unbounded Zeno Delay for Standard Point Blowups]
+\label{thm:zeno}
+Let $K_1 = \Ftwo((t))$ and consider the smooth geometrically integral $4$-fold
+$W = \{F = 0\} \subset \A^5_{K_1}$ defined by
+\[
+  F(Y, X_1, X_2, X_3, X_4)
+  := (Y + X_1 X_3)^2 + t\,(X_2 + X_3 X_4)^2 + X_1^7 + t\,X_3^7 + Y X_1^7 X_4 = 0.
+\]
+For every integer $K \ge 1$, there exists a smooth point
+$P^{(K)} \in W\!\big(K_1((s^{1/2^{2K+3}}))\big) \subset W\!\big(K_1((s^\Q))\big)$
+with $w(X_1) = w(X_3) = w(X_4) = 1$, $w(Y) = w(X_2) = 2$, and
+$w_{\min J}(P^{(K)}) = 6$ such that:
+\begin{enumerate}[label=(\roman*)]
+  \item Along the first $4K$ consecutive standard point blowups centered at the
+    residues of $P^{(K)}$, every strict transform has multiplicity $m_n = 2$, the
+    center valuations satisfy
+    \[
+      \sum_{n=0}^{4K-1} v_n = 1 + \sum_{j=1}^{K-1} 4 \cdot 4^{-j} + 3 \cdot 4^{-K}
+      = \frac{7}{3} - \frac{1}{3 \cdot 4^{K-1}} < \frac{7}{3},
+    \]
+    and for all $0 \le n \le 4K$ one has
+    $w_{\min J}(P^{(K)}_n) > 6 - \frac{7}{3} = \frac{11}{3}$, while at $n = 4K$
+    all five coordinate distances satisfy $w(x_i^{(4K)} - \bar{x}_i^{(4K)}) \le 1$.
+    Hence neither smoothness ($w_{\min J} = 0$) nor Lemma~$\mathrm{S1}^+$
+    ($\mathrm{dist} > w_{\min J}$) is reached in $\le 4K$ standard point blowups.
+  \item Conversely, for \emph{every} $K \ge 1$, the single $K_1$-polynomial
+    automorphism $Y' = Y + X_1 X_3$, $X'_2 = X_2 + X_3 X_4$ followed by one
+    weighted blowup with center $X_1$ and weights $(w_{Y'}, w_1, w_{X'_2}, w_3, w_4)
+    = (3, 1, 3, 1, 1)$ ($m = 6$) yields $w_{\min J} = 0$ in $2$ steps uniformly.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Fix $K \ge 1$. Define finite polynomials $A, B \in \Ftwo[s^{4^{-(K+1)}}]$ by backward
+induction from level $K$: put $B_K := s^{4^{-K}}$, $A_K := B_K(1 + s^{4^{-(K+1)}})$,
+and for $\ell = K - 1, \dots, 0$ set
+\[
+  B_\ell := B_{\ell+1} A_{\ell+1}^3, \qquad
+  A_\ell := B_\ell (1 + A_{\ell+1}),
+\]
+swapping $(A_\ell, B_\ell) \leftarrow (B_\ell, A_\ell)$ at each step so $w(A_0) = w(B_0) = 1$.
+By direct induction on $\ell$, one standard point blowup of $(A_\ell, B_\ell)$
+(val $4^{-\ell}$) followed by residue subtraction gives $(A_{\ell+1}, B_\ell)$ of
+valuations $(4^{-(\ell+1)}, 4^{-\ell})$, and the next $3$ standard point blowups
+divide $B_\ell$ by $A_{\ell+1}^3$ to yield $(A_{\ell+1}, B_{\ell+1})$ of valuations
+$(4^{-(\ell+1)}, 4^{-(\ell+1)})$. Setting $X_1 := A_0$, $X_3 := B_0$, and
+$X_4 := A_0(1 + s^{4^{-K}})$ gives $\min(w(X_1), w(X_3), w(X_4)) = 1$ at $n = 0$
+and $4^{-j}$ across the $4$ steps of round $j$ ($1 \le j \le K-1$), and $4^{-K}$
+for $3$ further steps.
+
+To solve $F = 0$ over $K_1((s^{1/2^{2K+3}}))$ given $(X_1, X_3, X_4)$, write
+$U := Y + X_1 X_3$ and $V := X_2 + X_3 X_4$, so $F = 0$ reads
+$U^2 + t V^2 = L(Y, X_1, X_3, X_4) := X_1^7 + t X_3^7 + (U + X_1 X_3) X_1^7 X_4$.
+Splitting coefficients in the $2$-basis $\{1, t\}$ of $K_1$ gives a contraction map
+$(U, V) \mapsto \mathrm{Split}_{1,t}(L)$ on the complete ball
+$w(U), w(V) \ge 7/2$ (increasing valuation by $+7/2$ per iteration), yielding an
+exact solution $(Y, X_2)$ with $w(U) = w(V) = 7/2$, hence $w(Y) = w(X_2) = 2$.
+Since $\partial_Y F = X_1^7 X_4$ (val $8$), $\partial_{X_2} F = 0$,
+$\partial_{X_1} F = X_1^6(1 + Y X_4)$ (val $6$), $\partial_{X_3} F = t X_3^6$ (val $6$),
+and $\partial_{X_4} F = Y X_1^7$ (val $9$), we have $w_{\min J}(P^{(K)}) = 6$.
+
+(i) Along standard point blowups, $(Y + X_1 X_3)^2 + t(X_2 + X_3 X_4)^2$ keeps
+multiplicity $m_n = 2$ along the $(X_1, X_3, X_4)$ cascade (since $w(U), w(V)$ start
+at $7/2$ and drop by $v_n$ per step, remaining $> \frac{7}{2} - \frac{7}{3} = \frac{7}{6} > v_n$),
+so Proposition~\ref{prop:weighted-jac}(i) drops each partial by at most
+$(m_n - 1)v_n = v_n$, leaving $w_{\min J}(P^{(K)}_n) \ge 6 - \sum_{r<n} v_r > \frac{11}{3}$.
+
+(ii) Under $U = Y + X_1 X_3$, $V = X_2 + X_3 X_4$, $F$ becomes
+$U^2 + t V^2 + X_1^7 + t X_3^7 + (U + X_1 X_3) X_1^7 X_4 = 0$ with $w(U) = w(V) = 7/2$.
+Blowing up $X_1$ with weights $(3, 1, 3, 1, 1)$ factors out $X_1^6$ ($m = 6$),
+giving $U'^2 + t V'^2 + X_1 + t X_1 X'^7_3 + \dots = 0$, whose $X_1$-partial is
+$1 + t X'^7_3 + \dots$, a unit at $P'$, so $w_{\min J} = 0$.
+\end{proof}
+
+%===============================================================================
+\section{The Dynamic Cartier--Frobenius Graph Reduction System $\mathcal{R}_{\mathrm{CF}}$}
+%===============================================================================
+
+When $F(x) = \sum_{r=0}^{p-1} t^r G_r(x)^p + L(x)$ has \emph{singular} Frobenius
+pieces $G_r$ ($\mathrm{rank}(dG_0(0), \dots, dG_{p-1}(0)) < p$), no polynomial
+automorphism of $\A^5_{K_1}$ can linearize $G_r$, while nested odd-multiplied powers
+$x^\alpha C_{\alpha, r}(x)^p$ hide inside $L(x)$. We resolve both obstacles
+without black-box embedded principalization by lifting to the \emph{iterated
+Cartier--Frobenius graph} in $\A^{4+k}_{K_1}$ and proving two excess-component-free
+exit theorems (\emph{Guard~7}).
+
+\begin{definition}[Valid Cartier--Frobenius State]
+\label{def:cf-state}
+Let $W/K_1$ be a smooth geometrically integral $4$-fold with $P_2 \in W(K_2)$.
+A \emph{Valid CF-State} for $(W, P_2)$ is a tuple
+$\mathcal{S} = (N, k, \mathbf{E}, P, \Eexc, \Utr)$ consisting of:
+\begin{itemize}
+  \item integers $k \ge 1$ and $N = 4 + k$, polynomials
+    $\mathbf{E} = (E_1, \dots, E_k) \in K_1[y_1, \dots, y_N]^k$ cutting out
+    $X_{\mathrm{naive}} := \{E_1 = \dots = E_k = 0\} \subset \A^N_{K_1}$,
+  \item a point $P = (b_1, \dots, b_N) \in \Ocal_w^N$ satisfying
+    $E_1(P) = \dots = E_k(P) = 0$,
+  \item a subset $\Eexc \subset \{1, \dots, N\}$ with $\bar{b}_e = 0 < w(b_e) < \infty$
+    for all $e \in \Eexc$, and a finite set $\Utr \subset K_1[y_1, \dots, y_N]$
+    with $\res(h(P)) \neq 0$ (i.e.\ $w(h(P)) = 0$) for all $h \in \Utr$,
+\end{itemize}
+such that setting $U_{\mathrm{open}} := \big\{y \in \A^N_{K_1} : \prod_{e \in \Eexc} y_e \cdot
+\prod_{h \in \Utr} h(y) \neq 0\big\}$, there exists a $4$-dimensional irreducible
+closed $K_1$-subvariety $\widetilde{W} \subset X_{\mathrm{naive}}$ and a
+$K_1$-birational map $\pi : \widetilde{W} \dashrightarrow W$ restricting to an
+isomorphism $X_{\mathrm{naive}} \cap U_{\mathrm{open}} = \widetilde{W} \cap U_{\mathrm{open}}
+\xrightarrow{\sim} W_0$ onto a nonempty open $W_0 \subset W$, with
+$P \in (\widetilde{W} \cap U_{\mathrm{open}})(K_2)$.
+\end{definition}
+
+\begin{theorem}[Soundness of the Six $\mathcal{R}_{\mathrm{CF}}$ Operations]
+\label{thm:cf-ops}
+Starting from an affine chart $W_0 = \{F = 0\} \cap \{D_0 \neq 0\} \subset \A^5_{K_1}$
+containing $P_2 \in \Ocal_w^5$ (rescale coordinates over $K_1$ if needed so
+$P_2 \in \Ocal_w^5$), the initial tuple $\mathcal{S}_0 = (5, 1, (F), P_2, \emptyset, \{D_0\})$
+(after adjoining $\{c : \bar{b}_c = 0, D_0 \text{ vanishes along } y_c=0\}$ to $\Eexc$)
+is a Valid CF-State, and each of the following six operations maps any Valid
+CF-State to a Valid CF-State:
+\begin{enumerate}[label=(\arabic*)]
+  \item \textbf{Residue Translation:} Set $y_i = \bar{b}_i + y'_i$ ($1 \le i \le N$).
+    For any $e \in \Eexc$ (Wait: $\bar{b}_e = 0$ by definition; if at an earlier
+    blowup step an index $e \in \Eexc$ acquired $\bar{b}_e \neq 0$ before
+    translation, move $\bar{b}_e + y'_e$ into $\Utr$ and remove $e$ from $\Eexc$).
+  \item \textbf{Origin Tangent-Hyperplane RREF:} Apply $A \in \mathrm{GL}_k(K_1)$
+    to $\mathbf{E}^T$ to row-reduce the degree-$1$ homogeneous parts at $0$.
+  \item \textbf{Cancellation-Aware Graph Pruning:} If $E_r = c_0 y_v + R(y_{\neq v})$
+    with $c_0 \in K_1^\times$, $v \notin \Eexc$, and
+    $w(b_v) \le \min_{\beta \in \mathrm{supp}(R)} w(y^\beta(P))$, eliminate
+    $y_v = -c_0^{-1} R(y_{\neq v})$ from all $E_s$ ($s \neq r$) and $\Utr$,
+    dropping $(N, k) \mapsto (N - 1, k - 1)$.
+  \item \textbf{$\Eexc$-Fixing Coupled Linear $p$-Basis Tschirnhaus:} Extract the
+    pure-$p$-th-power degree-$p$ part $\sum_{s=0}^{p-1} t^s \ell_{r,s}(y)^p$ of
+    each $E_r$ with $\mult_0(E_r) \ge 2$, RREF-select pivot indices
+    $p_i \notin \Eexc$, and apply the $\mathrm{GL}_N(K_1)$ shear
+    $u_{p_i} = y_{p_i} + \sum_{j \neq p_i} \lambda_{ij} y_j$ whenever $w(u_{p_i}(P)) > w(b_{p_i})$.
+  \item \textbf{Dynamic Cartier--Frobenius Graphing:} Decompose
+    $E_r(y) = \sum_{\alpha \in \{0,\dots,p-1\}^N} \sum_{s=0}^{p-1} t^s y^\alpha C_{\alpha,s}(y)^p$.
+    If $C_{\alpha,s}$ satisfies $w(C_{\alpha,s}(P)) > \min_{\beta \in \mathrm{supp}(C_{\alpha,s})} w(y^\beta(P))$,
+    adjoin coordinate $z_{\mathrm{new}}$ ($N \mapsto N+1$, $k \mapsto k+1$), prepend
+    $z_{\mathrm{new}} - C_{\alpha,s}(y) = 0$, and replace $C_{\alpha,s}(y)^p$ by
+    $z_{\mathrm{new}}^p$ in $E_r$.
+  \item \textbf{Weierstrass-Saturated Weighted Blowup:} For $c \in \{1,\dots,N\}$
+    ($0 < w(b_c) < \infty$) and $w \in \Z_{\ge 0}^N$ ($w_c = 1$, $w_i w(b_c) \le w(b_i)$),
+    set $y_c = y'_c$, $y_i = (y'_c)^{w_i} y'_i$ ($i \neq c$), replace each $E_r$ by
+    $E'_r := (y'_c)^{-m_r} E_r(\pi(y'))$, iteratively perform elementary ideal
+    saturations $E'_s \leftarrow (y'_c)^{-d}(E'_s - \sum_{r \neq s} Q_r(y') E'_r)$
+    whenever $E'_s - \sum_{r \neq s} Q_r E'_r \in (y'_c)^d$ ($d \ge 1$), pull back
+    $\Utr$ (stripping powers of $y'_c$), add $c$ to $\Eexc$, and transfer any
+    $e \in \Eexc$ that became a unit ($\bar{b}'_e \neq 0$) to $\Utr$ upon Step~(1).
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Operations (1) and (4) are $K_1$-linear automorphisms of $\A^N_{K_1}$ preserving
+$U_{\mathrm{open}}$ (since (4) fixes $y_e$ for all $e \in \Eexc$). Operation (2)
+preserves the ideal $(E_1, \dots, E_k)$ identically. Operation (3) is the graph
+projection isomorphism $\A^N \cap \{y_v + c_0^{-1} R(y_{\neq v}) = 0\}
+\xrightarrow{\sim} \A^{N-1}$, and since $v \notin \Eexc$, every $\{y_e = 0\}$
+($e \in \Eexc$) is preserved; Operation (5) is its exact inverse graph embedding.
+For Operation (6), $\pi$ is an isomorphism on $\{y'_c \neq 0\}$; each elementary
+operation $E'_s \mapsto E'_s - \sum_{r \neq s} Q_r E'_r$ preserves the ideal
+$(E'_1, \dots, E'_k)$ everywhere on $\A^N$, and dividing an element of
+$I(\widetilde{W}')$ by $(y'_c)^d$ leaves $I(X'_{\mathrm{naive}})|_{\{y'_c \neq 0\}}$
+unchanged while remaining in $I(\widetilde{W}')$ because $\widetilde{W}'$ is
+irreducible and $y'_c \notin I(\widetilde{W}')$ (as $b'_c = b_c \neq 0$).
+\end{proof}
+
+\begin{theorem}[Guard~7: Excess-Component-Free Complete-Intersection Exits]
+\label{thm:guard7}
+Let $\mathcal{S} = (N, k, \mathbf{E}, P, \Eexc, \Utr)$ be a Valid CF-State for
+$(W, P_2)$, and for each $I \subset \{1, \dots, N\}$ with $|I| = k$ put
+$M_I(y) := \det(\partial E_r / \partial y_j)_{1 \le r \le k,\, j \in I}$ and
+$w_{\min J_k}(\mathcal{S}) := \min_{|I|=k} w(M_I(P))$. Then $W(K_1) \neq \emptyset$
+holds in either of the following cases:
+\begin{enumerate}[label=(\roman*)]
+  \item \textbf{Exit 1 (Smooth $K_1$-Residue):} $w_{\min J_k}(\mathcal{S}) = 0$.
+  \item \textbf{Exit 2 (Open-Locus Complete-Intersection Slicing):} There exist
+    $m \in \{1, \dots, N\} \setminus \Eexc$ and $I \subset \{1, \dots, N\} \setminus \{m\}$
+    ($|I| = k$) with $\mu := w(M_I(P)) < \infty$ such that
+    \begin{equation}\label{eq:guard7}
+      w(b_m - \bar{b}_m) > 2\mu
+      \qquad\text{and}\qquad
+      w(b_m - \bar{b}_m) - \mu > \max_{e \in \Eexc} w(b_e)
+      \quad (\text{with } \max \emptyset := 0).
+    \end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(i) Since $P \in \widetilde{W}(K_2) \cap \Ocal_w^N$ and $\widetilde{W} \subset X_{\mathrm{naive}}$
+is closed over $K_1$, the residue point $\bar{P} = (\bar{b}_1, \dots, \bar{b}_N)
+\in \A^N(K_1)$ lies in $\widetilde{W}(K_1) \subset X_{\mathrm{naive}}(K_1)$.
+Because $w_{\min J_k}(\mathcal{S}) = 0$, some $k \times k$ minor $M_I$ satisfies
+$w(M_I(P)) = 0$, so $M_I(\bar{P}) = \res(M_I(P)) \neq 0$ in $K_1$. Since
+$X_{\mathrm{naive}}$ is cut out in $\A^{4+k}_{K_1}$ by $k$ equations whose Jacobian
+at $\bar{P} \in X_{\mathrm{naive}}(K_1)$ has rank $k$, $X_{\mathrm{naive}}$ is
+$K_1$-smooth of dimension $4$ at $\bar{P}$; in particular,
+$\Ocal_{X_{\mathrm{naive}}, \bar{P}}$ is a $4$-dimensional regular local ring,
+hence an integral domain! Consequently, a \emph{unique} irreducible component of
+$X_{\mathrm{naive}}$ passes through $\bar{P}$. Since $\widetilde{W} \subset X_{\mathrm{naive}}$
+is irreducible of dimension $4$ and $\bar{P} \in \widetilde{W}$, that component
+must be $\widetilde{W}$, and $\widetilde{W}$ agrees with $X_{\mathrm{naive}}$ on a
+smooth open neighborhood of $\bar{P}$. Thus $\bar{P} \in \widetilde{W}_{\sm}(K_1)$.
+Since $K_1$ is large \cite{Pop96}, $\widetilde{W}_{\sm}(K_1)$ is Zariski-dense in
+$\widetilde{W}$, hence meets $\widetilde{W} \cap U_{\mathrm{open}} \xrightarrow{\sim} W_0$,
+giving $W(K_1) \neq \emptyset$.
+
+(ii) Hold $y_j = b_j$ fixed for $j \notin I \cup \{m\}$, set $y_m = \bar{b}_m$
+($\delta_m := \bar{b}_m - b_m$), and consider the $k$-variable polynomial system
+$G(z_I) := \mathbf{E}(P + \delta_m e_m + z_I) = 0$. Since $\mathbf{E}(P) = 0$ and
+$\mathbf{E} \in K_1[y]^k$ has $w$-integral coefficients, $\max_r w(G_r(0)) \ge w(\delta_m) > 2\mu$,
+while $\det(DG(0)) = M_I(P + \delta_m e_m)$ satisfies $w(\det(DG(0))) = \mu$
+(because $w(M_I(P + \delta_m e_m) - M_I(P)) \ge w(\delta_m) > 2\mu \ge \mu$).
+By Multivariate Hensel's Lemma (e.g.\ Bourbaki, \emph{Comm.\ Alg.}\ III.\S4.5,
+Cor.~2), there exists a unique $z_I \in \Ocal_w^k$ with
+$\min_{i \in I} w(z_i) \ge w(\delta_m) - \mu > \mu \ge 0$ such that $G(z_I) = 0$
+and $w(\det(DG(z_I))) = \mu < \infty$.
+
+Let $Q_2 := P + \delta_m e_m + z_I \in (X_{\mathrm{naive}} \cap \{y_m = \bar{b}_m\})(K_2)$.
+Then $\min_j w(Q_{2,j} - b_j) \ge \min(w(\delta_m), w(\delta_m) - \mu) = w(\delta_m) - \mu > 0$.
+By \eqref{eq:guard7}, for every $e \in \Eexc$ we have $w(Q_{2,e} - b_e) > w(b_e)$
+(note $m \notin \Eexc$ so $Q_{2,e} - b_e$ is either $0$ or $z_e$), whence
+$w(Q_{2,e}) = w(b_e) < \infty$ and $Q_{2,e} \neq 0$; and for every $h \in \Utr$,
+$w(h(Q_2) - h(P)) \ge w(Q_2 - P) > 0 = w(h(P))$, so $h(Q_2) \neq 0$. Therefore
+$Q_2 \in (X_{\mathrm{naive}} \cap U_{\mathrm{open}})(K_2) = (\widetilde{W} \cap U_{\mathrm{open}})(K_2)$!
+Finally, since $M_I(Q_2) = \det(DG(z_I)) \neq 0$ and $m \notin I$, the slice
+$S := X_{\mathrm{naive}} \cap \{y_m = \bar{b}_m\}$ is $K_1$-smooth of dimension $3$
+at $Q_2 \in (S \cap U_{\mathrm{open}})(K_2)$. Lemma~\ref{lem:dim3-bridge}(iii)
+yields $W(K_1) \neq \emptyset$.
+\end{proof}
+
+\begin{lemma}[Automatic Clearance of $\Eexc$ under Maximal Weights]
+\label{lem:exc-clearance}
+In Operation~(6) of Theorem~\ref{thm:cf-ops}, if we assign maximal integer weight
+$w_e = \lfloor w(b_e)/w(b_c) \rfloor$ to every $e \in \Eexc \setminus \{c\}$, then
+after the subsequent Residue Translation~(1), every $e \in \Eexc \setminus \{c\}$
+with $w(b_c) \mid w(b_e)$ becomes a unit ($\bar{b}'_e \neq 0$) and is permanently
+transferred out of $\Eexc$ into $\Utr$, while every remaining $e \in \Eexc^{\mathrm{new}}$
+satisfies $w(b'_e) \le w(b_c)$, with equality attained at $c$. Thus
+$\max_{e \in \Eexc^{\mathrm{new}}} w(b'_e) = w(b_c)$.
+\end{lemma}
+
+\begin{proof}
+For $e \in \Eexc \setminus \{c\}$, $w(b'_e) = w(b_e) - \lfloor w(b_e)/w(b_c) \rfloor w(b_c)
+\in [0, w(b_c))$. If this remainder is $0$, then $w(b'_e) = 0 \implies \bar{b}'_e \neq 0$,
+so $e$ transfers to $\Utr$; otherwise $0 < w(b'_e) < w(b_c) = w(b'_c)$.
+\end{proof}
+
+%===============================================================================
+\section{Cartier--Frobenius Unmasking and the Remaining Termination Bridge}
+%===============================================================================
+
+Every $E \in K_1[y_1, \dots, y_N]$ admits a unique Cartier--Frobenius expansion
+over $K_1^p[y_1^p, \dots, y_N^p]$:
+\[
+  E(y) = \sum_{\alpha \in \{0,\dots,p-1\}^N} \sum_{s=0}^{p-1} t^s \, y^\alpha \, C_{\alpha,s}(y)^p,
+  \qquad C_{\alpha,s} \in K_1[y_1, \dots, y_N].
+\]
+Put $\nu_{\mathrm{mon}}(H; P) := \min_{\beta \in \mathrm{supp}(H)} \sum_i \beta_i w(b_i)$
+and $\Delta_{\mathrm{canc}}(H; P) := w(H(P)) - \nu_{\mathrm{mon}}(H; P) \ge 0$.
+Once Operations (1)--(5) stabilize at $\bar{P} = 0$, every un-graphed Cartier block
+satisfies $\Delta_{\mathrm{canc}}(C_{\alpha,s}; P) = 0$, aligning block valuation
+with monomial floor: $w(C_{\alpha,s}(P)) = \nu_{\mathrm{mon}}(C_{\alpha,s}; P)$.
+Moreover, $K_2^p$-linear independence of $\{1, t, \dots, t^{p-1}\}$ forbids
+cancellation across distinct $s$-slots, while any $2$-slot cross-parity cancellation
+$y^{\alpha_1} C_1^p + y^{\alpha_2} C_2^p$ ($\alpha_1 \neq \alpha_2$) is separated by
+$\partial_{y_j}$ at any index $j$ with $\alpha_{1,j} \neq \alpha_{2,j}$, exposing
+the uncancelled partial valuation $\nu_{\mathrm{mon}} - w(b_j)$.
+
+Consequently, weighted blowups subtract positive integers directly from the
+Newton exponents of the minimizing Jacobian minor rather than nibbling $4^{-n}$
+tails. Closing $(\mathrm{R}4)$ in dimension~$4$ over $\Fp((t))$ via
+$\mathcal{R}_{\mathrm{CF}}$ reduces cleanly to two termination lemmas:
+
+\begin{conjecture}[Well-Founded Termination of $\mathcal{R}_{\mathrm{CF}}$]
+\label{conj:termination}
+Along any sequence of Valid CF-States starting from $\mathcal{S}_0 = (5, 1, (F), P_2, \emptyset, \{D_0\})$
+driven by stabilization of Operations~(1)--(5) followed by maximal-weight
+Operation~(6):
+\begin{enumerate}[label=\textbf{(T\arabic*)}]
+  \item \textbf{Bounded Active Cartier Codimension:} The active codimension $k_n$
+    after Operation~(3) pruning remains uniformly bounded: $\sup_n k_n \le K_{\max}(p)$.
+  \item \textbf{Finite-Delay Descent:} Whenever neither Exit~1 ($w_{\min J_{k_n}} = 0$)
+    nor Exit~2 \eqref{eq:guard7} holds, the discrete pair
+    $\big(\lceil 2 w_{\min J_{k_n}} / \max_{m \notin \Eexc^{(n)}} w(b_m^{(n)}) \rceil,\;
+    \Omega_{J, \mathbf{w}_n}(\mathbf{E}_n)\big) \in \N^2$
+    strictly decreases after finitely many continued-fraction blowup steps on the
+    coordinate valuation ratios.
+\end{enumerate}
+By Theorems~\ref{thm:cf-ops} and~\ref{thm:guard7}, \textbf{(T1)}--\textbf{(T2)}
+imply $(\mathrm{R}4)$ in dimension~$4$ over $K_1 = \Fp((t))$.
+\end{conjecture}
+
+\begin{table}[ht]
+\centering
+\small
+\caption{Summary of representative adversarial dimension-$4$ benchmarks over
+$\Fp((t))$ certified symbolically with exact $\Fp(t)$-rational Hahn arithmetic
+(zero floating-point operations; peak codimension $\le 5$).}
+\label{tab:benchmarks}
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+ID & Adversarial Structure ($p$) & Init $w_{\min J}$ & Init $\mathrm{S1}$ & Steps & Certified Exit \\
+\midrule
+B1--B2  & Poonen Kaplansky \& $t$-imperfect cancellation ($p=2$) & $4,\,5$ & $-13/2,\,-26/3$ & $2,\,3$ & Exit 1 ($\mathrm{SMOOTH}$) \\
+B4      & Pure $\Z[1/3]$ tame Artin--Schreier defect ($p=2$)     & $4$     & $-19/3$         & $1$     & Exit 1 ($\mathrm{SMOOTH}$) \\
+B6--B7  & Anisotropic cones $Y^2+tX_2^2$ ($p=2$), $\sum_{r=0}^2 t^r X_r^3$ ($p=3$) & $22/5,\,33/5$ & $-179/30,\,-154/15$ & $1,\,2$ & Exit 2 (singular!) \\
+B14A    & Singular $G^2+tH^2+L$ (rank-drop kangaroo in $\A^5$)   & $8$     & $-57/4$         & $2$     & Exit 1 in $\A^7$ ($\Omega_J: 8\to 1\to 0$) \\
+B14B    & Double-singular $G, H$ ($\mathrm{rank}\; 0 \to 0$)     & $8$     & $-113/8$        & $2$     & Exit 2 in $\A^7$ (slice $Z_0=0$) \\
+B16     & Zeno-cascade $4$-fold ($\sum v_n < 7/3$, Thm.~\ref{thm:zeno}) & $6$ & $-10$        & $2$     & Exit 1 (std blowups: $\infty$) \\
+B19     & Char-$3$ triple-singular $\sum_{r=0}^2 t^r G_r^3 + L$ ($p=3$) & $9$ & $-50/3$      & $1$     & Exit 1 in $\A^8$ ($\Omega_J: 9\to 0$) \\
+B20     & Recursive $p^2=4$-th power nested singular Frobenius   & $8$     & $-15$           & $1$     & Exit 1 ($\A^5\to\A^9\to\A^8$) \\
+B21--B22& Pigeonhole syzygy traps ($3$ blocks/cusps in $2$ vars) & $10,\,16$ & $-40/3,\,-79/4$ & $1,\,3$ & Exit 1 \& Exit 2 ($\A^8\to\A^6$) \\
+B23     & $p$-inseparable rank-$1$ Jacobian ($\partial_{X_3} \equiv 0$ on $\A^2$) & $20$ & $-151/6$ & $4$ & Exit 1 ($20\to 6\to 2\to 1\to 0$) \\
+B24--B25& Chameleon \& Stealth parity-merger + Zeno bombs        & $5,\,4$ & $-8,\,-7$       & $1,\,1$ & Exit 2 ($\A^7$) \& Exit 1 ($\A^7$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+\item[\textbf{(3$'$)}] \textbf{$\Utr$-Unit Cancellation-Aware Pruning:}
+  If $E_r = U(y_{\neq v})\,y_v + R(y_{\neq v})$ with $v \notin \Eexc$,
+  $\deg_{y_v}(E_r) = 1$, $U(0) \neq 0$, and
+  $w(b_v) \le \min_{\beta \in \mathrm{supp}(R)} w(y^\beta(P))$, replace each
+  $E_s$ ($s \neq r$) by $U(y_{\neq v})^{\deg_{y_v}(E_s)} E_s|_{y_v = -R/U}$,
+  adjoin $U$ to $\Utr$, and drop $(E_r, y_v)$, reducing $(N, k) \mapsto (N-1, k-1)$
+  while preserving $w_{\min J_{k-1}} = w_{\min J_k}$.
+\item[\textbf{(5$'$)}] \textbf{Pure-$p$ ($\alpha = 0$) Cartier--Frobenius Graphing:}
+  Extract only the pure-$p$-th-power part $\sum_{s=0}^{p-1} t^s C_{r,s}(y)^p$
+  ($\alpha = 0$) of $E_r$ ($\le p$ blocks per equation); if
+  $\Delta_{\mathrm{canc}}(C_{r,s}; P) > 0$ and $\mult_0(C_{r,s}) \ge 2$, adjoin
+  $z_{\mathrm{new}} - C_{r,s}(y) = 0$ and replace $C_{r,s}(y)^p \mapsto z_{\mathrm{new}}^p$.
+
+
+\begin{thebibliography}{9}
+\bibitem{ADF23} S.~Anscombe, P.~Dittmann, A.~Fehm, \emph{Approximation theorems for existentially definable sets over local fields}, Algebra Number Theory (2023).
+\bibitem{CP08} V.~Cossart, O.~Piltant, \emph{Resolution of singularities of threefolds in positive characteristic.\ I}, J.\ Algebra \textbf{320} (2008), 1051--1082.
+\bibitem{CP09} V.~Cossart, O.~Piltant, \emph{Resolution of singularities of threefolds in positive characteristic.\ II}, J.\ Algebra \textbf{321} (2009), 1836--1976.
+\bibitem{CP19} V.~Cossart, O.~Piltant, \emph{Resolution of singularities of arithmetical threefolds}, J.\ Algebra \textbf{529} (2019), 268--535.
+\bibitem{Pop96} F.~Pop, \emph{Embedding problems over large fields}, Ann.\ of Math.\ (2) \textbf{144} (1996), 1--34.
+\end{thebibliography}
+
+\end{document}

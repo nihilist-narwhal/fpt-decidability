@@ -1,0 +1,49 @@
+==============================================================================
+PART [26A-1]: TOOL A1 — ZARISKI-PERRON TORIC BLOWUP REDUCTION (CUTS 4 & 3)
+==============================================================================
+    [Cut4-simple] |I|: 3 -> 2 in 2 steps | a'=[4, 4], b'=[7, 5] | gamma'=[(-1/4 + 1/4*sqrt2), (1/2 + -1/4*sqrt2)] (IRRATIONAL ratio -> DONE!)
+    [Cut4-deep]   |I|: 3 -> 2 in 5 steps | a'=[10, 10], b'=[16, 12] | gamma'=[(-7/10 + 1/2*sqrt2), (4/5 + -1/2*sqrt2)] (IRRATIONAL ratio -> DONE!)
+    [Cut4-rat2]   |I|: 2 -> 1 in 4 Euclidean steps | a'=[16], b'=[18], gamma'=[(1/16 + 0*sqrt2)]
+    [Cut3-(2std,1inf)] |I|: 3 -> 2 in 6 steps [MIGRATED I_std->I_inf!] | a'=[10, 10] (a_inf=10>0, b1/a1=21/10>11/10=b2/a2 -> U_pos=empty!)
+    [Cut3-(1std,2inf)] |I|: 3 -> 2 in 3 steps | a'=[2, 10] (a_inf=10>0, b1/a1=2>7/10=b2/a2 -> U_pos=empty!)
+    [Cut3-r1==r2-mig] |I|: 3 -> 2 in 4 steps [MIGRATED I_std->I_inf!] | a'=[4, 8] (a_inf=8>0, b1/a1=2>5/4=b2/a2 -> U_pos=empty!)
+    [Active-z3]   (1+t*z_1+t*z_3)z_1^2*z_2^2 = s: blowup z_3=z_1(1+z_3') sets z_3'=0 -> LITERAL EXACT ZERO!
+  [PASS 26A-1] Tool A1 Zariski-Perron toric blowup reduction (Cuts 4 & 3 + Active z_3) verified!
+
+==============================================================================
+PART [26A-2]: TOOL A2 — MOD-p^e COSET RIGIDITY & TORUS P_pow(lam)^2-SUBTRACTION
+==============================================================================
+    [A2-1a] (1+t*z_1)z_1^2*z_2^4 = s: mod-2 coset forces t in K_0^2 -> DEAD IN H^* (15/15 probes locked at 5/4)!
+    [A2-1b] (1+t*z_2^2+t*z_2^3+t*z_2^4)z_1^2*z_2^2 = s: leading t*(z_2^*)^2 has ODD v_t -> DEAD IN H^*!
+    [A2-1c] Tie-face R(lam) = t*lam^2 + t^3*lam + t^3*lam^-2: tie breaks in H^* to odd-v_t k=+-2 -> DEAD IN H^*!
+    [A2-1d] TRAP 26-2(2A) EXACT mod-p^nu check: (1+t^2 z_1^2)z_1^4 z_2^4 = s (nu=1<e=2, t^2 not in K_0^4):
+            z_1=t*s^(1/8), z_2=t^-1*s^(1/8)*(1+t*s^(1/16))^-1 -> LITERAL EXACT SOLUTION mod s^12!
+    [A2-2]  P_pow(lam)^2-Subtraction on (1+t^2 z_1^2+t z_1 z_2+t^4 z_2^2)z_1^2 z_2^4 = s (M_max=2, M_min=-4 BOTH EVEN!):
+            2-var P_pow absorption (1+v_2=(1+W)^3, d/dW===1) -> LITERAL EXACT SOLUTION mod s^6, t^36!
+  [PASS 26A-2] Tool A2 mod-p^e coset rigidity & torus P_pow-subtraction verified literally!
+
+==============================================================================
+PART [26A-3]: TOOL A3 — ITERATED TSCHIRNHAUSEN W-PEELING ALONG Z*m + p^r Z^3
+==============================================================================
+    [A3-r1] TRAP 26-2(2B) on (1+t^2 z_1)z_1^2 z_2^4 = s:
+            (i) Fixed z_2=t*s^(1/8) hits MU-1b lock W^2+W+1=0 at s^(3/2) (trunc w_c=3071/2048 -> 3/2, ZERO sol!);
+            (ii) Simultaneous rescue z_1=t^-2*s^(1/4), z_2=t*s^(1/8)*(1+s^(1/16))^-1 -> LITERAL ZERO mod s^12!
+    [A3-r2] (1+t^4 z_1+t^2 z_1 z_2^2)z_1^2 z_2^8 = s (depth r=2, m+4(0,-1)): simultaneous peel -> LITERAL ZERO mod s^12!
+    [A3-Zm] Pure Z*m_tilde (Z=z_1 z_2^2): (1+t^2 Z+t^4 Z^2)Z^2=s DEAD at v_H=(Fraction(7, 4), 3) (odd v_t);
+            (1+t^2 Z^2+t^4 Z^4)Z^2=s -> exact sqrt contraction -> LITERAL ZERO mod s^8!
+    [A3-z3] Active z_3 peel (1+t z_1+t z_3+t^2 z_1 z_2)z_1^2 z_2^4 = s -> LITERAL ZERO mod s^12!
+  [PASS 26A-3] Tool A3 Iterated Tschirnhausen W-peeling (r=1, r=2, pure Z*m_tilde, active z_3) verified!
+
+==============================================================================
+PART [26A-4]: CLASS-I n = 3 SNC BASE-MONOMIALIZATION CRUSHING WAVE-24 f_couple
+==============================================================================
+    [f_couple-orig] 1 SNC base shift (V_1=V+sT) + 1 Y-peel -> V_1-Hensel fires at T=1:
+                    LITERAL EXACT ZERO in O_{H,v}^3 (w_c(T,V,Y)=(0,1,3/2)), ORIGINAL === 0 mod s^28!
+    [f_couple-AS]   f = Y^2+s^10 Y+t(V+sT)^2+s^6 VT+s^12: T=0 AS-locked at s^20, YET at T=1:
+                    t W_0^2+W_0+1=0 solves via W_0=sum t^(2^m-1) -> LITERAL EXACT ZERO mod s^24!
+    [f_couple-lock] Hardened s^14*t*VT benchmark PROVABLY ZERO-FREE on ALL O_{H,w_c}^3 (4/4 probes locked at w_c=20)!
+  [PASS 26A-4] Class-I n = 3 SNC base-monomialization crushing f_couple verified literally!
+
+==============================================================================
+ALL PROBE 26A SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

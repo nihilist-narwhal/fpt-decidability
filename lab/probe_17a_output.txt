@@ -1,0 +1,46 @@
+==============================================================================
+[17A-1] BOSS 1: RANK-2 EXTREMALITY LAB ON (H = F_p((t))((s^Q)), v_H = (w_c, v_t))
+==============================================================================
+  1. Zero-Free Anisotropic Cones + s-Deformations (p=5, 7):
+     V_{GIT}^{nozero} (p=5): exact max (Fraction(1, 1), 2); V_{trip}^{nozero} (p=7): exact max (Fraction(1, 1), 1); V_{quad}^{nozero} (p=5): exact max (Fraction(1, 1), 2) (ALL ATTAINED!)
+  2. Fine-vs-Coarse Competing Valuation Systems (Mechanism B Tests, p=3, 7):
+     F_comp1: ray -> (4,-infty), fine boundary (1, t^-1*s) ATTAINS exact max (Fraction(4, 1), -3)!
+     F_comp2: exact max (Fraction(3, 1), 1) at (1, s); F_comp3: exact max (Fraction(4, 1), 1) at (1, s)!
+     F_slide: t^N-ray climbs (3, 3N+1) -> (3,+infty), YET tangent-cone slide jumps to exact max (Fraction(7, 2), 1)!
+  3. Wild Artin-Schreier Accumulating Parameter (p=2, K=4): residual exps [Fraction(-1, 4), Fraction(-3, 16), Fraction(-7, 64), Fraction(-15, 256)] nearrow 0^-,
+     capped by ('Phi_neg_s', Fraction(-1, 4), 1, 1) -> X^* in O_{H,v} ATTAINS exact global max (Fraction(7, 4), 1)!
+  4. Zero-Free V_{trans} Mid-Block Crash Fibers (k=1,2,3): exact global maxima [(Fraction(17, 3), 1), (Fraction(53, 9), 1), (Fraction(161, 27), 1)] ALL ATTAINED!
+  5. Coupled (s, theta_ell) 4-Var Zero-Free Systems: Phi_4 (p=2) max (Fraction(3, 1), 2), Phi_{4,3} (p=3) max (Fraction(10, 3), 2) ATTAINED!
+  [PASS 17A-1] ALL 5 hostile zero-free families attain exact global max in (H, v_H) (0 counterexamples)!
+
+==============================================================================
+[17A-2] BOSS 2A: CRUSHING #247 V_{trans} VIA PAIRED-BLOCK DVR COMPRESSION
+        & NON-LOCAL SMOOTH F_2((t))-POINTS
+==============================================================================
+  1. Paired-Block Complete-DVR Compression (K=1, DVR K_0((s^(1/105)))):
+     EXACT smooth point P_{2,1} on ORIGINAL UNRESCALED V_{trans} mod s^10 (ZERO degree-2 ext needed)!
+  1. Paired-Block Complete-DVR Compression (K=2, DVR K_0((s^(1/11025)))):
+     EXACT smooth point P_{2,2} on ORIGINAL UNRESCALED V_{trans} mod s^10 (ZERO degree-2 ext needed)!
+  1. Paired-Block Complete-DVR Compression (K=3, DVR K_0((s^(1/1157625)))):
+     EXACT smooth point P_{2,3} on ORIGINAL UNRESCALED V_{trans} mod s^10 (ZERO degree-2 ext needed)!
+  2. Global Non-Local Escape on ORIGINAL UNRESCALED V_{trans} mod t^44:
+     X_2 = 0 slice: smooth F_2((t))-pt (v_t(dF/dX_5)=3); X_2 = t^2+t^3 slice: smooth F_2((t))-pt (v_t(dF/dX_5)=3)!
+  [PASS 17A-2] V_{trans} crushed via BOTH paired-block complete-DVR compression & smooth K_0-points!
+
+==============================================================================
+[17A-3] BOSS 2B: m_0 = 3 SEXTIC, m_0 = 4 OCTIC GIT-STABLE 4-FOLDS (#247 Thm. 16B.1)
+        & EVEN-GAP (m_0, r_0, m_0 + 2) WEIGHTED BLOW-UP DICHOTOMY
+==============================================================================
+  1. m_0 = 3 Sextic F_{trip, s}^{(6)} (p=7): 1-step weighted blow-up drops J: 2/3 -> 0
+     (dG/du_1 = 3 != 0 mod 7) -> exact smooth H-pt mod s^16 & s=t^6 F_7((t))-pt mod t^44!
+  2. m_0 = 4 Octic F_{quad, s}^{(8)} (p=5): 1-step weighted blow-up drops J: 3/4 -> 0
+     (dG/du_1 = 4 != 0 mod 5) -> exact smooth H-pt mod s^16 & s=t^8 F_5((t))-pt mod t^44!
+  3. Even-Gap (m_0, r_0, m_0 + 2) Blow-Up Dichotomy on F_4 + F_6 (p=2, 3, 5):
+     - Representable (p=3, p=2): 1-step (2,4,4,4,4) blow-up lifts mod t^44 (v_t(dF)=8, 8)!
+     - Unrepresentable obstruction (p=5): (4,2,6) fiber G_0 has ZERO K_0-zeros (even vs odd v_t!),
+       YET alternate balanced weight (2,4,4,3,4) hits (2*t^2, 0, 0, t^3, 0) & lifts mod t^44 (v_t(dF)=10)!
+  [PASS 17A-3] m_0=3 sextic, m_0=4 octic, & even-gap F_4+F_6 dichotomy verified!
+
+==============================================================================
+ALL PROBE 17A ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

@@ -1,0 +1,101 @@
+==============================================================================
+PART [19A-1]: EXACT ZERO-FLOAT CHAR-2 ARTIN-SCHREIER ENGINE Psi_AS(R)
+              & 6 HOSTILE Y-QUADRATIC EXTREMALITY FAMILIES (TRAP 19-3)
+==============================================================================
+
+--- [19A-1.0] Exact Engine Self-Audit (Orbits, Cascading, Disc-Constraint) ---
+  [PASS 0a] Cascading multi-orbit reduction: Psi_AS_v(R1) = (Fraction(-3, 2), 3), heads = [(Fraction(-3, 2), 3), (Fraction(-1, 1), 1)], cascading_orbits = 2, explicit z^* residual matches heads 100% verbatim!
+  [PASS 0b] TRAP 19-3(a) bounded-disc phase transition on s^-4 t^4 + s^-1 t:
+            unconstrained -> +inf | tau=(-2,2) -> +inf | tau=(-3/2,0) -> LOCKED at (Fraction(-4, 1), 4)!
+  [PASS 0c] TRAP 19-3(c) gamma=0 negative-v_t peeling: R3 -> exact residual t^-1 (depth=4, cancelled orbit -3 completely)!
+
+--- [19A-1.F1] Drifting v_t(B(X)): f_1(X, Y) = Y^2 + (s^(3/2) X^2 + t s^2) Y + s^3 ---
+    x = 0                      | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 1
+    x_2 = s^(1/4)*t^(-1)       | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 6
+    x_3 = s^(1/4)*t^(-2)       | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 7
+    x_4 = s^(1/4)*t^(-4)       | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 5
+    x_5 = s^(1/4)*t^(-8)       | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 5
+    x_6 = s^(1/4)*t^(-16)      | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 6
+    x = 1                      | max_v = (Fraction(3, 1), 0) | max_wc = 3      | peel_depth = 0
+    x = t                      | max_v = (Fraction(3, 1), 3) | max_wc = 3      | peel_depth = 2
+    x = s^(1/4)*(1+t)          | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 16
+    x = s^(1/4)*t^(-3) [odd]   | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 5
+    x = s^(1/2)*t^(-4)         | max_v = (Fraction(7, 2), 1) | max_wc = 7/2    | peel_depth = 2
+  [PASS F1] Exact global max (7/2, 1) ATTAINED at x=0 AND across ALL drifting x_k=s^(1/4)*t^(-2^(k-2)) (exact cancellation -2^k + (2^k + 1) = +1 verified directly on original f_1(x, y)!)
+
+--- [19A-1.F2] Competing 2^k-Orbit Climb: f_2(X, Y) = Y^2 + s X Y + s^2 + t s^3 ---
+    x = 0 [ATTAINS MAX!]     | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+    x_1 = s^(1/2)*t^(-1)     | max_v = (Fraction(5, 2), -1)   | max_wc = 5/2       
+    x_2 = s^(1/2)*t^(-2)     | max_v = (Fraction(11, 4), -3)  | max_wc = 11/4      
+    x_3 = s^(1/2)*t^(-4)     | max_v = (Fraction(23, 8), -7)  | max_wc = 23/8      
+    x_4 = s^(1/2)*t^(-8)     | max_v = (Fraction(47, 16), -15) | max_wc = 47/16     
+    x_5 = s^(1/2)*t^(-16)    | max_v = (Fraction(95, 32), -31) | max_wc = 95/32     
+    x_6 = s^(1/2)*t^(-32)    | max_v = (Fraction(191, 64), -63) | max_wc = 191/64    
+    x = 1                    | max_v = (Fraction(2, 1), 0)    | max_wc = 2         
+    x = s*t^(-4)             | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+    x = s^(1/4)*t^(-2)       | max_v = (Fraction(19, 8), -3)  | max_wc = 19/8      
+  [PASS F2] Exact 2^k-orbit climb w_c = 3 - 2^{-k} -> 3^- verified for k=1..6, capped & ATTAINED at (x, y) = (0, s) with v_H(f_2) = (3, 1)!
+
+--- [19A-1.F3] TRAP 19-3(c) gamma=0 Negative-v_t Peeling on O_{H,v}^2 ---
+    [F3a collision] x=t+t^2 on Y^2+(tX+t^2)Y+t^2+t^5+st: t^-4 + t^-1 in wp(K_0) -> root (+inf)!
+    x = 1                  | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 0
+    x = 1 + t              | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 0
+    x = t [B(t)=0]         | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 0
+    x = 0                  | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 1
+    x = t + t^2            | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 2
+    x = t + t^4            | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 3
+    x = t + t^8            | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 4
+    x = t + t^16           | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 5
+    x = 1 + s              | max_v = (Fraction(0, 1), 3) | max_wc = 0      | peel_depth = 0
+  [PASS F3] TRAP 19-3(c) gamma=0 peeling verified: (F3a) live t^-4+t^-1 collision root; (F3b) provably zero-free Y^2+(t^2 X+t^3)Y+t^4+t^3+st peels deeply & ATTAINS global max (0, 3)!
+
+--- [19A-1.F4] Accumulating-Support Coefficients in O_{H, v}[X] ---
+    x = 0                    | max_v = (Fraction(5, 2), 1)    | max_wc = 5/2       
+    x = 1                    | max_v = (Fraction(11, 6), 1)   | max_wc = 11/6      
+    x = s^(1/2)*t            | max_v = (Fraction(5, 2), 1)    | max_wc = 5/2       
+    x = s^(3/4)*t^(-2)       | max_v = (Fraction(5, 2), 1)    | max_wc = 5/2       
+    x_kill (cut s^1)         | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+    x_kill (cut s^(3/2))     | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+    x_kill (cut s^2)         | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+    x_exact [B(x)=0, MAX!]   | max_v = (Fraction(3, 1), 1)    | max_wc = 3         
+  [PASS F4] Accumulating-support family converges monotonically to exact global ceiling (3, 1), ATTAINED inside m_{H,w_c} at x_exact = t s^(3/2)/alpha_acc (B(x_exact) = 0)!
+
+--- [19A-1.F5] Non-Monic A(X) Y^2 + B(X) Y + C(X) (TRAP 19-3(a) tau <= 0 & tau > 0) ---
+    x = 1 [tau < 0]                | tau_v = (Fraction(-1, 1), 0) | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    x = s^(1/2) [tau < 0]          | tau_v = (Fraction(-1, 2), 0) | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    x = s [tau < 0]                | tau_v = (Fraction(-1, 1), 1) | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    x = t*s [tau < 0]              | tau_v = B(x)=0             | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    x = s^(3/2) [tau < 0]          | tau_v = (Fraction(-1, 1), 0) | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    x = 0 [tau < 0]                | tau_v = (Fraction(-1, 1), 0) | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    A2,B2,C2 at x=1 [tau=(1,0)>0]  | tau_v = (Fraction(1, 1), 0) | max_v = None             (root=+inf by Hensel!)
+    A2,B2,C2 at x=s [tau=(1,1)>0]  | tau_v = (Fraction(1, 1), 1) | max_v = None             (root=+inf by Hensel!)
+    A2,B2,C2 at x=0 [tau=(1,0)>0]  | tau_v = (Fraction(1, 1), 0) | max_v = None             (root=+inf by Hensel!)
+  [PASS F5] Constrained Psi_AS^(tau) matches BOTH tau <= 0 (locked non-zero) AND tau > 0 (Hensel root)!
+
+--- [19A-1.F6] Irrational sqrt(2) & Fibonacci phi Convergent Attacks ---
+    Zero-free f_6 sqrt(2) : 3/2->(Fraction(3, 1), 1), 7/5->(Fraction(3, 1), 1), 17/12->(Fraction(3, 1), 1), 41/29->(Fraction(3, 1), 1)
+    Zero-free f_6 phi     : 3/2->(Fraction(3, 1), 1), 5/3->(Fraction(3, 1), 1), 8/5->(Fraction(3, 1), 1), 13/8->(Fraction(3, 1), 1)
+  [PASS F6] Zero-free f_6(X,Y) = Y^2 + (s^2 X^2 + t s^2)Y + s^2 + t^3 s^3 + t s^3 X^2: ALL sqrt(2)/phi convergents <= (3, 1), ATTAINED at x=0 with max_v = (Fraction(3, 1), 1)!
+
+==============================================================================
+PART [19A-2]: CHAR-2 p|e NON-REDUCED SQUARES & r_Q = 2 RATIONAL-DRIFT LAB
+              (FOR @c2-specialist — HONORING AUDIT 19A TRAP 19-4(b))
+==============================================================================
+
+--- [19A-2.A] Char-2 p|e Non-Reduced Squares (Q_4(X) - u)^2 + u^3 H_4(X) = 0 ---
+  [PASS A2-block] At Y_0=(Y1_0, 1, 1, 1, 0) on {Q_4=1}: H_4(Y_0) = t + t^2 + ... (v_t = 1 ODD) NOT in F_2((t))^2 -> W^2 + H_4(Y_0) = 0 BLOCKED!
+  [PASS A1] Char-2 p|e (d_W G_2 === 0!) 2-var Y-Hensel lift (det J_(Y1,Y3) val = (Fraction(0, 1), 0)):
+            ORIGINAL unrescaled F_sq(X) == 0 mod u^16, t^44 | smooth dF_sq/dX_3 val = (15/4 u, 0 t) != 0!
+  [PASS A2-escape] Moving on {Q_4=1} to Y_esc=(Y1_0,1,1,0,0) clears odd-v_t block (H4_A1=0, det J_(Y1,Y3) val=(Fraction(0, 1), 0)): ORIGINAL F_sq == 0 mod u^16, t^44!
+  [PASS A3] TRAP 19-4(b) Frobenius-parallel residual H_par = Q_4 + Y_2^4 + t Y_4^4: all 10/10 2x2 minors of (nabla Q_4, nabla H_par) == 0 in char 2 and W^2 + H_par = (W+1+Y_2^2)^2 + t Y_4^4 forces Y_4 = 0, W = 1 + Y_2^2 (genuine 2nd-step blow-up frontier!).
+
+--- [19A-2.B] Char-2 r_Q = 2 Symplectic Double Curve & 3-Line p-Basis Escape ---
+  [PASS B1] F_drift1: ALL y_0 != 1 blocked (odd v_t), yet rational drift Y = 1 + u lifts smoothly in pure DVR F_2((t))[[u]] (ORIGINAL F_drift1 == 0 mod u^16, t^44)!
+  [PASS B2] F_drift2: EMPTY over DVR F_2((t))[[u]] (odd u-val 3), yet Gamma_w-jump Y = 1 + u^(1/2) in H cancels t u^3 identically and lifts smoothly (ORIGINAL F_drift2 == 0 mod u^16, t^44)!
+  [PASS B3] DISCOVERY (3-Line p-Basis Escape Crushing Remark S18.3 Item 2!):
+            Even for non-square c = 1+t = c_0^2 + t c_1^2, Y = 1 + c_0 u^(1/2) lands t u^3(c_0^2+c)
+            at (t c_1)^2 u^3 in Nm(F_4((t)))! ORIGINAL F_drift3 == 0 mod u^16, t^24, dF/dX_2 = t u^(3/2) != 0!
+
+==============================================================================
+ALL PROBE 19A CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

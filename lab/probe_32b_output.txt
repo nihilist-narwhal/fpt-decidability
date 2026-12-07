@@ -1,0 +1,42 @@
+
+##############################################################################
+# PROBE 32B — ALL-DIM WALL C & AXIOMATICS: KEY-POLY, LAMBDA, DECIDABLE, RK-1
+##############################################################################
+
+==============================================================================
+PART [32B-1]: SA-32.3 — CURVED KEY-POLYNOMIAL BLOWUP BEATING KAPLANSKY LOCK
+==============================================================================
+    [kp-crv] Curved ridge Q~ = X_3 - X_2^2 - t X_1 X_2 (p=3, d=4): monomial locked at 2*w(dF_mon/dU_5) = 4 > 1 = beta;
+             K_0-rational key-poly blowup drops threshold to 0 < 1 & lifts ORIGINAL F == 0 mod t^60 (dF/dX_5 = 2 t^4 + ...)!
+  [PASS 32B-1] SA-32.3 curved key-polynomial blowup beating monomial Kaplansky lock verified!
+
+==============================================================================
+PART [32B-2]: SA-32.3 — DEGREE-p PURELY INSEPARABLE KEY-POLYNOMIAL BLOWUP
+==============================================================================
+    [kp-ins] Purely inseparable Q~ = X_3^3 - t X_2^3 - X_1 (d/dX_3=d/dX_2=0, pivot d/dX_1=-1):
+             2x2 Jacobian identity verified; monomial locked (6 > 1) -> key-poly drops to 0 < 1, ORIGINAL == 0 mod t^60!
+  [PASS 32B-2] SA-32.3 degree-p purely inseparable K_0-rational key-polynomial blowup verified!
+
+==============================================================================
+PART [32B-3]: SA-32.1A — EXACT CEILING Lambda_{F,H}^{K_0}(n) & SLOPE TRAP
+==============================================================================
+    [sl-trp] TRAP 32-SLOPE-VS-THRESHOLD (F_4=X-t^4, H=X): Lambda(0..5) = [1, 2, 3, 4, None, None] vs F_inf = [1, 2, 3, 4, 5, 6] (jump 4 -> inf at mu_*=4!)
+    [lam-q]  Exhaustive Lambda_{X^2+t Y^2, X}^{F_2[[t]]}(0..3) = [1, 3, 5, 7] (exact 2n+1);
+             A32A-4 Kollar certificate (1+t)*H = 2*(dF/dX) (u(t)=1+t, e=1, delta_0=0): exact 2n+1 == max(2e,e+1)n+(2*delta_0+1)!
+  [PASS 32B-3] Exact strict open-gap ceiling Lambda_{F,H}^{K_0}(n) & A32A-4 tight Henselian slope verified!
+
+==============================================================================
+PART [32B-4]: SA-32.1A — CLASS-I WEIGHTED-PROJ & CLASS-II AFFINE ORACLES
+==============================================================================
+    [Cls-I]  Weighted-proj 4-folds in P(1,1,2,2,1,1) (8 closed charts, mu=0): UNSAT partition of Z/8Z vs. SAT ORIGINAL == 0 mod t^60!
+    [Cls-II] Anisotropic-horizon affine 4-folds (V_inf(K_0)=empty): SAT V_0 == 0 mod t^60 (dF/dX_2=t^2) & UNSAT W_0 (7 not in {0..4} mod 8)!
+  [PASS 32B-4] SA-32.1A Class-I weighted-projective & Class-II anisotropic-horizon decision tests verified!
+
+==============================================================================
+PART [32B-5]: SA-32.1B — RANK-1 SEPARABILITY & ZERO PURELY INSEPARABLE DEFECT
+==============================================================================
+    [rk1-s]  Rank-1 separability K_0^p cap k^h = (k^h)^p verified for p = 2, 3, 5 (mod t^30) -> rank-1 T_{base} => T_{Gr-ind}!
+    [no-ins] Zero purely inseparable defect in K_2 |= T_{base} (p=2,3,5): max_x v(c - x^p) = (0, 1) not in p*Gamma_{K_2} attained!
+  [PASS 32B-5] SA-32.1B rank-1 separability & zero purely inseparable defect in bare T_{base} verified!
+
+ALL 5 SUITES IN PROBE 32B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

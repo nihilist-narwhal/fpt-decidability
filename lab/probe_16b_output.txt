@@ -1,0 +1,40 @@
+==============================================================================
+[16B-1] EXHAUSTIVE DEPTH-3 COUPLED NON-CONSTANT-K_0 (F-depth3) TOWER LAB
+        (C_8-WITT, NON-ABELIAN D_{16}, & CHAR-3 ON TWO-SIDED T_pinch)
+==============================================================================
+  1. Exact Char-2 C_8-Witt Length-3 Tower on Two-Sided T_pinch (Z_3^2+Z_3 = R_1*Z_1*(Z_1^2+R_1^2+Z_2)):
+     - Bad midpoints q=21/16 (<sqrt(2)) & q=47/32 (>sqrt(2)) fail Stage 2 (c00=1);
+     - Simultaneous 3-STAGE SPLITTING on BOTH sides (139/100, 199/141 < sqrt(2) < 143/100, 283/200): 4/4 PASS!
+  2. Non-Constant-K_0 Level-2 -> Level-3 Shrinking Nested Ball K_3 subsetneq K_2 subsetneq K_1:
+     - At q=31/20 & exact boundary q=53/36: Stage 1 & Stage 2 PASS, YET Stage 3 FAILS (Phi_neg_s / Psi_s0)!
+     - Inside shrunken K_3 (139/100, 199/141 < sqrt(2) < 143/100, 283/200 < 53/36): 4/4 ALL-3-STAGE PASS!
+  3. Non-Abelian D_{16}-Style Depth-3 (p=2): 4/4 two-sided PASS; Char-3 Depth-3 (p=3): 4/4 two-sided PASS!
+  [PASS 16B-1] Depth-3 (F-depth3) shrinking nested ball K_3 & two-sided 3-stage splitting verified (0 blockers)!
+
+==============================================================================
+[16B-2] TIGHT-MARGIN NON-ADDITIVE WILD 4-FOLDS LAB (p = 2 & p = 3)
+==============================================================================
+  1. Char-2 Tight-Margin V_{na,2}: Y^2 + t*X_1^3*Y + X_1^4*X_3^2 + X_1^7*(X_2^2 + t*X_4^2) = 0:
+     DISCOVERY: Pure-F_2 u_5 FAILS in H (t^{-2}*s^{-2/5} not in wp(H)), forcing X_3 in t*H;
+     at X_3 = t*u_5: global DVR compression K=1,2 mod s^5 + exact smooth F_2((t))-pt mod t^36 (v_t(dF/dY)=7)!
+  2. Char-3 Genuinely Non-Additive Tight-Margin V_{na,3}: Y^3 + t*X_1^3*Y^2 - X_1^4*Y + X_1^3*X_3^3 + X_1^9*(X_2^2+t*X_4^2) = 0:
+     Exact tight margin (3*M_1-M_3)/2 = 6 = sigma_3 + 3*alpha_acc; non-additive t*X_1^3*Y^2 absorbed cleanly:
+     global DVR compression K=1,2 mod s^5 + exact smooth F_3((t))-pt mod t^36 (v_t(dF/dY)=4)!
+  [PASS 16B-2] Tight-margin non-additive wild 4-folds verified (both p=2 & p=3)!
+
+==============================================================================
+[16B-3] HIGHER-MULTIPLICITY 4-FOLDS LAB (m_0=2 r_Q=2, m_0=3 TRIPLE-POINT,
+        & m_0=4 GIT-STABLE QUADRUPLE-POINT V_{GIT} NON-UNIMODULAR BLOW-UP)
+==============================================================================
+  1. Remaining m_0=2, r_Q=2 Char-2 Double Point (unrepresented even h_4):
+     Key-poly X_3'=X_3+X_4 + weight (5,5,4,2,4) -> EXACT smooth F_2((t))-pt on ORIGINAL F mod t^118 (v_t=43)!
+  2. m_0=3 Triple-Point 4-Fold (4-var anisotropic cubic cone over F_2((t))):
+     Weight (4,4,4,4,3) hits smooth ray near (t^2,t^4,t^4,t^4,t) -> EXACT smooth F_2((t))-pt mod t^112 (v_t=52)!
+  3. m_0=4 GIT-Stable Quadruple-Point 4-Fold V_{GIT} (#223 Thm. 15B.2, p = 5):
+     Non-unimodular P_2-blow-up divides s^1 -> smooth mod-s^0 fiber (d/du_5 = 4*t^2 != 0)
+     -> EXACT smooth H-point on ORIGINAL UNRESCALED V_{GIT} mod s^{16}!
+  [PASS 16B-3] Higher-multiplicity 4-folds (m_0=2 r_Q=2, m_0=3, m_0=4 V_{GIT}) verified!
+
+==============================================================================
+ALL PROBE 16B ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

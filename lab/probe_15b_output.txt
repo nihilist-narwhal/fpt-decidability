@@ -1,0 +1,59 @@
+==============================================================================
+[15B-1] NON-GAPPED COUPLED DEPTH-2 NON-CONSTANT-K_0 (F-depth2) TOWER LAB
+==============================================================================
+  1. #190 Thm. 14B.2(1) T_Witt (sharp window (sqrt(2), 17/12)):
+     FAILS at q=7/5 (s^0), q=3/2 (neg_s), q=17/12 (s^0); PASSES at q=99/70 & 577/408!
+  2. True Non-Gapped Accumulating (F-depth2) Witt C_4 Tower (Z_1^2+Z_1=A_+*X^{-1}, Z_2^2+Z_2=A_+*X^{-1}*Z_1):
+     - WITT POLARIZATION DISCOVERY (A*z_B + B*z_A = wp(z_A*z_B) + A*B):
+       (a) At q=19/15: A_{>0}*z_{1,-} and A_{<0}*z_{1,+} cancel 1+1=0 at s^0 (Stage 2 SPLITS!);
+       (b) At exact midpoint q=6/5 < sqrt(2): Stage 1 splits (zero s^0), YET A_{<0}*A_{>0}=1*s^0 FAILS wp(F_2)!
+     - ONE-SIDED UPPER SLIDING (q searrow sqrt(2)^+): A_{>0} == 0 identically -> 6/6 PASS!
+  3. Non-Gapped Accumulating R_1 + Non-Constant-K_0 Negative-Pole Stage 2 (window (sqrt(2), 2)):
+     FAILS at q=2 (Psi_{s^0}) & q=5/2 (Phi_{neg s}); PASSES ALL 6/6 upper slides in (sqrt(2), 2)!
+  4. Two-Variable Q-Independent Non-Gapped (F-depth2) Tower (X_1^*=s^{sqrt(2)}, X_2^*=s^{sqrt(3)}):
+     Simultaneous upper slides (q_1, q_2) searrow (sqrt(2)^+, sqrt(3)^+): 4/4 PASS!
+  [PASS 15B-1] Non-gapped (F-depth2) lower-slide trap & one-sided upper-slide escape verified!
+
+==============================================================================
+[15B-2] GLOBAL HAHN SUPPORT-COMPRESSION ON COUPLED 3-BASE
+        (s, theta_3, u_5, v_7) WILD-DEFECT 4-FOLDS (p = 2)
+==============================================================================
+  1. Single-Eq Coupled 3-Base 4-Fold V_{357} in A^5 (theta_3, u_5, v_7 + wild AS defect):
+     Thm. M14.4 disjointness at ALL 3 primes ell in {3,5,7} (alpha_acc = 4/3, 6/5, 8/7 < 6 = 2*M_jac);
+     Global non-linear w_c-isometric compression K=1..3 -> V_{357}^{sm}(H_{alg-disc}) mod s^10
+     AND exact smooth F_2((t))-point (t, t^2, t^3, t^2, t^6+t^8) with LITERAL ZERO residual (dF/dX_5 = t^3)!
+  2. Coupled 2-Eq 3-Base 4-Fold V_{357c} in A^6 (det J_{X_5,X_6} = s^6):
+     Simultaneous global compression K=1..3 -> G_1 = G_2 == 0 mod s^10 (w_c(X_6) = 5/3): PASS!
+  [PASS 15B-2] Global Hahn support-compression across all 3 coupled prime bases verified!
+
+==============================================================================
+[15B-3] ARCHIMEDEAN-SANDWICHED d = 2 MIXED-B2 LAB: c_2 in K_0^p ITERATED
+        CARTIER/wp PEELING, SUBLEADING ESCAPE, & 2D COVER AVOIDANCE
+==============================================================================
+  A1. Iterated wp-Peeling Escape for c_2 = t^{p^r} in K_0^p (p=2, r=1..3 & p=3, r=1..2):
+      Direct 1st-order D_t collapses to 0 identically; r wp-peeling steps strip t^{p^r}*s^{-p^r} -> t*s^{-1}
+      (c_2^{peel} = t not in K_0^p), RESTORING exact [s^0 t^{-1}] surjectivity onto ALL of F_p!
+  A2. Subleading-Term Escape vs Sharp All-Order K_0^p((s^Q)) Wall (p = 2):
+      - R_2 = t^2*s^{-4} + t*s^{-2}: leading beta=-4 collapses (0), YET deeper delta=lam*t^{-1}*s^2 surjects onto F_2!
+      - Sharp wall R_2 in K_0^2((s^Q)) to all orders: [s^0 t^{-1}] == 0 across ALL slices (Prop. 14A.1(2) sharp boundary)!
+  B. Prop. 14A.1(3) Frozen-Fiber 100%-Cover & 2D Simultaneous Horizontal+Vertical Avoidance:
+     - Frozen fiber P^1(F_2((t))): 100% (28/28 tested z) covered by t/(z^2+z+1) & (t/z, t/(z-1))!
+     - 2D coupled norm surface [1+t^2*x^{-3}, t+x)_H: x_0=s has inv=1 (obstructed) -> slide x_1 = s + t^{-1}*s^3
+       gives inv=0 (smooth fiber!), while SIMULTANEOUSLY avoiding horizontal f_1(x_1,1)=t*x_1^{-1} & vertical g_1(x_1)=t*x_1^{-3}!
+  [PASS 15B-3] Mixed-B2 c_2 in K_0^p peeling, subleading escape, & 2D cover avoidance verified!
+
+==============================================================================
+[15B-4] KUHLMANN-PAL (2016) (ST2) IMPERFECT-RESIDUE BACK-AND-FORTH
+        & KAPLANSKY PSEUDO-CAUCHY EMBEDDING LAB (p = 2, 3)
+==============================================================================
+  1. Algebraic Wild-Defect Kaplansky Pseudo-Cauchy Sequence a_k = sum_{j=1}^k s^{-1/p^j} (p=2, 3):
+     Verified strictly increasing gamma_k = -p^{-(k+2)} nearrow 0^- & wp(a_k)-s^{-1} = -s^{-1/p^k} nearrow 0^-!
+  2. Imperfect-Residue [K : K^p] = p & Mac Lane lambda_alpha Preservation Test (p = 2, 3):
+     - Separable extension: exact p-basis {1, t, ..., t^{p-1}} & lambda_0..lambda_{p-1} preserved (100% lossless)!
+     - Ferocious/inseparable limit y^p = t + O(s^p): residue jumps K_0 -> K_0(t^{1/p}) where t = bar(y)^p,
+       destroying p-independence of {t} — confirming (ST2) lambda_alpha-closure is mandatory for AKE back-and-forth!
+  [PASS 15B-4] Kuhlmann-Pal (ST2) pseudo-Cauchy & imperfect-residue lambda_alpha lab verified!
+
+==============================================================================
+ALL PROBE 15B ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

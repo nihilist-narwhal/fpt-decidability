@@ -1,0 +1,16 @@
+==============================================================================================
+PROBE 8B — d = 2 MIXED SUBCASE B1 WITH N = 1, 3 SIMULTANEOUS ARTIN-SCHREIER COVERS (p=2,3)
+==============================================================================================
+
+[8B-1] p = 2 Mixed-B1 Surface S_2: y^3 + x_1*y + z^2 + t*x_1*z = 1 + t*z^3 + x_1^2 (N = 3 + res + 7A-Aud):
+  * Stage 0 (H_{sqrt(2)}, immediate z_2 with accumulating support + s^(sqrt2+1/3)*t): ALL 6/6 covers locked!
+  * Stage 1 (H_{sqrt(2)} -> non-Z-group L = H(s^sqrt2)^h, finite z_L): ALL 6/6 covers locked!
+  * Stage 2a (Resonance q = 1/2 == v_c(z)): f_res COLLAPSES into wp(H) (in_wp = True)!
+  * Stage 2b (L -> H across 6/6 Pell convergents): ALL 6/6 smooth H-points keep ALL 6 covers (incl. 7A-Aud pair) locked!
+
+[8B-2] p = 3 Mixed-B1 Surface S_3: y^2 = 1 + x_1 + z^3 + t*x_1*z (N = 3 + res):
+  * Stage 0 (H_{sqrt(2)}, immediate z_2) & Stage 1 (L = H(s^sqrt2)^h, finite z_L): ALL 4/4 covers locked!
+  * Stage 2a (Resonance q = 2/3 == v_c(z)): g_res COLLAPSES into wp(H) (in_wp = True)!
+  * Stage 2b (L -> H across 6/6 Pell convergents): ALL 6/6 smooth H-points keep ALL 4 covers locked!
+
+PROBE 8B COMPLETE — ALL d=2 MIXED-B1 TWO-STAGE COVER DESCENT TESTS PASSED (p=2, 3).

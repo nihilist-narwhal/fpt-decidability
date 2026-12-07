@@ -1,0 +1,31 @@
+==============================================================================
+PART [27B-1]: CHAR-2 DEGENERATE RANK-{0, 2} d = 4 QUARTICS (STEP 1E)
+==============================================================================
+    [C2-r0-insep] Symplectic rank 0 (F_2=U_1^2+t U_2^2, F_3===0): LITERAL SMOOTH F_2((t))-POINT mod t^24 (dF/dV_2=t^4)!
+    [C2-r0-AS]    Symplectic rank 0 (F_2=U_1^2+t U_2^2, F_3 in (U_1,U_2)): LITERAL SMOOTH POINT mod t^24 (dF/dU_1=t^2)!
+    [C2-r0-swan]  Symplectic rank 0 (F_2=U_1^2): Swan lock [t^0]=1 verified (6/6 probes), linear t V_1^3 V_2 opens smooth lift!
+    [C2-r2]       Symplectic rank 2 anisotropic F_2=U_1^2+U_1 U_2+U_2^2+t V_1^2 (63/63 nonzero): LITERAL SMOOTH POINT mod t^24!
+  [PASS 27B-1] Char-2 degenerate rank-{0, 2} d = 4 quartics (Step 1E) verified on ORIGINAL equations!
+
+==============================================================================
+PART [27B-2]: d = 4 INTERSECTIONS OF TWO QUADRICS {Q_1 = Q_2 = 0} IN P^6
+==============================================================================
+    [QP-sm   p=2] Smooth-pt cubic proj -> P in V^sm(K_0), ALL 6/6 Delta_{0,j} == L_1^2 * dC/dZ_j!
+    [QP-sm   p=3] Smooth-pt cubic proj -> P in V^sm(K_0), ALL 6/6 Delta_{0,j} == L_1^2 * dC/dZ_j!
+    [QP-sm   p=5] Smooth-pt cubic proj -> P in V^sm(K_0), ALL 6/6 Delta_{0,j} == L_1^2 * dC/dZ_j!
+    [QP-sing]    TRAP 27-3A PRIMARY singular-pt proj (L_2===0, p=2,3,5): birational to {R_2=0} in P^5, ALL 6/6 Delta_{0,j} == L_1^3*dR_2/dZ_j + cone lift!
+  [PASS 27B-2] d = 4 intersections of two quadrics in P^6 (TRAP 27-3A singular & smooth) verified!
+
+==============================================================================
+PART [27B-3]: PIVOT-A CAP LAB — MICRO-CORNER 26-C & e = 1, psi != 1 LIFTS
+==============================================================================
+    [26C-a]  Cancelling 26-C (1+t^2 z_2^2+t^2 z_1+t z_1 z_2)z_1^2 z_2^4 = s: exact Cut-3 boundary (1/2, 0) mod s^12, t^40!
+    [26C-b]  HARDENED non-cancelling 26-C (1+t^2 z_2^2+t^2 z_1+t^2 z_1 z_2)z_1^2 z_2^4 = s:
+             c=1+t^2 twist kills t^4 AS lock -> Cut-3 boundary (1/2, 0) LITERAL ZERO mod s^2, t^12!
+    [26C-c]  TRAP 27-5A pure-z_1^2 26-C (1+t^2 z_2^2+z_1^2 z_2)z_1^2 z_2^4 = s (d/dz_1===0!): Cut-3 (1/2, 0) LITERAL ZERO mod s^4, t^16!
+    [e1-psi] Cut-4 e=1, r=1 BEHIND MU-1b psi=1+Z: (1+z_1 z_2^2+t^2 z_1)z_1^2 z_2^4 = s -> 1-step LITERAL ZERO mod s^8!
+  [PASS 27B-3] Pivot-A Micro-Corner 26-C (incl. TRAP 27-5A) & e = 1, psi != 1 exact lifts verified literally!
+
+==============================================================================
+ALL PROBE 27B SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

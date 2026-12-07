@@ -1,0 +1,162 @@
+================================================================================
+PROBE 0C — ARTIN-SCHREIER SYMBOL PAIRING & DEFINABILITY LAB OVER F_p((t))
+================================================================================
+
+[1] Verifying [a, b) = Res_t(a * db/b) axioms, wp & p-th power vanishing, and non-degeneracy:
+  PASS p=2, M=12: dim= 7, rank= 7 (PERFECT PAIRING); wp & p-th power vanishing 100%;
+       [t^-n, 1-t^m) = -m * 1_{m|n} verified on all 6x6 entries; [a,b) == C_0(t*a*db/b) verified!
+  PASS p=3, M=12: dim= 9, rank= 9 (PERFECT PAIRING); wp & p-th power vanishing 100%;
+       [t^-n, 1-t^m) = -m * 1_{m|n} verified on all 8x8 entries; [a,b) == C_0(t*a*db/b) verified!
+  PASS p=5, M=12: dim=11, rank=11 (PERFECT PAIRING); wp & p-th power vanishing 100%;
+       [t^-n, 1-t^m) = -m * 1_{m|n} verified on all 10x10 entries; [a,b) == C_0(t*a*db/b) verified!
+
+  Exact Pairing Matrix [a_i, b_j) for p=2, M=10:
+              t  1-t^1  1-t^3  1-t^5  1-t^7  1-t^9
+       1      1      0      0      0      0      0
+    t^-1      0      1      0      0      0      0
+    t^-3      0      1      1      0      0      0
+    t^-5      0      1      0      1      0      0
+    t^-7      0      1      0      0      1      0
+    t^-9      0      1      1      0      0      1
+
+  Exact Pairing Matrix [a_i, b_j) for p=3, M=10:
+              t  1-t^1  1-t^2  1-t^4  1-t^5  1-t^7  1-t^8 1-t^10
+       1      1      0      0      0      0      0      0      0
+    t^-1      0      2      0      0      0      0      0      0
+    t^-2      0      2      1      0      0      0      0      0
+    t^-4      0      2      1      2      0      0      0      0
+    t^-5      0      2      0      0      1      0      0      0
+    t^-7      0      2      0      0      0      2      0      0
+    t^-8      0      2      1      2      0      0      1      0
+   t^-10      0      2      1      0      1      0      0      2
+
+[2] Exact Orthogonal Complements of Definable Subspaces (p = 2, 3, 5; M = 12):
+
+  --- p = 2, M = 12 (ambient dim(K/wp) = dim(K^x/(K^x)^p) = 7) ---
+  (a) Orthogonal complements of A_{>= -N} = {v(a) >= -N} in K^x / (K^x)^p (1+t^{M+1}O):
+      N=0: rank= 1, dim(A_{>=-N}^perp)= 6 == span{1-t^m : m >= 1, p∤m} = (K^x)^p (1 + t^1 O_K)
+      N=1: rank= 2, dim(A_{>=-N}^perp)= 5 == span{1-t^m : m >= 3, p∤m} = (K^x)^p (1 + t^3 O_K)
+      N=2: rank= 2, dim(A_{>=-N}^perp)= 5 == span{1-t^m : m >= 3, p∤m} = (K^x)^p (1 + t^3 O_K)
+      N=3: rank= 3, dim(A_{>=-N}^perp)= 4 == span{1-t^m : m >= 5, p∤m} = (K^x)^p (1 + t^5 O_K)
+      N=4: rank= 3, dim(A_{>=-N}^perp)= 4 == span{1-t^m : m >= 5, p∤m} = (K^x)^p (1 + t^5 O_K)
+      N=5: rank= 4, dim(A_{>=-N}^perp)= 3 == span{1-t^m : m >= 7, p∤m} = (K^x)^p (1 + t^7 O_K)
+      N=6: rank= 4, dim(A_{>=-N}^perp)= 3 == span{1-t^m : m >= 7, p∤m} = (K^x)^p (1 + t^7 O_K)
+      N=7: rank= 5, dim(A_{>=-N}^perp)= 2 == span{1-t^m : m >= 9, p∤m} = (K^x)^p (1 + t^9 O_K)
+      N=8: rank= 5, dim(A_{>=-N}^perp)= 2 == span{1-t^m : m >= 9, p∤m} = (K^x)^p (1 + t^9 O_K)
+  (b) Orthogonal complements of B_k = 1 + t^k O_K in K/wp(K) [PROVES sw(a) < k is Pi_1-definable!]:
+      k=1: dim(B_k^perp)= 1 == {a mod wp : sw(a) <= 0} (EXACT!)
+      k=2: dim(B_k^perp)= 2 == {a mod wp : sw(a) <= 1} (EXACT!)
+      k=3: dim(B_k^perp)= 2 == {a mod wp : sw(a) <= 1} (EXACT!)
+      k=4: dim(B_k^perp)= 3 == {a mod wp : sw(a) <= 3} (EXACT!)
+      k=5: dim(B_k^perp)= 3 == {a mod wp : sw(a) <= 3} (EXACT!)
+      k=6: dim(B_k^perp)= 4 == {a mod wp : sw(a) <= 5} (EXACT!)
+      k=7: dim(B_k^perp)= 4 == {a mod wp : sw(a) <= 5} (EXACT!)
+      k=8: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 7} (EXACT!)
+      k=9: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 7} (EXACT!)
+  (c) Orthogonal complements of V_i = t^i K^p (lambda_j(a) = 0 for j != i) in K^x / (K^x)^p (1+t^{M+1}O):
+      i=0 (K^p):          untrunc dim(V_0^perp)= 0 [V_0+wp=K]; trunc V_{0,12}^perp dim= 3 == A_{>=-6}^perp
+      i=1 (t^1 K^p):       trunc rank= 6, dim(V_1^perp)= 1 == {b : lambda_0(db/b) == 0 mod t^12} (EXACT!)
+      Intersection_{i=1..1} V_i^perp: dim = 1, spanned EXACTLY by b = t => t^Z * (K^x)^p!
+  (d) wp(K)^perp under C_0(a*z): dim=7 == dim(K^x/(K^x)^p) == {z in O_K : lambda_0(z)=z} == {t*db/b}!
+
+  --- p = 3, M = 12 (ambient dim(K/wp) = dim(K^x/(K^x)^p) = 9) ---
+  (a) Orthogonal complements of A_{>= -N} = {v(a) >= -N} in K^x / (K^x)^p (1+t^{M+1}O):
+      N=0: rank= 1, dim(A_{>=-N}^perp)= 8 == span{1-t^m : m >= 1, p∤m} = (K^x)^p (1 + t^1 O_K)
+      N=1: rank= 2, dim(A_{>=-N}^perp)= 7 == span{1-t^m : m >= 2, p∤m} = (K^x)^p (1 + t^2 O_K)
+      N=2: rank= 3, dim(A_{>=-N}^perp)= 6 == span{1-t^m : m >= 4, p∤m} = (K^x)^p (1 + t^4 O_K)
+      N=3: rank= 3, dim(A_{>=-N}^perp)= 6 == span{1-t^m : m >= 4, p∤m} = (K^x)^p (1 + t^4 O_K)
+      N=4: rank= 4, dim(A_{>=-N}^perp)= 5 == span{1-t^m : m >= 5, p∤m} = (K^x)^p (1 + t^5 O_K)
+      N=5: rank= 5, dim(A_{>=-N}^perp)= 4 == span{1-t^m : m >= 7, p∤m} = (K^x)^p (1 + t^7 O_K)
+      N=6: rank= 5, dim(A_{>=-N}^perp)= 4 == span{1-t^m : m >= 7, p∤m} = (K^x)^p (1 + t^7 O_K)
+      N=7: rank= 6, dim(A_{>=-N}^perp)= 3 == span{1-t^m : m >= 8, p∤m} = (K^x)^p (1 + t^8 O_K)
+      N=8: rank= 7, dim(A_{>=-N}^perp)= 2 == span{1-t^m : m >= 10, p∤m} = (K^x)^p (1 + t^10 O_K)
+  (b) Orthogonal complements of B_k = 1 + t^k O_K in K/wp(K) [PROVES sw(a) < k is Pi_1-definable!]:
+      k=1: dim(B_k^perp)= 1 == {a mod wp : sw(a) <= 0} (EXACT!)
+      k=2: dim(B_k^perp)= 2 == {a mod wp : sw(a) <= 1} (EXACT!)
+      k=3: dim(B_k^perp)= 3 == {a mod wp : sw(a) <= 2} (EXACT!)
+      k=4: dim(B_k^perp)= 3 == {a mod wp : sw(a) <= 2} (EXACT!)
+      k=5: dim(B_k^perp)= 4 == {a mod wp : sw(a) <= 4} (EXACT!)
+      k=6: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 5} (EXACT!)
+      k=7: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 5} (EXACT!)
+      k=8: dim(B_k^perp)= 6 == {a mod wp : sw(a) <= 7} (EXACT!)
+      k=9: dim(B_k^perp)= 7 == {a mod wp : sw(a) <= 8} (EXACT!)
+  (c) Orthogonal complements of V_i = t^i K^p (lambda_j(a) = 0 for j != i) in K^x / (K^x)^p (1+t^{M+1}O):
+      i=0 (K^p):          untrunc dim(V_0^perp)= 0 [V_0+wp=K]; trunc V_{0,12}^perp dim= 5 == A_{>=-4}^perp
+      i=1 (t^1 K^p):       trunc rank= 4, dim(V_1^perp)= 5 == {b : lambda_1(db/b) == 0 mod t^12} (EXACT!)
+      i=2 (t^2 K^p):       trunc rank= 4, dim(V_2^perp)= 5 == {b : lambda_0(db/b) == 0 mod t^12} (EXACT!)
+      Intersection_{i=1..2} V_i^perp: dim = 1, spanned EXACTLY by b = t => t^Z * (K^x)^p!
+  (d) wp(K)^perp under C_0(a*z): dim=9 == dim(K^x/(K^x)^p) == {z in O_K : lambda_0(z)=z} == {t*db/b}!
+
+  --- p = 5, M = 12 (ambient dim(K/wp) = dim(K^x/(K^x)^p) = 11) ---
+  (a) Orthogonal complements of A_{>= -N} = {v(a) >= -N} in K^x / (K^x)^p (1+t^{M+1}O):
+      N=0: rank= 1, dim(A_{>=-N}^perp)=10 == span{1-t^m : m >= 1, p∤m} = (K^x)^p (1 + t^1 O_K)
+      N=1: rank= 2, dim(A_{>=-N}^perp)= 9 == span{1-t^m : m >= 2, p∤m} = (K^x)^p (1 + t^2 O_K)
+      N=2: rank= 3, dim(A_{>=-N}^perp)= 8 == span{1-t^m : m >= 3, p∤m} = (K^x)^p (1 + t^3 O_K)
+      N=3: rank= 4, dim(A_{>=-N}^perp)= 7 == span{1-t^m : m >= 4, p∤m} = (K^x)^p (1 + t^4 O_K)
+      N=4: rank= 5, dim(A_{>=-N}^perp)= 6 == span{1-t^m : m >= 6, p∤m} = (K^x)^p (1 + t^6 O_K)
+      N=5: rank= 5, dim(A_{>=-N}^perp)= 6 == span{1-t^m : m >= 6, p∤m} = (K^x)^p (1 + t^6 O_K)
+      N=6: rank= 6, dim(A_{>=-N}^perp)= 5 == span{1-t^m : m >= 7, p∤m} = (K^x)^p (1 + t^7 O_K)
+      N=7: rank= 7, dim(A_{>=-N}^perp)= 4 == span{1-t^m : m >= 8, p∤m} = (K^x)^p (1 + t^8 O_K)
+      N=8: rank= 8, dim(A_{>=-N}^perp)= 3 == span{1-t^m : m >= 9, p∤m} = (K^x)^p (1 + t^9 O_K)
+  (b) Orthogonal complements of B_k = 1 + t^k O_K in K/wp(K) [PROVES sw(a) < k is Pi_1-definable!]:
+      k=1: dim(B_k^perp)= 1 == {a mod wp : sw(a) <= 0} (EXACT!)
+      k=2: dim(B_k^perp)= 2 == {a mod wp : sw(a) <= 1} (EXACT!)
+      k=3: dim(B_k^perp)= 3 == {a mod wp : sw(a) <= 2} (EXACT!)
+      k=4: dim(B_k^perp)= 4 == {a mod wp : sw(a) <= 3} (EXACT!)
+      k=5: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 4} (EXACT!)
+      k=6: dim(B_k^perp)= 5 == {a mod wp : sw(a) <= 4} (EXACT!)
+      k=7: dim(B_k^perp)= 6 == {a mod wp : sw(a) <= 6} (EXACT!)
+      k=8: dim(B_k^perp)= 7 == {a mod wp : sw(a) <= 7} (EXACT!)
+      k=9: dim(B_k^perp)= 8 == {a mod wp : sw(a) <= 8} (EXACT!)
+  (c) Orthogonal complements of V_i = t^i K^p (lambda_j(a) = 0 for j != i) in K^x / (K^x)^p (1+t^{M+1}O):
+      i=0 (K^p):          untrunc dim(V_0^perp)= 0 [V_0+wp=K]; trunc V_{0,12}^perp dim= 8 == A_{>=-2}^perp
+      i=1 (t^1 K^p):       trunc rank= 2, dim(V_1^perp)= 9 == {b : lambda_3(db/b) == 0 mod t^12} (EXACT!)
+      i=2 (t^2 K^p):       trunc rank= 2, dim(V_2^perp)= 9 == {b : lambda_2(db/b) == 0 mod t^12} (EXACT!)
+      i=3 (t^3 K^p):       trunc rank= 3, dim(V_3^perp)= 8 == {b : lambda_1(db/b) == 0 mod t^12} (EXACT!)
+      i=4 (t^4 K^p):       trunc rank= 3, dim(V_4^perp)= 8 == {b : lambda_0(db/b) == 0 mod t^12} (EXACT!)
+      Intersection_{i=1..4} V_i^perp: dim = 1, spanned EXACTLY by b = t => t^Z * (K^x)^p!
+  (d) wp(K)^perp under C_0(a*z): dim=11 == dim(K^x/(K^x)^p) == {z in O_K : lambda_0(z)=z} == {t*db/b}!
+
+[3] Testing Candidate Definability Gadgets for v(y) = p^s v(x) & Divisibility:
+
+  (a) Swan conductor sw(y^{-1}) for y = t^m * u (testing if sw(y^{-1}) <= n forces m = p^s n):
+      p = 2: explicit counterexamples where m is NOT p^s * n yet sw(y^{-1}) == 0 (y^{-1} in wp(K)!):
+        m= 6 (= 2*3, NOT 2^s): y = t^6/(1 - t^3) has v(y)=6, sw(y^{-1}) = 0; y2 = t^6/(1 - t^3 + t^5) has sw(y2^{-1}) = 1!
+        m=10 (= 2*5, NOT 2^s): y = t^10/(1 - t^5) has v(y)=10, sw(y^{-1}) = 0; y2 = t^10/(1 - t^5 + t^9) has sw(y2^{-1}) = 1!
+        m=14 (= 2*7, NOT 2^s): y = t^14/(1 - t^7) has v(y)=14, sw(y^{-1}) = 0; y2 = t^14/(1 - t^7 + t^13) has sw(y2^{-1}) = 1!
+      p = 3: explicit counterexamples where m is NOT p^s * n yet sw(y^{-1}) == 0 (y^{-1} in wp(K)!):
+        m=15 (= 3*5, NOT 3^s): y = t^15/(1 - t^10) has v(y)=15, sw(y^{-1}) = 0; y2 = t^15/(1 - t^10 + t^14) has sw(y2^{-1}) = 1!
+        m=21 (= 3*7, NOT 3^s): y = t^21/(1 - t^14) has v(y)=21, sw(y^{-1}) = 0; y2 = t^21/(1 - t^14 + t^20) has sw(y2^{-1}) = 1!
+
+  (b) Testing y^{-1} in t^i K^p (i.e. lambda_j(y^{-1}) = 0 for j != i):
+      p=2: Even forcing y in K^p (lambda_j(y)=0 for j!=0), y = (t^6/(1-t^3))^2 has v(y)=12 (NOT 2^s!) and sw(y^{-1}) = 0!
+      p=3: Even forcing y in K^p (lambda_j(y)=0 for j!=0), y = (t^12/(1-t^8))^3 has v(y)=36 (NOT 3^s!) and sw(y^{-1}) = 0!
+
+  (c) Testing C_0(x^{-1} / (1 - y)) = [x^{-1}/(1-y), t) = [t^0](x^{-1}/(1 - y)):
+      Pure powers x=t^n, y=t^m over F_2((t)): C_0(t^{-n}/(1-t^m)) == 1_{m | n} (EXACT INTEGER DIVISIBILITY!):
+        m=1: n=1..12 -> 1 1 1 1 1 1 1 1 1 1 1 1
+        m=2: n=1..12 -> 0 1 0 1 0 1 0 1 0 1 0 1
+        m=3: n=1..12 -> 0 0 1 0 0 1 0 0 1 0 0 1
+        m=4: n=1..12 -> 0 0 0 1 0 0 0 1 0 0 0 1
+        m=5: n=1..12 -> 0 0 0 0 1 0 0 0 0 1 0 0
+        m=6: n=1..12 -> 0 0 0 0 0 1 0 0 0 0 0 1
+        m=7: n=1..12 -> 0 0 0 0 0 0 1 0 0 0 0 0
+        m=8: n=1..12 -> 0 0 0 0 0 0 0 1 0 0 0 0
+
+      Unit-smearing check (p=2): For fixed n=6, m=4 (4 ∤ 6!), what fraction of units (u_1, u_2) mod t^7
+      give C_0(x^{-1}/(1-y)) == 0 vs 1, AND does ANY unit u_2 make C_0(t^{-n}/(1-t^m u_2)) == 1_{m|n}?
+      n=6, m=4 (4 ∤ 6): C_0 == 1 on 1/2 of unit pairs (exact 50/50 smearing!)
+
+  (d) Universal-quantification unit-elimination test: forall a in O_K, [a * x^{-1}, 1 - y) = 0:
+      p=2: PASS — (forall a in O_K, [a*x^{-1}, 1-y)=0) <=> v_t(y') >= v_t(x) (ONLY tests v_t(y') >= v_t(x)!)
+      p=3: PASS — (forall a in O_K, [a*x^{-1}, 1-y)=0) <=> v_t(y') >= v_t(x) (ONLY tests v_t(y') >= v_t(x)!)
+
+  (e) Structure of wp(K)^perp = {z in O_K : lambda_0(z) = z} = {t * db/b}:
+      Every z = sum_{p∤m} c_m * (sum_{r>=0} t^{m p^r}) + c_0 lies in wp(K)^perp.
+      Key fact: v_t(z) is ALWAYS 0 or prime-to-p (NEVER a positive multiple of p), and
+      for EVERY m with p ∤ m, the series L_m(t) = sum_{r>=0} t^{m p^r} = t * d(E_p(t^m))/E_p(t^m)
+      (log-derivative of the Artin-Hasse exponential!) has infinite support on {m, p*m, p^2*m, ...}!
+      p=2: PASS — Exact Artin-Hasse-type lifts b with t*db/b = sum_{r>=0} t^{m p^r} verified up to t^20!
+      p=3: PASS — Exact Artin-Hasse-type lifts b with t*db/b = sum_{r>=0} t^{m p^r} verified up to t^20!
+
+PROBE 0C COMPLETE — ALL ASSERTIONS PASSED.

@@ -1,0 +1,59 @@
+==============================================================================
+PART [25B-1]: PIVOT A MONOMIAL-UNIT LAB (eps_u(Q + z) * z^a = s^{1/N})
+==============================================================================
+
+--- [25B-1a] MU-1a (r=1, char 2): (1 + t z_1) z_1^2 = s Rigid K_0^2 Obstruction ---
+    [MU-1a] w = 0                          | w_c((1+t z_1) z_1^2 - s) = 3/2 <= 3/2 (LOCKED!)
+    [MU-1a] w = s^(1/4)                    | w_c((1+t z_1) z_1^2 - s) = 3/2 <= 3/2 (LOCKED!)
+    [MU-1a] w = t * s^(1/4)                | w_c((1+t z_1) z_1^2 - s) = 3/2 <= 3/2 (LOCKED!)
+    [MU-1a] w = t^(-1) * s^(1/4) [coarse]  | w_c((1+t z_1) z_1^2 - s) = 3/2 <= 3/2 (LOCKED!)
+    [MU-1a] w = s^(1/8)                    | w_c((1+t z_1) z_1^2 - s) = 5/4 <= 3/2 (LOCKED!)
+  [PASS MU-1a] (1 + t z_1) z_1^2 = s provably has ZERO solutions in m_{H, w_c} (max w_c = 3/2)!
+  [PASS SA2-2] Audit 25A SA2-2 verified: LP = +infty (a_2 = 0), YET coupled wild max strictly locked at 3/2!
+
+--- [25B-1b] MU-1b (r=1, char 2, NEW DISCOVERY): Pure-F_2 AS Obstruction vs Exact Lift ---
+    [MU-1b-AS] (1+z_1)z_1^2 = s: z_0 = sum s^(1-2^-k) hits EXACT AS lock W^2+W+1=0 at s^2 (depth-10 trunc w_c=2047/1024 -> 2, ZERO solutions in H!)
+    [MU-1b-lift] (1+z_1^2)z_1^2 = s: LITERAL EXACT SOLUTION z_1 = sum s^(2^(m-1)) (ORIGINAL === s mod s^16)!
+  [PASS MU-1b] Pure-F_2 r=1 AS obstruction (W^2+W+1=0 at s^2) vs exact lift verified!
+
+--- [25B-1c] MU-2a (r=2, char 2, NEW DISCOVERY): 2-Level AS Obstruction & c=(1+t)^-1 Escape ---
+    [MU-2a] Naive (1,1) blocked at s^(7/6); (t^-1, t) hits level-2 AS W^2+W=1+t^-4 not in wp(K_0);
+            c=(1+t)^-1 twist -> 1+t^-4(1+t)^6 = t^-4+t^-2+t^2 in wp(K_0) -> LITERAL EXACT SOLUTION:
+            w_c(z_1)=1/3, w_c(z_2)=1/6 (EXACT LP OPT!), ORIGINAL === s mod s^3, t^20!
+  [PASS MU-2a] 2-Level AS obstruction & c=(1+t)^-1 Large-K_0 escape verified literally!
+
+--- [25B-1d] MU-2b (r=2, char 2): Wild Boundary Sub-Face Attainment on (1 + t z_1) z_1^2 z_2^2 = s ---
+    [MU-2b] (tau_1, tau_2)=(1/3 , 1/6 ) [interior]               | ORIGINAL === s mod s^12!
+    [MU-2b] (tau_1, tau_2)=(2/5 , 1/10) [interior]               | ORIGINAL === s mod s^12!
+    [MU-2b] (tau_1, tau_2)=(9/20, 1/20) [interior]               | ORIGINAL === s mod s^12!
+    [MU-2b] (tau_1, tau_2)=(1/2 , 0   ) [BOUNDARY OPT ATTAINED!] | ORIGINAL === s mod s^12!
+  [PASS MU-2b] Wild boundary sub-face I* = {1} attained literally in O_{H, w_c} via Large-K_0 unit twist!
+
+--- [25B-1e] MU-3 (r=3, char 3): Wild 3-Fold Corner (1 + t z_1 + t^2 z_2 + t z_3) z_1^3 z_2^3 z_3^3 = s ---
+    [MU-3] Naive (1,1,1) blocked at v_H=(Fraction(19, 18), 1); Large-K_0 escape (t^-2, 1, t^2) LIFTS LITERALLY:
+           w_c(z)=(1/6, 1/9, 1/18) (EXACT LP OPT!), ORIGINAL === s mod s^2!
+  [PASS MU-3] Wild r=3 char-3 3-fold corner solved literally via Large-K_0 Unit-Rescaling Escape!
+
+==============================================================================
+PART [25B-2]: PIVOT B (H^sharp, Pi_0) & CLASS-II n = 3 PHI-GLUING LAB
+==============================================================================
+
+--- [25B-2a] Exact Norm-1 Orthogonality w_c(z) == min(w_c(Pi_0(z)), w_c(z - Pi_0(z))) & Descent Dichotomy ---
+    [Pi_0-orth] ALL 10/10 mixed H_1, H_2 elements (p = 2, 3) satisfy w_c(z) == min(w_c(Pi_0(z)), w_c(z - Pi_0(z)))!
+    [Case B1] gamma^sharp = alpha_* = 4: w_c(f_1(x^sharp)) = 4 -> w_c(f_1(Pi_0(x^sharp))) = 4 (PRESERVED!)
+    [Case B2] f_2 = Y^2 + t X^2 + s^4(1+t X^4): EXACT H_1-ZERO (gamma^sharp=+infty), alpha_*=4, YET naive Pi_0 DROPS w_c to 0 < 4!
+  [PASS 25B-2a] Pivot B (H^sharp, Pi_0) orthogonality & exact descent vs drop dichotomy verified!
+
+--- [25B-2b] Carbon §4.2 Class-II Infinite-Support n = 3 Phi-Gluing & Large-K_0 Pole Escape ---
+    [CII-1] Direct X = c_inf cancellation -> LITERAL EXACT ZERO in O_{H,v}^3 (w_c(X,Y_1,Y_2)=(1/2, 3, 3/2), A_1=A_2=0 mod s^12)!
+    [CII-3] FINE O_{H,v}^3 ZERO-FREE (max Phi=8), YET COARSE O_{H,w_c}^3 Large-K_0 Pole Escape X=t^(-1) ->
+            LITERAL EXACT ZERO (t^(-1), w_c(Y_1)=5/2, Y_2=t s^2+t^2 s^3), A_1=A_2=0 mod s^12!
+    [CII-4] (0, s^2, 0) [ATTAINS w_c(Phi)=8]   | max_wc(A_1)=4, w_c(Phi)=8
+    [CII-4] (1, s^2, s^3)                      | max_wc(A_1)=4, w_c(Phi)=6
+    [CII-4] (t^(-1), s^2, t s^3) [coarse]      | max_wc(A_1)=4, w_c(Phi)=6
+    [CII-4] (t^(-2), s^2, t^2 s^3) [coarse]    | max_wc(A_1)=4, w_c(Phi)=6
+  [PASS 25B-2b] Class-II n=3 Phi-gluing lab (direct cancel, Large-K_0 Pole Escape, & hardened lock max=8) verified!
+
+==============================================================================
+ALL PROBE 25B SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

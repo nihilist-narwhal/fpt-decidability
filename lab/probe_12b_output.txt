@@ -1,0 +1,67 @@
+==============================================================================
+[12B-1a] IMPERFECT-FIELD K^{1/p}-DESTABILIZED (NULLCONE!) 13-VAR TRIPLES
+         OVER K_0 = F_p((t)) AND H = F_3((t))((s^Q)) (p = 3, 5)
+==============================================================================
+12-Var Sharpness Witness (K^{1/3}-rank 6, ALL 13/13 F_3-net ranks in [10, 11, 12]):
+  100% ANISOTROPIC over BOTH K_0 = F_3((t)) AND H = F_3((t))((s^Q)) (all 26/26 U-classes locked to +alpha*(L^*)^2)!
+Architecture K1 (13 vars = 4 L-vars + 1 K-var, STRICT K^{1/3}-NULLCONE weights >= +2):
+  Min F_3-net rank across 13/13 pts of P^2(F_3) = 12 (NO K-rank drop; K^{1/3}-rank = 5!)
+  12/12 K_0-targets + 3/3 s-weighted H-targets -> 100% SMOOTH ZEROS (rank 3/3)! 0 survivors!
+Architecture K2 (13 vars = 3 L-vars + 4 K-vars, STRICT K^{1/3}-NULLCONE weights >= +1):
+  12/12 K_0-targets -> 100% SMOOTH ZEROS (rank 3/3) via exact mod-6 pigeonhole! 0 survivors!
+Char-5 K^{1/5}-Destabilized 13-Var Witness over F_5((t)): EXACT SMOOTH ZERO (rank 3/3) verified!
+@red-team-w4 Thm. 12B.1(B) Q_imp (rank-1 K^{1/3}-core, min F_3-net rank=11): EXACT SMOOTH K_0-ZERO (rank 3/3)!
+  [PASS 12B-1a] ZERO anisotropic survivors across all imperfect-field K^{1/p}-destabilized families!
+
+==============================================================================
+[12B-1b] POSITIVE-DIMENSIONAL STABILIZER 13-VAR TRIPLES (SO_2 & G_a)
+         OVER K_0 = F_3((t)) AND H = F_3((t))((s^Q))
+==============================================================================
+Type (T0) H-Anisotropic Torus SO_2(x^2+y^2) subset SL_{13} (Prasad-bounded!):
+  6/6 block counts (m = 1..6): exact infinite-order SO_2 invariance verified + explicit K_0-zeros!
+Type (T1) Nontrivial H-Anisotropic Torus SO_2 on BOTH H^{13} (m=6) & H^3 (weight 2):
+  Exact SO_2 equivariance verified on Witt-index-1 Q_L + hostile s-weighted Hermitian Q_3 + X_{13}^2;
+  EXACT Hensel H-zero (z_1=s^{1/2}, z_2=(1+i)u_4^2, z_4=s^{1/4}u_4) verified: Q_1=Q_2=Q_3 == 0 mod s^12!
+Type (U1) Unipotent G_a-Stabilizer exp(tau*N) (N^3=0, N^2!=0): exp(t*N) invariance verified;
+  Im(N^2) = <e_0> is AUTOMATICALLY totally isotropic for ALL THREE Q_1, Q_2, Q_3!
+  [PASS 12B-1b] ZERO anisotropic survivors across all positive-dim stabilizer families!
+
+==============================================================================
+[12B-2a] EXACT r = 4 SQUARE-CLASS NON-ANISOTROPY LAW ON H_{lam, mu} (p = 3, 5)
+         (INCLUDING NEW r = 4 TIGHT CASE r = 2, rk(f) = 3!)
+==============================================================================
+  p = 3: ALL 64/64 ternary diagonal f(lam,mu,1) hit >= 3/4 sq-classes;
+         ALL 16/16 binary diagonal f(lam,1) hit >= 2/4 sq-classes;
+         => ALL (r, rk_f) with r + rk_f >= 5 (incl. (2, 3)!) make q_1|_{H_{lam,mu}} ISOTROPIC!
+  p = 5: ALL 64/64 ternary diagonal f(lam,mu,1) hit >= 3/4 sq-classes;
+         ALL 16/16 binary diagonal f(lam,1) hit >= 2/4 sq-classes;
+         => ALL (r, rk_f) with r + rk_f >= 5 (incl. (2, 3)!) make q_1|_{H_{lam,mu}} ISOTROPIC!
+  [PASS 12B-2a] Exact r = 4 Square-Class Non-Anisotropy Law verified for p = 3, 5!
+
+==============================================================================
+[12B-2b] EXACT WITNESS OF THE r = 4 KRONECKER DIVERGENCE OVER K_0 = F_3((t))
+         (Lemma C2-11.3a FAILS FOR d_2(lam), HOLDS FOR d_3(lam)!)
+==============================================================================
+  Verified ALL (M1)-(M4): min d_1 = 13 (>=5, 40/40 pts), min d_2 = 16 (>=9, 130/130 lines),
+                           min d_3 = 17 (>=13, 40/40 planes), d_4 = 17 (=17)!
+  Kronecker kernel W = <e_14, e_15> subset rad(Q_1): v(lam) = e_14 + lam*e_15 in rad(Q_1) cap rad(Q_2-lam*Q_3) FOR ALL lam!
+  (M4*) Check: dim(B_{Q1..Q3}(W)) = 1 < 2 = dim W, YET dim(L_W) = 3 >= 2 (rescued by Q_4!)
+  Generic triple intersection: d_3(lam=t) = 17 (= 17 — Lemma C2-11.3a generalizes to d_3, NOT d_2!)
+  Smooth K_0-zero found & verified: EXACT 4x17 Jacobian rank 4/4 over F_3(t)!
+  [PASS 12B-2b] Sharp r = 4 Kronecker structural divergence proved computationally!
+
+==============================================================================
+[12B-2c] SYSTEMATIC ADVERSARIAL SCAN OF THE r = 4, n = 17 K_0-RESIDUE GEOMETRY
+         (Thm. C2-11.4, s = 3, H_{lam, mu} = K_0^{14}, 4 HOSTILE FAMILIES, p = 3)
+==============================================================================
+  Family R4-1 (Tight Rank-5 r=2, rk(f)=3 + Anisotropic q_4 Blocks): 36/36 SMOOTH K_0-ZEROS (rank 4/4)!
+  Family R4-2 (EXACT Tight Cascade d_1=5, d_2=9, d_3=13, d_4=17!): 48/48 SMOOTH K_0-ZEROS (rank 4/4)!
+  Family R4-3 (Constant Rank-<=8 Plane <Q_1,Q_2,Q_3> subset P^3!): 36/36 SMOOTH K_0-ZEROS (rank 4/4)!
+  Family R4-4 (General Rank 5..8 Hostile Adversarial Grid): 96/96 SMOOTH K_0-ZEROS (rank 4/4)!
+
+  GRAND TOTAL r = 4, n = 17 ADVERSARIAL SCAN: 216/216 SMOOTH K_0-ZEROS (ZERO COUNTEREXAMPLES!)
+  [PASS 12B-2c] 100% of all 216 hostile s = 3 4-tuples yielded exact verified rank-4/4 smooth K_0-zeros!
+
+==============================================================================
+ALL PROBE 12B ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

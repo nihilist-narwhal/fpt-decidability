@@ -1,0 +1,32 @@
+==============================================================================
+[18A-1] GATE 1: IRRATIONAL-CUT & RATIONAL-CUT EXTREMALITY HUNT ON (H, w_c) & (H, v)
+==============================================================================
+  1. Porting F_2((t^Q)) & Q((t_1))((t_2)) Counterexamples onto (H, v):
+     g_port (p=2, 3): least-positive X=t jumps over ray to exact max (Fraction(4, 1), -4), (Fraction(4, 1), -4)!
+     f_DK (#268): t^N-ray climbs (8, 8N), divisible slide (s^(3/2), 1) ATTAINS exact max (Fraction(12, 1), 0)!
+  2. Irrational-Cut Attacks (sqrt(2) & Golden-Ratio phi Convergents, p=2):
+     f_{AS, sqrt(2)}: residual exps [Fraction(-3, 10), Fraction(-17, 116), Fraction(-99, 1352), Fraction(-577, 15760)] nearrow 0^-, capped by ('Phi_neg_s', Fraction(-3, 10), 1, 1) -> max (Fraction(37, 10), 1) ATTAINED!
+     Fibonacci 3-var Phi_4: exact 5th-root Z^* = a_phi^(1/5) in O_{H,v} (mod s^3) -> max (Fraction(11, 5), 1) ATTAINED!
+  3. #272 g_V(X, Z) & AKP Tests: isotropic V_1 max (Fraction(6, 1), 0); anisotropic V_2 max (Fraction(3, 1), 0); 3-var AKP max (Fraction(3, 1), 2)!
+  [PASS 18A-1] ALL irrational-cut & rational-cut extremality attacks attain exact global max (0 counterexamples)!
+
+==============================================================================
+[18A-2] GATE 3A: #272 V_{even}^{(6)} 4-CLASS DISSECTION (p=7) & 1-STEP
+        COMPLETE-INTERSECTION RESOLUTION OF NON-REDUCED m_0>=4 SQUARES
+==============================================================================
+  1. #272 V_{even}^{(6)} Full Dissection (p=7; honoring #288 TRAP 18-3):
+     - Front 1a (Linear-in-S, trivially rational): 1-step (0;1..1;4) blow-up -> exact F_7[t]-pt mod t^44!
+     - Front 1b (Non-linear anisotropic -(S_1^4+S_2^4)*Z_0^6): 1-step (0;1..1;1,1) blow-up -> smooth F_7((t))-pt mod t^44!
+     - Front 2 (Fixed s = c*t^r*s_0, ALL 4 classes r=0..3):
+       r=0 (-3*s_0) & r=2 (-3*t^2*s_0): 1-step s_0^{1/4} lift mod s_0^16 (X_1^4+X_2^4 surjective on F_7^x!);
+       r=1 (-t*s_0): exact closed-form [1:0:0:0:0:s_0^{1/6}];
+       r=3 (-c*t^3*s_0): PROVED 100% ANISOTROPIC OVER ALL OF H ({2m, 2m+2 mod 4} even vs {1, 3 mod 6} odd!)
+  2. Non-Reduced m_0 >= 4 Squares F_{sq} = (Q_4(X) - u)^2 + u^3*H(X) = 0 (#270 Thm. S17.4(2a)):
+     - Factorable (p=5, H=X_1^4): splits smoothly -> exact lift on ORIGINAL F_{sq} mod u^16!
+     - Irreducible smooth (p=5 H=X_1^4+t*X_2^4 & p=7 H=X_1^4-X_2^4 where -1 not sq!): 1-step key-poly
+       W = u^{-1}*(Q_4(Y) - 1) resolves double hypersurface into SMOOTH codim-2 CI -> exact lifts mod u^16!
+  [PASS 18A-2] #272 V_{even}^{(6)} 4-class anatomy & 1-step CI non-reduced square resolution verified!
+
+==============================================================================
+ALL PROBE 18A ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

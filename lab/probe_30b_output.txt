@@ -1,0 +1,48 @@
+
+##############################################################################
+# PROBE 30B — ALL-DIM WALLS B & C: D_pi^filt, I_{p^e}, ABHYANKAR, & T_{WO}
+##############################################################################
+
+==============================================================================
+PART [30B-1]: PROP. SA-30.2 — NILPOTENT-FREE FILTERED D_pi^{filt} (q = 4, 9)
+==============================================================================
+    [filt-q4] (p=2, m=2, q=4): Unfiltered had 1/1 mixed-exp nilpotent J===0 blocks;
+              Filtered D_pi^{filt} killed 100% nilpotent blocks -> smooth full-rank K_0-lift verified!
+    [filt-q9] (p=3, m=2, q=9): Unfiltered had 2/2 mixed-exp nilpotent J===0 blocks;
+              Filtered D_pi^{filt} killed 100% nilpotent blocks -> smooth full-rank K_0-lift verified!
+    [1b-shift] t-shifted Z_3^2 = t^{1/2} X (p=2, m=2; A30A-6): naive r_3=2 leaves nilpotent u_0^2+t u_2^2=0 (J===0);
+               exact coset-support filtering S_3 = {1, 3} kills it 100% -> smooth Eq_2 (d/dX = 1)!
+  [PASS 30B-1] Prop. SA-30.2 & Audit 30A A30A-6 coset-filtered Frobenius-Weil descent verified!
+
+==============================================================================
+PART [30B-2]: SA-30.3 — ALL-PRIME I_{p^e}-JACOBIAN & (q-k)/q COFACTOR DROP
+==============================================================================
+    [2a-q3]  p = 3, e = 1 (q = 3, d = 4, deg = 6): J_U|_0 = I_3 -> ORIGINAL == 0 mod t^30, dF/dV_2 = t^6!
+    [2b-q4]  p = 2, e = 2 (q = 4, d = 5, deg = 8): J_U|_0 = I_4 -> ORIGINAL == 0 mod t^36, dF/dV_1 = t^4!
+    [2c-cof] t-twisted circulant det(rho(alpha^{1/q})) === alpha & exact (q-k)/q cofactor-valuation drop
+             verified across ALL mod-q residue classes for (p=3, q=3, k=1) [2/3] & (p=2, q=4, k=2) [1/2]!
+  [PASS 30B-2] SA-30.3 all-prime I_{p^e}-Jacobian & deficient-norm cofactor drop verified!
+
+==============================================================================
+PART [30B-3]: SA-30.5 — ABHYANKAR / HYBRID VS. KUHLMANN (2004) NON-ABHYANKAR
+==============================================================================
+    [3a-c]   Abhyankar d=4 (rr=4, tau=0) monomialized lift ORIGINAL == 0 mod t^20; hybrid 2+3=5;
+             Kuhlmann (2004) non-Abhyankar rank-1 d=4 point (rr=1, tau=3) + TRAP 30-ETALE-ABHYANKAR verified!
+  [PASS 30B-3] Knaf-Kuhlmann Abhyankar/hybrid vs. Kuhlmann (2004) non-Abhyankar verified!
+
+==============================================================================
+PART [30B-4]: SA-30.4 — AF (2016) VS. ADF (2023) & KUHLMANN (2010) DEFECT
+==============================================================================
+    [4a]     AF (2016) vs. ADF (2023): C has 0 primitive K_0-roots mod t^2, smooth K_0^{1/2}-point [tau:0:1],
+             mapping under tau |-> t to smooth K_0-point [t:0:1] on Frobenius twist C^{(2)}!
+    [4b]     Kuhlmann (2010) AS defect tower Z^2+Z=s^{-1}: w(a_N^2+a_N+s^{-1}) = -1/2^N -> 0 (N=1..6 -> -1/64)!
+  [PASS 30B-4] Meta-Thm. SA-30.4 AF/ADF separation & Kuhlmann (2010) defect tower verified!
+
+==============================================================================
+PART [30B-5]: THM. 30C.3 — T_{WO} CI-FREE Lex-WO_exists ON NON-CM Y_0
+==============================================================================
+    [Lex-WO] Non-CM d=4, p=5 Wall-A quotient Y_0 (depth=3<4, NOT CI!):
+             Exact 2-tuple Lex-WO_exists drop (v(I_1), v(I_3)): ((Fraction(3, 1), 0), (Fraction(5, 1), 1)) -> ((Fraction(0, 1), 1), (Fraction(0, 1), 1)) (smooth K_0-point P_0)!
+  [PASS 30B-5] T_{WO} CI-free Lex-WO_exists drop on non-Cohen-Macaulay Wall-A quotient verified!
+
+ALL 5 SUITES IN PROBE 30B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

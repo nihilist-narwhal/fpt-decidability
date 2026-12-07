@@ -1,0 +1,55 @@
+
+##############################################################################
+# PROBE 28B — d = 5 QUARTICS, d = 4 QUINTICS, & (2,2,2)->(2,3)->H_4 CI LADDER
+##############################################################################
+
+==============================================================================
+PART [28B-1]: d = 5 ODD-p (p = 3) QUARTIC HYPERSURFACES IN P^6 (7 VARS)
+==============================================================================
+    [d5-r5]  d = 5 rank 5 (Lang 1952, vector inside non-deg 5-subspace): ORIGINAL == 0 mod t^24, dF/dU_3 = 2 t^2!
+    [d5-r4]  d = 5 rank 4 (Thm. 27A.0 Type Q, dim C_0 = 2 <= 3): ORIGINAL == 0 mod t^24, dF/dU_2 = 2 t^2!
+    [d5-r3]  d = 5 rank 3 (Thm. 27A.0 Type Q, dim C_0 = 3 <= 3): ORIGINAL == 0 mod t^24, dF/dU_2 = 2 t^2!
+    [d5-r1]  d = 5 rank 1 -> double 5-fold (Delta_2 = t(U_1^2+U_2^2) aniso, dim C_0 = 3 <= 3): ORIGINAL == 0 mod t^24!
+    [d5-r2]  d = 5 rank 2 (dim C_0 = 4, NO 4-fold RoS!): smooth 2D surface slice lifts to ORIGINAL mod t^24;
+             honest lock f_tilde_4 = t((V_1^2+V_2^2)^2 + t^2(V_3^2+V_4^2)^2) has 0/80 F_3-escapes from {t, 2t}!
+  [PASS 28B-1] d = 5 odd-p quartics (ranks 5, 4, 3, 1, & 2D slice for rank 2) verified!
+
+==============================================================================
+PART [28B-2]: d = 4 ODD-p (p = 3) QUINTIC HYPERSURFACES IN P^5 (D = 5)
+==============================================================================
+    [Q5-m2]  d = 4 quintic (m=2, rank 2, dim C_0 = 3 <= 3): F_5 term sig*v_2^2 escapes {t,2t} -> ORIGINAL == 0 mod t^24!
+    [Q5-m3]  d = 4 quintic (m=3 cubic cone): smooth irred (mod t^24) & reducible L_1 Q_2 (exact!) lift;
+             non-reduced F_3 = L_1^3 has nabla F_3 === 0 identically (isolated cleanly for F_4/F_5 analysis)!
+  [PASS 28B-2] d = 4 odd-p quintic (all-degree Thm. 27A.0 Type Q & m = 3 cubic cones) verified!
+
+==============================================================================
+PART [28B-3]: (2, 3) CI -> QUARTIC H_4 IN P^5 & TRAP 28-5A (p = 3, 5)
+==============================================================================
+    [CI23-p3] 6/6 symbolic minors Delta_{0,j}(P) === L_1^3 dH_4/dZ_j (mod H_4) + smooth lift X_0=-t-t^2+... mod t^20!
+    [CI23-p5] 6/6 symbolic minors Delta_{0,j}(P) === L_1^3 dH_4/dZ_j (mod H_4) + smooth lift X_0=-t-t^2+... mod t^20!
+    [28-5A]  TRAP 28-5A verified: H_4 = L_1 G_3 (a=1 cubic) & H_4 = L_1^2 G_2 (a=2 quadric) symbolic identities;
+             L_1 | R_2 forces Q_2 = L_1(X_0 + N_1) reducible (impossible for geom. integral V)!
+  [PASS 28B-3] (2, 3) CI primary projection to H_4 & TRAP 28-5A verified!
+
+==============================================================================
+PART [28B-4]: (2, 3) CI — L_1 === 0 STRATA (TRANSVERSE, TANGENT TRAP 28-5B, CONE)
+==============================================================================
+    [L1-0-tr] Transverse {M_1=0} cap W_Q: -4 M_1 R_3 = t^2 in (K_0^x)^2 -> EXACT SMOOTH POINT on ORIGINAL (2,3) CI!
+    [28-5B]  TRAP 28-5B tangent test: 4 R_3 q = t(Z_3^2+Z_4^2) misses {1,2}, YET L(Z')^2 = Z_5^2 in
+             Delta_2 = L^2 + 4 R_3 q lifts literally to ORIGINAL (2,3) CI mod t^24 (dC_3/dX_0 = t); L===0 locked (0/8)!
+    [L1-0-sg] Singular rank-4 cone Q_bar_2 in W_Q^{sing}(K_0): cone projection yields EXACT smooth K_0-point [1:0:1:1:1:1:0]!
+  [PASS 28B-4] (2, 3) CI L_1 === 0 strata (transverse, TRAP 28-5B tangent, & singular cone) verified!
+
+==============================================================================
+PART [28B-5]: (2, 2, 2) THREE-QUADRIC CI LADDER IN P^7 & TRAP 28-5C
+==============================================================================
+    [rL=3,0] r_L = 3 (exact rank-3 J = [I_3|0]) & r_L = 0 (cone over 3-fold in P^6, minor = 1) verified!
+    [rL=1-p3] 21/21 symbolic minors Delta_{0,i,j}(P) === L_1^4 * Delta_{i,j}^{W_22} + smooth lift [2:1:0:1:0:0:0:0]!
+    [rL=1-p2] 21/21 symbolic minors Delta_{0,i,j}(P) === L_1^4 * Delta_{i,j}^{W_22} + smooth lift [1:1:0:1:0:0:0:0]!
+    [rL=2-a] 21/21 symbolic minors Delta_{0,i,j}(P) === L_1^3 * Delta_{i,j}^{(C_3,R_3)} (mod C_3) AND
+             FULL 2-STEP CHAIN LIFT H_4 -> W_{2,3} -> ORIGINAL (2,2,2) CI in P^7 (mod t^20, minor = 2)!
+    [28-5C]  TRAP 28-5C r_L = 2 with R_3 = Z_0 Z_2 + Z_1 Z_3 in (L_1, L_2): Pi_4 = {Z_0=Z_1=0} subset W_{2,3}
+             (dim 4), dim(V cap Pi_4) = 3 < 4 (V geom. integral!), smooth lift off Pi_4 verified on ORIGINAL P^7!
+  [PASS 28B-5] Full (2, 2, 2) -> (2, 3) -> H_4 ladder (r_L = 0..3) & TRAP 28-5C verified!
+
+ALL 5 SUITES IN PROBE 28B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

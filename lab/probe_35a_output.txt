@@ -1,0 +1,45 @@
+
+##############################################################################
+# PROBE 35A — ALL-DIM WALLS A & B: SUBSPACE-POLY, J_V-SAT, WEIL-JET, 3-STAGE
+##############################################################################
+
+==============================================================================
+PART [35A-1]: SA-35.1 — SUBSPACE-POLYNOMIAL CLOSURE OF C_{p^2} x C_p
+==============================================================================
+    [Cp2xCp] All-prime (p=2,3,5) non-split C_{p^2} x C_p -> C_p via trace-1 theta_p = -alpha^{p-1} (catching Tr(alpha)=0 at p>=3!):
+             L_Lambda(Z) in K_0[Z] kills all p^2 Lambda-elts, Tr(L_Lambda(b_gamma))===0, explicit H90 beta gives
+             strict D_x-invariant W_inv = L_Lambda(v) - beta + ORIGINAL singular lift == 0 mod t^80!
+  [PASS 35A-1] SA-35.1 (Thm. W35.2) rank-b subspace-polynomial free-line descent verified!
+
+==============================================================================
+PART [35A-2]: SA-35.1 — SPLIT / TAME-TWIST ALL-p^b INERTIA DROP (TRAP 35-1)
+==============================================================================
+    [A4-p2]  Tame cubic twist A_4 = V_4 x| C_3 (p=2, F_8((t))): exact A_4 conjugation & 2-blowup collapse to I_{x_2}={1} (3/3)!
+    [C32-p3] Split quadratic twist C_3^2 x| C_2 (p=3, F_9((t))): exact inversion & 2-blowup collapse to I_{x_2}={1} (8/8)!
+  [PASS 35A-2] SA-35.1 (Thm. W35.1) split & tame-twist all-p^b inertia drop verified!
+
+==============================================================================
+PART [35A-3]: SA-35.2 — UNIVERSAL J_V-COLON SATURATION (TRAP 35-4)
+==============================================================================
+    [JV-sat] Height-2 V_{3,2}^{(t)} (p=2, q=4): raw ideal carries 4D vertical L=u_1=0; (I_raw:L^inf) forces u_{2,2}=u_{2,3}=0!
+    [JV-slc] d=4, p=3 slice-degeneracy: Zariski perturbation off {X_3=0} makes dF/dX_1 (val 9) & dF/dX_2 (val 6) != 0, ORIGINAL == 0 mod t^80!
+  [PASS 35A-3] SA-35.2 (Thm. S35.1) universal J_V-colon saturation verified!
+
+==============================================================================
+PART [35A-4]: SA-35.2 — WEIL-JET RE-CENTERING BREAKING TRAP 35-3
+==============================================================================
+    [rec-d4p2] (d=4, p=2, non-origin X_3=1+t): Weil-jet recenter + [[3,2],[1,1]] -> ORIGINAL == 0 mod t^80 (dF/dX_2 val=10)!
+    [rec-d4p3] (d=4, p=3, non-origin X_3=1+t): Weil-jet recenter + [[3,2],[1,1]] -> ORIGINAL == 0 mod t^83 (dF/dX_2 val=24)!
+    [rec-d5p5] (d=5, p=5, non-origin X_3=1+t): Weil-jet recenter + [[3,2],[1,1]] -> ORIGINAL == 0 mod t^131 (dF/dX_2 val=70)!
+  [PASS 35A-4] SA-35.2 (Thm. S35.2a) Weil-jet re-centering & L77 Jacobian check verified!
+
+==============================================================================
+PART [35A-5]: SA-35.2 — EXPLICIT 3-STAGE (S = 3) ITERATED AMBIENT ESCAPE
+==============================================================================
+    [3st-p2] p=2: blueprint -L^p X_1 (prescribed L=sig_1^(p^2)y_L tower: St1/St2 nabla===0 -> St3 ORIGINAL == 0 mod t^80, dF/dX_1 val=16);
+             strict -L^p X_1^(p+1) (4096/4096 positive 1-stage weights fail -> St3 ORIGINAL == 0 mod t^80, dF/dX_1 val=16)!
+    [3st-p3] p=3: blueprint -L^p X_1 (prescribed L=sig_1^(p^2)y_L tower: St1/St2 nabla===0 -> St3 ORIGINAL == 0 mod t^140, dF/dX_1 val=57);
+             strict -L^p X_1^(p+1) (4096/4096 positive 1-stage weights fail -> St3 ORIGINAL == 0 mod t^140, dF/dX_1 val=57)!
+  [PASS 35A-5] SA-35.2 (Thm. S35.2b) explicit 3-stage (S = 3) iterated ambient escape (+ A35B-E3 strict upgrade) verified!
+
+ALL 5 SUITES IN PROBE 35A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

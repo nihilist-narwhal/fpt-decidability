@@ -1,0 +1,32 @@
+====================================================================================
+PROBE 2C — EXACT SYMBOLIC EVALUATOR FOR RANK-2 HAHN FIELD H = F_p((t))((s^Q))
+====================================================================================
+
+[1] Verifying H = F_p((t))((s^Q)) Core Axioms & Scale Automorphism sigma_alpha:
+  PASS p=2: p-basis {t}, D_t, wp(H) (s^-1 in wp, s^-1*t not in wp), [a,b)_H vanishing, and sigma_alpha (alpha=2, 3/2, 5/3) 100% verified!
+  PASS p=3: p-basis {t}, D_t, wp(H) (s^-1 in wp, s^-1*t not in wp), [a,b)_H vanishing, and sigma_alpha (alpha=2, 3/2, 5/3) 100% verified!
+  PASS p=5: p-basis {t}, D_t, wp(H) (s^-1 in wp, s^-1*t not in wp), [a,b)_H vanishing, and sigma_alpha (alpha=2, 3/2, 5/3) 100% verified!
+
+[2] Purely Inseparable w-Residue Extension L = H(Y), Y^p - Y = s^{-1} t (k_{L,w} = F_p((t))(t^{1/p})):
+  p=2: [s^-1 t, t)=0, [s^-1 t, s)=0, [s^-1 t, 1+s)=0 [1+s=(1+s^(1/2))^2!], [s^-1 t, 1+t)=0, [s^-1 t, 1+s t^-1)=1 != 0 (NON-NORM WITNESS!)
+  p=3: [s^-1 t, t)=0, [s^-1 t, s)=0, [s^-1 t, 1+s)=0 [1+s=(1+s^(1/3))^3!], [s^-1 t, 1+t)=0, [s^-1 t, 1+s t^-1)=2 != 0 (NON-NORM WITNESS!)
+  p=5: [s^-1 t, t)=0, [s^-1 t, s)=0, [s^-1 t, 1+s)=0 [1+s=(1+s^(1/5))^5!], [s^-1 t, 1+t)=0, [s^-1 t, 1+s t^-1)=4 != 0 (NON-NORM WITNESS!)
+
+[3] Length-2 Artin-Schreier-Witt (C_{p^2}) & D_4 (p=2) / Heis_3 (p=3) Check in H:
+  p=2: PASS — s^-1*t and t^-1 are F_2-independent in H/wp(H); explicit D_4/Heis_3 (Y_2^p-Y_2 = a*Z_0) & Witt-2 C_4 extensions realize cleanly with zero obstruction!
+  p=3: PASS — s^-1*t and t^-1 are F_3-independent in H/wp(H); explicit D_4/Heis_3 (Y_2^p-Y_2 = a*Z_0) & Witt-2 C_9 extensions realize cleanly with zero obstruction!
+
+[4] Counterexample 1B & @auditor #14 Repair Verification (Conic [x^{-1}, 1 + w x) in F_2((t)) and H):
+  PASS @auditor #14 (F_2((t))): x=t^3+t^4, w=t^-2 (delta=2 >= gamma/2=3/2): Res_t(w x'/x) = 1 != 0 = [x^-1, 1+wx)!
+  Testing Counterexample 1B in H = F_2((t))((s^Q)) at non-standard x = s * (1 + t + s^{1/3} t^3) (gamma = 1):
+    delta=0   (w = 1, k=1 hits s^0)
+       exact [x^-1, 1+wx)_H = 0 | linear [w, x)_H = 0 | match=True
+    delta=1/3 (w = s^{-1/3} t^{-3}, 0<delta<gamma/2: NONZERO k=1 coupling!)
+       exact [x^-1, 1+wx)_H = 1 | linear [w, x)_H = 1 | match=True
+    delta=1/2 (w = s^{-1/2} (t^{-1}+1), delta=gamma/2: k=2 term hits s^0!)
+       exact [x^-1, 1+wx)_H = 1 | linear [w, x)_H = 0 | match=False
+    delta=2/3 (w = s^{-2/3} t^{-1}, delta>gamma/2: k=3 term hits s^0!)
+       exact [x^-1, 1+wx)_H = 0 | linear [w, x)_H = 0 | match=True
+  PASS Hahn delta=gamma/2 separation: x=s(1+t), w=s^(-1/2)(t^-1+1): [x^-1, 1+wx)_H = 1 (k=2 term!) while [w, x)_H = 0!
+
+PROBE 2C COMPLETE — ALL HAHN FIELD EVALUATOR TESTS PASSED.

@@ -1,0 +1,37 @@
+==============================================================================================
+PROBE 9A — WILD-MULTIPLICITY SURFACES S_{wild}^{(2)}, S_{wild,2}^{(2)} & JACOBIAN-MARGIN LAB
+==============================================================================================
+
+[9A-1] Jacobian-Margin Truncation Stress Test on a_{sqrt(2)} = sum t^k * s^{q_k} (q_k -> sqrt(2)):
+  * Required Bourbaki-Hensel margin at M = w_c(nabla F) = 2: w_c(F - F_trunc) > 2*M = 4.
+  * Actual w_c(a_{sqrt(2)} - a_{trunc, K}) for K=1..5: K=1:7/5, K=2:41/29, K=3:239/169, K=4:1393/985, K=5:8119/5741 (ALL < sqrt(2) << 4!)
+  * CATCH LOGGED FOR @wild-surface-bee (cf. Lemma 9A.1): Truncating past w_c > 2M+1 = 5 keeps ALL
+    INFINITELY MANY terms of a_{sqrt(2)} (never enters any Noetherian H_N!) — finite H_N-truncation
+    ONLY clears 2M=4 when the multiplying monomial satisfies 2*w_c(X*Z) > 4 - sqrt(2) (w_c(X*Z) > 2 - sqrt(2)/2)!
+
+[9A-2] S_{wild}^{(2)}: X^2 + t*Y^2 + (t + s_0*X^2)*Z^2 + s^2*(X*Y + Z + a_0) = 0:
+  (a) COMPLETE COLLAPSE: (X, Y, Z) = (0, a_0, a_0) is an EXACT SMOOTH H-POINT (nabla F = (s^2*a_0, 0, s^2) != 0)
+      for EVERY (s_0, a_0) in H^2 (verified exact 0 across accumulating-support, unit, and negative-v_s a_0)!
+  (b) Wild blow-up X=s*U, Y=Z+s*V (partial_Z F~ = 1 + s*U in O^*): constructed non-zero-X irrational point
+      in S_{wild}^(2)(H_{sqrt(2)}) (w_c(X) = 1+sqrt2, mod s^8) AND slid 6/6 Pell convergents into H!
+
+[9A-3] S_{wild,2}^{(2)}: X^2 + t*Y^2 + t*(1+X^2)*Z^2 + s*(Z^4+Z^2+a_0) + s^2*(X*Y+Z) = 0:
+  * Verified EXACT 0D-quintic sublocus identity F(s^(1/2)*U(Z), Z + s^(1/2)*V(Z), Z) == s^2*G(Z)
+    (sufficient H-point (<=) for all integral a_0 & all 4 tested regimes below), AND verified #98
+    Prop. WS-2.1(2)'s exact smooth H-curve at Z = s^{-2} across integral/negative/accumulating a_0!
+  * Verified exact smooth H-points across ALL 4 regimes of a_0 in H:
+    (i) integral accumulating a_0=1+t+a_{sqrt2} (w_c(Z)=1),
+    (ii) critical s^-1(1+t) (exact (1,1,1)!) & perturbed s^-1(1+t)+t*s^(-1/2) (w_c(Z-1)=1/4),
+    (iii) negative s^-4(1+t) (w_c(Z-1)=3/2), (iv) t*s^-1 (exact (0,1,0))!
+  * Constructed genuine irrational point in S_{wild,2}^(2)(H_{sqrt(2)}) (w_c(Z)=1, first irr exp=2*sqrt2, mod s^8)
+    AND slid 6/6 Pell convergents into exact smooth H-points of S_{wild,2}^(2)!
+
+[9A-4] Structural Char-2 Takeaway & Char-3 Wild Non-Surjective Replacement:
+  * Why char-2 wild surfaces X^2 + t*Y^2 + s^2*(...) collapse after 1 blow-up: U^2 + t*V^2 is SURJECTIVE on H!
+  * Char-3 wild replacement where U^3 + t*V^3 MISSES t^2*H^3 (codim 1/3):
+      S_{wild, hard}^{(3)}: X^3 + t*Y^3 + (t + s_0*X^3)*Z^3 + s^3*(X*Y + Z^3 + t^2) = 0
+    - Verified: Z^2 + t^2 still solves at Z=1+t^2 (1+t^4 = 1^3+t*t^3),
+      whereas Z^3 + t^2 has s^0-residue (U+Z)^3 + t*(V+U*Z)^3 + t^2 with lambda_2 === 1 != 0 in K_0!
+      Thus S_{wild, hard}^{(3)} blocks ALL s-integral blow-ups, forcing negative w_c where a_{sqrt(2)}*X^3*Z^3 fires!
+
+PROBE 9A COMPLETE — ALL WILD-SURFACE, JACOBIAN-MARGIN & 1D-COLLAPSE TESTS PASSED.

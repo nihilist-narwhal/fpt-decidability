@@ -1,0 +1,25 @@
+==============================================================================================
+PROBE 11A — C_2(2, 2, 2) (13-VAR TRIPLES) s=2 BAND & MULTI-STAGE BLM / ZENO DESCENT LAB
+==============================================================================================
+
+[11A-1] Exact Structural Test of @c2-specialist's s = 2 Band (rank in {5, 6}, 9 <= d_2(lam) <= 11):
+  (a) Square-Class Non-Anisotropy Law verified on ALL 70/70 non-constant binary quadrics over F_3((t)) & F_5((t)):
+      EVERY genuine rank-5 form q_3(Z_1..Z_3) + f(Z_11, Z_12) (disc(f) != 0) hits >= 2 square classes as
+      lam varies => NO rank-5 form stays anisotropic on H_lam for all lam in K_0!
+  (b) Adversarial s = 2 Band Testing Over K_0 = F_3((t)):
+      - Family 1 (min rank=5, min d_2=9): smooth K_0-zero verified (exact 3x13 Jac rank 3/3)!
+      - Family 2 (rank 5->4 on H_lam, 4-var aniso q_{23}|_{R_1} + 3-dim coupling radical): smooth K_0-zero verified (rank 3/3)!
+      - Family 3 (rank 6->4 hyperbolic drop on H_lam): smooth K_0-zero verified (rank 3/3)!
+      - Family 4 (144/144 systematic rank-5->4 triples): ZERO counterexamples — 100% yield smooth K_0-zeros!
+
+[11A-2] Multi-Stage Cascading BLM / SL_{13} x SL_3 Descent Over H = F_3((t))((s^Q)) (+ a_{sqrt(2)}):
+  * Stage 0 Zorn-hull singleton (d_1=4, d_2=8) -> BLM Move #1 (Delta w_c(I) = -m/39 < 0) -> Stage 1 (s=2, rank 5)
+    -> Exact 3D Hensel-Newton lift with a_{sqrt(2)} active in ALL 3 quadrics verified mod s^8!
+    (w_c(X_0)=1/2, w_c(X_6-1)=2, w_c(X_12+t)=2)
+
+[11A-3] Accumulating-Support Zeno-Descent Stress Test on B(PGL_{13}, H) x B(PGL_3, H):
+  * Accumulating-support BLM test (Q_1 = q_4(X_0..X_3) + a_{sqrt(2)}*X_4^2): 1 finite rational BLM step
+    s^{q_1/2} = s^{1/2} pulls leading t*X_4^2 to s^0 and lifts smoothly to H^13 zero mod s^8 (w_c(Y_2-1)=2/5)!
+    (Genuine Zeno non-termination requires EVERY pulled-up term to preserve d_s <= 4s, not just accumulating support!)
+
+PROBE 11A COMPLETE — ALL C_2(2, 2, 2) BAND, MULTI-STAGE BLM & ZENO STRESS TESTS PASSED.

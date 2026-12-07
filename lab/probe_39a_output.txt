@@ -1,0 +1,46 @@
+
+##############################################################################
+# PROBE 39A — FULL Th(F_p((t)),t): 1D Ext_2/Ext_3, WITT W_2, & COSET LOCK
+##############################################################################
+
+==============================================================================
+PART [39A-1]: LEMMA 39A.0 (TRAP 39-1) — FACTOR-ISOLATING POLYDISC & VAL PRES
+==============================================================================
+    [Iso-p2 ] p=2: TRAP 39-1 split F=P*R_2 certified (spurious y_bad=y+t outside); polydisc B_6 isolates v(R_2)==1, ORIG == 0 mod t^120!
+    [Iso-p3 ] p=3: TRAP 39-1 split F=P*R_2 certified (spurious y_bad=y+t outside); polydisc B_6 isolates v(R_2)==1, ORIG == 0 mod t^120!
+    [Iso-p5 ] p=5: TRAP 39-1 split F=P*R_2 certified (spurious y_bad=y+t outside); polydisc B_6 isolates v(R_2)==1, ORIG == 0 mod t^120!
+  [PASS 39A-1] Lemma 39A.0 & TRAP 39-1 (factor-isolating polydisc & valuation preservation) verified!
+
+==============================================================================
+PART [39A-2]: THM. 39A.1(a)-(b) — FINITE-BREADTH CUTS & BIDIRECTIONAL C_bi
+==============================================================================
+    [Cut-p2 ] p=2: finite-breadth cut 2^- (2p->8) & bidir C_bi shift (0->1) exact; ORIG == 0 mod t^120!
+    [Cut-p3 ] p=3: finite-breadth cut 2^- (2p->12) & bidir C_bi shift (0->2) exact; ORIG == 0 mod t^120!
+    [Cut-p5 ] p=5: finite-breadth cut 2^- (2p->20) & bidir C_bi shift (0->4) exact; ORIG == 0 mod t^120!
+  [PASS 39A-2] Thm. 39A.1(a)-(b) (finite-breadth cuts & dependent bidirectional C_bi) verified!
+
+==============================================================================
+PART [39A-3]: THM. 39A.1(c) — LENGTH-2 WITT W_2 DEFECT CURVES (C_4, C_9, C_25)
+==============================================================================
+    [W2-C4 ] p=2 (C_4): A39A-2 norm q(E_1,E_2) v: 14->28 (wt=2), ORIG W_2 == 0 mod t^120!
+    [W2-C9 ] p=3 (C_9): A39A-2 norm q(E_1,E_2) v: 12->36 (wt=6), ORIG W_2 == 0 mod t^120!
+    [W2-C25] p=5 (C_25): A39A-2 norm q(E_1,E_2) v: 12->60 (wt=20), ORIG W_2 == 0 mod t^120!
+  [PASS 39A-3] Thm. 39A.1(c) (length-2 immediate Witt W_2 defect curves via Ext_3) verified!
+
+==============================================================================
+PART [39A-4]: THM. 39B.1 (TRAP 39-2) — HASSE-SCHMIDT TAYLOR & COSET LOCK
+==============================================================================
+    [HS-p2  ] p=2: Hasse-Schmidt Taylor exact (deg 3 ORIG == 0 mod t^120); TRAP 39-2 lock misses 1/2 p-basis cosets!
+    [HS-p3  ] p=3: Hasse-Schmidt Taylor exact (deg 4 ORIG == 0 mod t^120); TRAP 39-2 lock misses 2/3 p-basis cosets!
+    [HS-p5  ] p=5: Hasse-Schmidt Taylor exact (deg 6 ORIG == 0 mod t^120); TRAP 39-2 lock misses 4/5 p-basis cosets!
+  [PASS 39A-4] Thm. 39B.1 & TRAP 39-2 (Hasse-Schmidt Taylor Ext_2 & p-basis coset lock) verified!
+
+==============================================================================
+PART [39A-5]: THM. 39B.2 — BIRATIONAL UNLOCKING VS. RESIDUAL BREADTH LOCK
+==============================================================================
+    [Unlk-p2] p=2: birational shear X'=X+Y,Y'=X unlocks D_10: 0->-1, ORIG F==g mod t^120; breadth balance certified!
+    [Unlk-p3] p=3: birational shear X'=X+Y,Y'=X unlocks D_10: 0->-1, ORIG F==g mod t^120; breadth balance certified!
+    [Unlk-p5] p=5: birational shear X'=X+Y,Y'=X unlocks D_10: 0->-1, ORIG F==g mod t^120; breadth balance certified!
+  [PASS 39A-5] Thm. 39B.2 (birational Mac Lane unlocking vs. residual breadth balance) verified!
+
+ALL 5 SUITES IN PROBE 39A PASSED (100% ZERO-FLOAT, ZERO-MOD, ORIGINAL EQUATIONS VERIFIED)!

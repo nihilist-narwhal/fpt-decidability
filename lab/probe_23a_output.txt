@@ -1,0 +1,62 @@
+==============================================================================
+PART [23A-1]: NON-MONIC A(X) Y^2 + B(X) Y + C(X) WITH A(0) = 0
+==============================================================================
+    [NM-0 Warmup Check] X Y^2 + s Y + t + X^3 HAS EXACT ZERO (X_*, 1) in O_{H,v}^2 (v_H(X_*)=(Fraction(0, 1), 1), ORIGINAL === 0 mod s^16, t^48)!
+    [NM-1] X = 0 [ATTAINS (0,1)]     | max_v = (Fraction(0, 1), 1) | max_wc = 0
+    [NM-1] X = 1                     | max_v = (Fraction(0, 1), 1) | max_wc = 0
+    [NM-1] X = t^(-1) [O_{H,w_c}]    | max_v = (Fraction(0, 1), 1) | max_wc = 0
+    [NM-1] X = s^(1/2)*t^(-2)        | max_v = (Fraction(0, 1), 1) | max_wc = 0
+    [NM-1] X = s^(7/5)               | max_v = (Fraction(0, 1), 1) | max_wc = 0
+  [PASS NM-1] X^2 Y^2 + s X Y + t + s X^3 provably zero-free on BOTH O_{H,v}^2 & O_{H,w_c}^2, max = (0, 1)!
+    [NM-2] X = 0 [A=0, ATTAINS (2,0)]  | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = s^2 [B(s^2)=0]          | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = s^3 [r > 2]             | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = s [0 < r < 2]           | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = s + s^(3/2)*t^(-3)      | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = 1 [r = 0]               | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = t^(-1) [O_{H,w_c}]      | max_v = (Fraction(2, 1), -1) | max_wc = 2
+    [NM-2] X = s^(7/5)                 | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [NM-2] X = s^(17/12)               | max_v = (Fraction(2, 1), 0) | max_wc = 2
+  [PASS NM-2] Hostile A(0)=0, B(s^2)=0 non-monic X^2 Y^2+(sX+s^3)Y+s^2+ts^2 X^2+s^3 X^3 provably zero-free on BOTH rings, max = (2,0)!
+
+==============================================================================
+PART [23A-2]: CHAR-2 2-STEP WILD ADDITIVE QUARTICS Y^4 + A_1 Y^2 + B Y + C
+==============================================================================
+    [Q4-1 Outer-Injection] L_2(r_1) = s^10 + s^13 + s^(29/2) + ... cancels s^10 IDENTICALLY! Hensel delta (w_c=7) solves L_2(r_1 + delta) + s^10 === 0 mod s^16!
+    [Q4-2] X=0, Y=0 [ATTAINS (10,-3)]  | v_H(f) = (Fraction(10, 1), -3) | w_c = 10
+    [Q4-2] X=0, Y=s [outer c=1]        | v_H(f) = (Fraction(7, 1), 0) | w_c = 7
+    [Q4-2] X=0, Y=s^4*t^(-3) [inner]   | v_H(f) = (Fraction(10, 1), -6) | w_c = 10
+    [Q4-2] X=1, Y=0                    | v_H(f) = (Fraction(10, 1), -3) | w_c = 10
+    [Q4-2] X=t^(-1) [O_{H,w_c}], Y=0   | v_H(f) = (Fraction(10, 1), -3) | w_c = 10
+    [Q4-2] X=t^(-2) [O_{H,w_c}], Y=0   | v_H(f) = (Fraction(10, 1), -5) | w_c = 10
+  [PASS 23A-2] 2-step wild quartics verified: outer-root r_1 kills naive s^10 lock, while Q4-2 locks at (10, -3) on BOTH rings!
+
+==============================================================================
+PART [23A-3]: RED TEAM TRAP 22-2 NON-MONIC CHAR-2 CUBIC s Y^3 + Y^2 + s^3 Y + C(X)
+==============================================================================
+    [T22-a] C(X)=s^2(1+tX^2)+s^3 X^3: beta(0) cancels s^3 -> EXACT ZERO at (0, s)!
+    [T22-b] X = 0 [ATTAINS (2,1)]   | len(beta)= 8 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+    [T22-b] X = 1                   | len(beta)=14 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+    [T22-b] X = t^(-1) [O_{H,w_c}]  | len(beta)=16 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+    [T22-b] X = s                   | len(beta)=13 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+    [T22-b] X = s^(1/2)*t^(-2)      | len(beta)=16 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+    [T22-b] X = s^(7/5)             | len(beta)=13 (mod s^16) | max_v = (Fraction(2, 1), 1) | max_wc = 2
+  [PASS T22-b] Exact Hensel factorization (sY+u)(Y^2+beta Y+gamma) verified mod s^16; zero-free on BOTH rings, max=(2,1)!
+    [T22-c TRAP 22-2 climb] Y=s+W kills linear W identically -> s W^3+(1+s^2)W^2+ts^5+t^3 s^5 X^4; Hensel factor confirms max_v = (Fraction(5, 1), 1), max_wc = 5!
+  [PASS 23A-3] TRAP 22-2 non-monic char-2 cubics verified via exact mod-s^16 Hensel factorization & climb 2->5!
+
+==============================================================================
+PART [23A-4]: n = 3 SIMULTANEOUS WILD DEFECT Y^2 + B(X_1, X_2) Y + C(X_1, X_2)
+==============================================================================
+    [3W] X1=0, X2=0                      | max_v = (Fraction(1, 1), 1) | max_wc = 1
+    [3W] X1=y_{*,1}, X2=1                | max_v = (Fraction(3, 2), 1) | max_wc = 3/2
+    [3W] X1=y_*, X2=1                    | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [3W] X1=y_*, X2=t^(-2) [O_{w_c}]     | max_v = (Fraction(2, 1), -3) | max_wc = 2
+    [3W] X1=y_*+s*t^-1, X2=s^(1/2)*t^-1  | max_v = (Fraction(2, 1), -1) | max_wc = 2
+    [3W] X1=y_*, X2=s^(7/5)              | max_v = (Fraction(2, 1), 0) | max_wc = 2
+    [3W] X1=y_*, X2=0 [ATTAINS (2,0)!]   | max_v = (Fraction(2, 1), 0) | max_wc = 2
+  [PASS 23A-4] n = 3 simultaneous wild defect Y^2+(s+s^2 X_1 X_2)Y+... provably zero-free on BOTH rings, attains (2,0)!
+
+==============================================================================
+ALL PROBE 23A CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

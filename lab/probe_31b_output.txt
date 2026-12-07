@@ -1,0 +1,46 @@
+
+##############################################################################
+# PROBE 31B — ALL-DIM WALL C & AXIOMATICS: BREADTH, KAPLANSKY, GREENBERG, Pi_2
+##############################################################################
+
+==============================================================================
+PART [31B-1]: SA-31.3 — TRAP 31-UNNORMALIZED-BREADTH & BLOWUP DEFLATION
+==============================================================================
+    [trap]   TRAP 31-UNNORMALIZED-BREADTH (p=3, d=4, theta_{2,5,7}): raw 2*w(dF/dX_5) = 6 > 1 = beta!
+    [defl]   Fixed-pi (eps_pi=0) deflation X_5 = X_1^3 U_5 (A31A-5): net gain = 6 -> 2*w(dF_hat/dU_5) = 0 < 1 = beta!
+             Smooth K_0-lift verified directly on ORIGINAL F == 0 mod t^30 (dF/dX_5 = 2 t^3 + ... != 0)!
+  [PASS 31B-1] SA-31.3 blowup-normalized breadth deflation & original smooth lift verified!
+
+==============================================================================
+PART [31B-2]: SA-31.3 (A31A-4) — KNAF-KUHLMANN (2009) b = 0 CLOSURE
+==============================================================================
+    [KK09-a] A31A-4 Regime (i) (H-equivariant separable b=0, f_sep=2, |I_w|=1): Galois twist lifts ORIGINAL == 0 mod t^30!
+    [KK09-b] A31A-4 Regime (ii) (non-equivariant K_0'=K_0, b=0, M=K_2^*): direct smooth lift ORIGINAL == 0 mod t^30!
+  [PASS 31B-2] Knaf-Kuhlmann (2009) b = 0 / tame closure (both A31A-4 regimes) verified!
+
+==============================================================================
+PART [31B-3]: KAPLANSKY (1942, THMS. 1-3) TRANSCENDENTAL-TYPE ISOLATION
+==============================================================================
+    [Kap1-2] Transcendental-type alpha_N -> theta_2 (beta=1): 4/4 polys (deg 1,2,3,5) stabilize & preserve w(P(theta_2+eta))!
+    [Kap3]   Algebraic-type defect a_N^3-a_N-s^{-1} (N=1..5): w = ['-1/3', '-1/9', '-1/27', '-1/81', '-1/243'] (strictly -> 0^-, no stabilization!)
+  [PASS 31B-3] Kaplansky (1942, Thms. 1, 2 & 3) transcendental-type isolation verified!
+
+==============================================================================
+PART [31B-4]: SA-31.4 — EXACT ARTIN-GREENBERG beta_F^{K_0}(n) & COLLAPSE
+==============================================================================
+    [beta-1] Anisotropic X^2 - t^3 over F_2[[t]]: exact beta(n) = 4 for all n >= 1 (exhaustive N=4 verified!)
+    [beta-2] Plane cusp X^2 - Y^3 over F_2[[t]]: exhaustive exact beta(1..4) = [1, 4, 5, 10]!
+    [beta-3] Singular d=4 quartic cone X_1^4+t X_2^4+t^2 X_3^4+t^3 X_4^4: exact beta(n) = 4*n (n=1..4)!
+    [coll]   Ball-Cofinal Collapse f(Z) = sum t^{r-1} F_r^{m+1} (m=3): exact pairwise-distinct Z-group valuations!
+  [PASS 31B-4] Exact Artin-Greenberg functions beta_F^{K_0}(n) & Ball-Cofinal Collapse verified!
+
+==============================================================================
+PART [31B-5]: A31A-8 — GENUINE forall_1 exists_2 sigma_{AS-red} + Pi_3
+==============================================================================
+    [Pi2-AS] Genuine forall_1 exists_2 sentence sigma_{AS-red} (A31A-8) verified for p = 2, 3, 5:
+             TRUE in K_0 = F_p((t)) (constructive pole reduction); FALSE in K_2 = K_0(s^Q)^h at c = s^{-1}
+             (all 8/8 adversarial z-classes per prime yield w < 0 AND v_t === 0 mod p -> v in p*Gamma_{K_2})!
+    [Pi3-ex] 1-var extremality on g_a(Y)=Y^p-aY-a (a=s^{p-1}): exact telescoping w(g_a(y_N)) = p - p^{-N} -> p^- (p=2,3,5)!
+  [PASS 31B-5] Genuine forall_1 exists_2 (Pi_2) & Pi_3 separation on K_2 |= T_{base} verified!
+
+ALL 5 SUITES IN PROBE 31B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

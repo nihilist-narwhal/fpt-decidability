@@ -1,0 +1,36 @@
+============================================================================================
+PROBE 7A — DOES H = F_p((t))((s^Q)) SATISFY RoqLich^{reg}? (SMOOTH & TATE CURVES, p=2,3)
+============================================================================================
+
+[7A-1] Accumulating-Support Conics & Wild p = 2, g = 3 Double Covers over H = F_2((t))((s^Q)):
+  * Accumulating-support AS conics Q_{a_K, b_K} (K=1..5): exact [a_K, b_K)_H = [1, 1, 1, 1, 1] (ALL == 1 == [1, t)_H!)
+  * Wild g = 3 double cover C_{3,H,x_0} over Q_{a_K,b_K}: exact Swan m=1 at all 4 branch pts (g=3),
+    I_H = 2, explicit P = L_2 - [R_W] => AJ_4^{-1}(P+K_C) === Q_{a_K,b_K} => delta_C(P) = [1,t)_H != 0 (RoqLich HOLDS!)
+
+[7A-2] Bad-Reduction s-Adic Poonen-Stoll Genus-2 Curve C_{PS,3}^{bad} over H = F_3((t))((s^Q)):
+  * C_{PS,3}^{bad}: y^2 = -(x^2 - t)*(x^2 - s*t^3)*(x^2 - s^2*t^5) [SINGULAR mod m_{v_c}: y^2=-x^4(x^2-t)!]:
+    Verified 1176 (e_odd, q, n) cells + exact all-odd-deg proof: C(L)=empty for all odd [L:H],
+    splits over F_9((t))((s^Q)) at infty => EXACT I_H=2, per_H=1, delta_C(L_1)=(-1,t)_H != 0 (RoqLich HOLDS!)
+
+[7A-3] Genus-1 Hesse Cubics E_{c~}: X_0^3 + t*X_1^3 + t^2*X_2^3 + c~*X_0*X_1*X_2 = 0 over H (p = 3):
+  (a) v_s(c~) < 0 (c~ = s^(-1/3)*t, j = -s^-1): HENSEL COLLAPSE -> smooth H-point at X_1=X_2=1 (I_H = 1)!
+      Verified cubic Newton v_s(P(X_0^(m), 1, 1)): ['1', '4', '13', '40']!
+  (b) v_s(c~) > 0 [lambda=s^(1/3) (c~=s^(1/3)*t)] (BAD/ADDITIVE reduction, I_H = 3):
+      Verified V: J^(3)->J_{c~} ((Y')^2=(X')^3+lam^2*(X')^2+lam^3, j=-lam^3=j(E_{c~})),
+      exact P=(1,Y') in J_{c~}(H), alpha_V(P)=-Y' => delta(P)=[alpha_V(P), t)_H = 2 != 0 (RoqLich HOLDS!)
+  (b) v_s(c~) > 0 [accumulating-support lambda_4 (v_s=2/3)] (BAD/ADDITIVE reduction, I_H = 3):
+      Verified V: J^(3)->J_{c~} ((Y')^2=(X')^3+lam^2*(X')^2+lam^3, j=-lam^3=j(E_{c~})),
+      exact P=(1,Y') in J_{c~}(H), alpha_V(P)=-Y' => delta(P)=[alpha_V(P), t)_H = 2 != 0 (RoqLich HOLDS!)
+
+[7A-4] Tate Genus-Change Curves X_0^3 - X_0 + b*X_1^3 = a over H (Non-Standard & Accumulating-Support):
+  (a) C_0^(3)(a_K) with accumulating-support a_K (K=1..4, I_H=3): exact [a_K, c^3(P)]_H = [2, 2, 2, 2] (ALL == 2 != 0!)
+  (b) Accumulating-support p-basis b = t + sum s^(1-3^-k)*t^k, a = t^2*s^-1 (I_H=3): exact [a, c^3_b(P)]_H = 2 != 0!
+  (c) Coarse-unit p-basis b = 1 + s*t, a = t^2*s^-2 (I_H=3): exact [t^2*s^-2, c^3_{1+st}(P)]_H = 2 != 0!
+
+[7A-5] Bad-Reduction Higher-Genus Tate Curves C_{hg,H}^{bad,-/+}: z^2=x^3-x, y^3 -/+ s*t^4*y = t*x^3 + s^-1*t^2:
+  * Exact Tate genus change p_a=7, g=4, Delta g=3, BAD coarse reduction (v_s(s^-1*t^2)=-1), I_H=3!
+  * Verified exact identity y^3-s*t^4*y-t*x^3-s^-1*t^2 == s^(3/2)*t^6*(Y^3-Y+t*X^3-s^(-5/2)*t^-4)
+    (y=s^(1/2)*t^2*Y, x=-s^(1/2)*t^2*X) and [+s^(-5/2)*t^-4, c^3(P)]_H = 2 != 0 (RoqLich HOLDS!)
+  * For +s*t^4*y sibling: quadratic H'=F_9((t))((s^Q)) splits [1,t)_{H'} => gcd(2,3)=1 => [1,t)_H=0 in Br(H(C))!
+
+PROBE 7A COMPLETE — ALL SMOOTH, BAD-REDUCTION, ACCUMULATING-SUPPORT & TATE TESTS CONFIRM H |= RoqLich^{reg}!

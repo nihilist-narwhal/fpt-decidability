@@ -1,0 +1,48 @@
+
+##############################################################################
+# PROBE 33B — ALL-DIM WALL C & AXIOMATICS: TORIC Q_infty, CLASS III, RADICAL
+##############################################################################
+
+==============================================================================
+PART [33B-1]: SA-33.3 — EXACT SL_2(Z)-TORIC COLLAPSE OF Q_infty (p = 2, 3, 5)
+==============================================================================
+    [Qinf-p2] p=2: SL_2(Z) X_1=Z_1^2 Z_2, X_2=Z_1^1 Z_2 (det=+1) factors Q_infty with dQ~^(1)/dZ_2===1;
+              ORIGINAL d=4 Q_infty-ridge F_2 == 0 mod t^70 (dF/dY val = 8, SMOOTH)!
+    [Qinf-p3] p=3: SL_2(Z) X_1=Z_1^3 Z_2, X_2=Z_1^2 Z_2 (det=+1) factors Q_infty with dQ~^(1)/dZ_2===1;
+              ORIGINAL d=4 Q_infty-ridge F_3 == 0 mod t^70 (dF/dY val = 9, SMOOTH)!
+    [Qinf-p5] p=5: SL_2(Z) X_1=Z_1^5 Z_2, X_2=Z_1^4 Z_2 (det=+1) factors Q_infty with dQ~^(1)/dZ_2===1;
+              ORIGINAL d=4 Q_infty-ridge F_5 == 0 mod t^70 (dF/dY val = 25, SMOOTH)!
+  [PASS 33B-1] SA-33.3 exact SL_2(Z)-toric collapse of wild Q_infty verified across p = 2, 3, 5!
+
+==============================================================================
+PART [33B-2]: SA-33.3 — RANK-2 PELL CONTINUED-FRACTION TORIC MONOMIALIZATION
+==============================================================================
+    [Pell-4] N=4 Pell SL_2(Z) chart (pi_1=T_1^29 T_2^12, pi_2=T_1^41 T_2^17): w(T_1),w(T_2)>0 & polynomial exps = [(17, 7), (34, 14), (27, 11), (30, 12)]!
+    [Pell-L] Smooth K_0-lift verified directly on ORIGINAL d=4, p=3 Pell-ridge F_pell == 0 mod t^60 (dF/dY val = 21)!
+  [PASS 33B-2] SA-33.3 rank-2 Pell continued-fraction toric monomialization verified!
+
+==============================================================================
+PART [33B-3]: SA-33.3 — FUNCTORIAL WALL-C -> WALL-B HANDOFF (ZERO-GRADIENT)
+==============================================================================
+    [C->B-p2] Zero-gradient F_2 (d=4, p=2): nabla Q~===0 -> I_intr Q_1 (2x2 det=-1) lifts ORIGINAL == 0 mod t^60 (dF/dX_1 val=7)!
+    [C->B-p3] Zero-gradient F_3 (d=4, p=3): nabla Q~===0 -> I_intr Q_1 (4x4 det=-1) lifts ORIGINAL == 0 mod t^60 (dF/dX_1 val=13)!
+    [C->B-p5] Zero-gradient F_5 (d=4, p=5): nabla Q~===0 -> I_intr Q_1 (8x8 det=-1) lifts ORIGINAL == 0 mod t^60 (dF/dX_1 val=31)!
+  [PASS 33B-3] SA-33.3 functorial Wall-C -> Wall-B handoff (A33A-7 all-p Q_1 cure) verified across p = 2, 3, 5!
+
+==============================================================================
+PART [33B-4]: SA-33.4A — CLASS-III SMOOTH-BOUNDARY & INSEPARABLE DESCENT
+==============================================================================
+    [insep]  TRAP 33-INSEPARABLE-PRIME-COMPONENT (<X_1^p-t X_2^p>, p=2,3): nabla===0 -> F_1 Frobenius descent -> {(0,0)}!
+    [Cls3]   Class-III d=4 open (F, X_1): infinite boundary & singularity at (1,0,0,0,0), yet Sigma=empty (dF/dX_1|_{X_1=0}=1)
+             -> analytic polydisc meets {X_1!=0} (v_t(X_1)=3, ORIGINAL F == 0 mod t^60)!
+  [PASS 33B-4] SA-33.4A Class-III non-empty smooth-boundary decidability verified!
+
+==============================================================================
+PART [33B-5]: SA-33.4B — FINITE RADICAL-TOWER STABILITY VS. m = INFINITY
+==============================================================================
+    [rad-f]  Finite radical-tower pushdown G(z)^q in K with v(G^q) == q*v(G) verified for (p=2,3; m=1,2)!
+    [perf]   TRAP 33-PERFECT-HULL-DEFECT (A33A-9b/A33B-1b, p=2,3,5): integral G~(y_m)=-t^{p-1/p^m} (y_m in O_{K_inf}) -> p^- (violates Ext_1);
+             G(z_m)=-t^{-1/p^m} -> 0^- (violates sigma_{AS-perf}: forall c exists z (v(c-(z^p-z))>=0), while sigma_{AS-red}(t) is vacuous & G|_{O_{K_inf}} === -1)!
+  [PASS 33B-5] SA-33.4B finite radical-tower equivalence vs. perfect-hull defect (A33A-9b/A33B-1b) verified!
+
+ALL 5 SUITES IN PROBE 33B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

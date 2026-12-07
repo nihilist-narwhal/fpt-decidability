@@ -1,0 +1,47 @@
+
+##############################################################################
+# PROBE 32A — ALL-DIM WALLS A & B: SEMI-LINEAR p^b SEAL, I_intr, & D_tau
+##############################################################################
+
+==============================================================================
+PART [32A-1]: TWISTED Z/3Z rtimes_{-1} C_2 & NON-SPLIT WITT C_4 SPEISER LIFTS
+==============================================================================
+    [1a-S3]  Twisted Z/3Z rtimes_{-1} C_2 (K_0'=F_9((t))): Speiser M=P(Z)Q verified; ORIGINAL W_3^2-u_3^3 N_1+I_2^3+u_3^2 I_2^2==0 mod t^60!
+    [1b-C4]  Non-split Witt C_4 (alpha^2+alpha=t^{-1}, beta^2+beta=t^{-1}alpha+s^{-1}): 4x4 Speiser M verified & ORIGINAL smooth lift mod t^60!
+  [PASS 32A-1] SA-32.4A/B twisted Z/3Z rtimes_{-1} C_2 & non-split Witt C_4 Speiser lifts verified!
+
+==============================================================================
+PART [32A-2]: (Z/2Z)^2, WITT C_4, & HEISENBERG U_3(F_3) FIXED-UNION AVOIDANCE
+==============================================================================
+    [2a-V4]  (Z/2Z)^2 (b=2): v=(0,1,1) hits ker(A(g_1 g_2)-I) (TRAP 32-SUBGROUP-FIXED-UNION!); v=(0,1,t) avoids 3/3!
+    [2b-C4]  Pure-inertia Witt C_4 (b=2, d=4): exact 4x4 Speiser matrix verified, v=(0,0,0,1) avoids 3/3!
+    [2c-U3]  Heisenberg U_3(F_3) (|I_x|=27): g(M)==A(g)M verified across 27/27 elements; v=(0,1,0) hits 8/26,
+             while v=(0,1,t) avoids ALL 26/26 nontrivial fixed subspaces simultaneously!
+  [PASS 32A-2] Higher-p^b Speiser matrices & TRAP 32-SUBGROUP-FIXED-UNION avoidance verified!
+
+==============================================================================
+PART [32A-3]: SA-32.2 — I_intr(V~) CRUSHING ALL 3 NONLINEAR SYZYGY WITNESSES
+==============================================================================
+    [3a-23]  (Z_1 - Z_2 Z_3)^2 = X (m=2): I_intr inserts [W]_1, [W]_3 -> kills J===0 Eq_2 -> smooth I_3 Jacobian!
+    [3b-cu]  (Z_1 - Z_2^3)^2 = X (m=2): I_intr inserts [W]_1, [W]_3 -> kills J===0 Eq_2 -> smooth I_3 Jacobian!
+    [3c-m3]  (Z_1 - Z_2^2)^2 = X (m=3): I_intr inserts [W]_2, [W]_6 -> kills J===0 Eq_4 -> smooth I_2 Jacobian!
+  [PASS 32A-3] SA-32.2 I_intr(V~) kills 100% of ALL 3 TRAP 31-NONLINEAR-SYZYGY-NILPOTENT witnesses!
+
+==============================================================================
+PART [32A-4]: TRAP 32-EXCEPTIONAL-POLAR-LOCUS & NON-NORMALITY CONTRAST
+==============================================================================
+    [exc-p]  Blowup Z_2 = X_2/X_1 (m=1): raw Res leaves spurious F_1-fiber (u_{2,1} free, J=0 at X_1=0);
+             I_intr imposes u_{2,1}=0 (smooth d/du_{2,1}=1), preserving all K_0-points of exceptional divisor!
+    [norm]   Non-normal cusp R = F_2[t^2, t^3]: W^2 = t^2 in R yet W = t not in R -> normality of V~ is essential!
+  [PASS 32A-4] TRAP 32-EXCEPTIONAL-POLAR-LOCUS & normality-of-V~ necessity verified!
+
+==============================================================================
+PART [32A-5]: SA-32.2 (A32A-6) — t-DEPENDENT V_4, SMOOTH V~_4/F_1, & D_tau
+==============================================================================
+    [Dtau-p2] t-dependent V_4 (d=4, p=2): 4/5 partials===0 over K_0, smooth V~_4={Z_5^p-X_2=0} over F_1;
+              D_tau eqs with anisotropic N(Z_5) (d/dX_1=-1) lift to ORIGINAL V_4 == 0 mod t^60 (dF/dX_2 unit)!
+    [Dtau-p3] t-dependent V_4 (d=4, p=3): 4/5 partials===0 over K_0, smooth V~_4={Z_5^p-X_2=0} over F_1;
+              D_tau eqs with anisotropic N(Z_5) (d/dX_1=-1) lift to ORIGINAL V_4 == 0 mod t^60 (dF/dX_2 unit)!
+  [PASS 32A-5] SA-32.2 (A32A-6) t-dependent V_4, smooth V~_4/F_1, & D_tau-foliation verified!
+
+ALL 5 SUITES IN PROBE 32A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

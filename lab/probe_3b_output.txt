@@ -1,0 +1,171 @@
+================================================================================
+PART 1: IMPERFECT SURFACE KATO-CLEANNESS BLOWUP LAB OVER M_1 = F_p((t))
+================================================================================
+
+--- Cover 1: (Z2^2 + t*Z1^2) / (Z1^4 Z2^4)  (p=2) ---
+  d=0 peels=1 pole=(2,4) [crossing] => Type II-A (Fierce)  | root
+  >>> RESULT: 100% CLEANED across all 1 K_0-rational branches (max depth = 0)!
+
+--- Cover 2: (Z2^2 + t*Z1^2 + Z1^3) / Z1^4  (p=2) ---
+  [Initial form deg=2] INSEPARABLE LOCUS (1)*W^2 + (t) = 0: NO K_0/k_w-rational root!
+  d=1 peels=0 pole=(2,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=1 pole=(2,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=1 peels=1 pole=(2,2) [crossing] => Type II-A (Fierce)  | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 3 K_0-rational branches (max depth = 1)!
+
+--- Cover 3: (Z2^2 + t*Z1^2 + Z2^3) / (Z1^2 Z2^2)  (p=2) ---
+  d=1 peels=0 pole=(2,2) [crossing] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=0 pole=(2,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=3 peels=0 pole=(4,2) [crossing] => Type II-A (Fierce)  | root -> C2(infty) -> C1(W=0) -> C1(W=0)
+  d=3 peels=0 pole=(4,0) [smooth  ] => Type II-B (Smooth)  | root -> C2(infty) -> C1(W=0) -> C1(W=t)
+  d=3 peels=2 pole=(4,0) [smooth  ] => Type II-A (Fierce)  | root -> C2(infty) -> C1(W=0) -> C1(W=1)
+  d=3 peels=0 pole=(3,4) [crossing] => Type I              | root -> C2(infty) -> C1(W=0) -> C2(infty)
+  d=2 peels=1 pole=(3,0) [smooth  ] => Type I              | root -> C2(infty) -> C1(W=1)
+  d=2 peels=0 pole=(2,3) [crossing] => Type I              | root -> C2(infty) -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 8 K_0-rational branches (max depth = 3)!
+
+--- Cover 4: t / (Z1^2 Z2^2) [purely fierce]  (p=2) ---
+  d=0 peels=0 pole=(2,2) [crossing] => Type II-A (Fierce)  | root
+  >>> RESULT: 100% CLEANED across all 1 K_0-rational branches (max depth = 0)!
+
+--- Cover 5: ((Z2-Z1)^2 + t*Z1^4 + Z1^3) / Z1^4 [K_0-root W=1]  (p=2) ---
+  d=2 peels=0 pole=(0,0) [smooth  ] => Regular             | root -> C1(W=0) -> C1(W=0)
+  d=2 peels=0 pole=(0,0) [smooth  ] => Regular             | root -> C1(W=0) -> C1(W=1)
+  d=2 peels=1 pole=(1,0) [crossing] => Type I              | root -> C1(W=0) -> C2(infty)
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=1) -> C1(W=0)
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=1) -> C1(W=1)
+  d=2 peels=1 pole=(1,1) [crossing] => Type I              | root -> C1(W=1) -> C2(infty)
+  d=1 peels=1 pole=(2,1) [crossing] => Type I              | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 7 K_0-rational branches (max depth = 2)!
+
+--- Cover 6: (t*Z2^2 + Z1^2) / Z1^4  (p=2) ---
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=0)
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=1)
+  d=3 peels=0 pole=(2,1) [crossing] => Type I              | root -> C1(W=0) -> C2(infty) -> C1(W=0)
+  d=3 peels=1 pole=(2,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C1(W=1)
+  d=3 peels=0 pole=(2,2) [crossing] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C2(infty)
+  d=1 peels=0 pole=(2,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=1 peels=0 pole=(4,2) [crossing] => Type II-A (Fierce)  | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 7 K_0-rational branches (max depth = 3)!
+
+--- Cover 7: (Z2^2 + t*Z1^2 + t*Z1^1*Z2) / (Z1^4 Z2^2)  (p=2) ---
+  d=1 peels=0 pole=(4,2) [crossing] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=0 pole=(4,0) [smooth  ] => Type II-B (Smooth)  | root -> C1(W=1)
+  d=1 peels=2 pole=(4,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=t)
+  d=1 peels=0 pole=(3,4) [crossing] => Type I              | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 4 K_0-rational branches (max depth = 1)!
+
+--- Cover 1: (Z2^3 + t*Z1^3) / (Z1^6 Z2^6)  (p=3) ---
+  d=0 peels=1 pole=(3,6) [crossing] => Type II-A (Fierce)  | root
+  >>> RESULT: 100% CLEANED across all 1 K_0-rational branches (max depth = 0)!
+
+--- Cover 2: (Z2^3 + t*Z1^3 + Z1^4) / Z1^6  (p=3) ---
+  [Initial form deg=3] INSEPARABLE LOCUS (1)*W^3 + (t) = 0: NO K_0/k_w-rational root!
+  d=1 peels=0 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=1 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=1 peels=1 pole=(3,3) [crossing] => Type II-A (Fierce)  | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 3 K_0-rational branches (max depth = 1)!
+
+--- Cover 3: (Z2^3 + t*Z1^3 + Z2^4) / (Z1^3 Z2^3)  (p=3) ---
+  d=1 peels=0 pole=(3,3) [crossing] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=0 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=4 peels=0 pole=(9,3) [crossing] => Type II-A (Fierce)  | root -> C2(infty) -> C1(W=0) -> C1(W=0) -> C1(W=0)
+  d=4 peels=0 pole=(9,0) [smooth  ] => Type II-B (Smooth)  | root -> C2(infty) -> C1(W=0) -> C1(W=0) -> C1(W=2*t)
+  d=4 peels=2 pole=(9,0) [smooth  ] => Type II-A (Fierce)  | root -> C2(infty) -> C1(W=0) -> C1(W=0) -> C1(W=1)
+  d=4 peels=0 pole=(7,9) [crossing] => Type I              | root -> C2(infty) -> C1(W=0) -> C1(W=0) -> C2(infty)
+  d=3 peels=1 pole=(7,0) [smooth  ] => Type I              | root -> C2(infty) -> C1(W=0) -> C1(W=1)
+  d=3 peels=0 pole=(5,7) [crossing] => Type I              | root -> C2(infty) -> C1(W=0) -> C2(infty)
+  d=2 peels=0 pole=(5,0) [smooth  ] => Type I              | root -> C2(infty) -> C1(W=1)
+  d=2 peels=0 pole=(3,5) [crossing] => Type I              | root -> C2(infty) -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 10 K_0-rational branches (max depth = 4)!
+
+--- Cover 4: t / (Z1^3 Z2^3) [purely fierce]  (p=3) ---
+  d=0 peels=0 pole=(3,3) [crossing] => Type II-A (Fierce)  | root
+  >>> RESULT: 100% CLEANED across all 1 K_0-rational branches (max depth = 0)!
+
+--- Cover 5: ((Z2-Z1)^3 + t*Z1^6 + Z1^4) / Z1^6 [K_0-root W=1]  (p=3) ---
+  d=2 peels=0 pole=(2,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=0)
+  d=2 peels=0 pole=(2,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=1)
+  d=2 peels=1 pole=(2,2) [crossing] => Type I              | root -> C1(W=0) -> C2(infty)
+  d=2 peels=0 pole=(2,0) [smooth  ] => Type I              | root -> C1(W=1) -> C1(W=0)
+  d=2 peels=0 pole=(2,0) [smooth  ] => Type I              | root -> C1(W=1) -> C1(W=1)
+  d=2 peels=1 pole=(2,2) [crossing] => Type I              | root -> C1(W=1) -> C2(infty)
+  d=1 peels=1 pole=(2,2) [crossing] => Type I              | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 7 K_0-rational branches (max depth = 2)!
+
+--- Cover 6: (t*Z2^3 + Z1^3) / Z1^6  (p=3) ---
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=0)
+  d=2 peels=0 pole=(1,0) [smooth  ] => Type I              | root -> C1(W=0) -> C1(W=1)
+  d=4 peels=0 pole=(3,1) [crossing] => Type I              | root -> C1(W=0) -> C2(infty) -> C1(W=0) -> C1(W=0)
+  d=4 peels=1 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C1(W=0) -> C1(W=1)
+  d=4 peels=0 pole=(3,3) [crossing] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C1(W=0) -> C2(infty)
+  d=3 peels=0 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C1(W=1)
+  d=3 peels=0 pole=(3,3) [crossing] => Type II-A (Fierce)  | root -> C1(W=0) -> C2(infty) -> C2(infty)
+  d=1 peels=0 pole=(3,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=1 peels=0 pole=(6,3) [crossing] => Type II-A (Fierce)  | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 9 K_0-rational branches (max depth = 4)!
+
+--- Cover 7: (Z2^3 + t*Z1^3 + t*Z1^2*Z2) / (Z1^6 Z2^3)  (p=3) ---
+  d=1 peels=0 pole=(6,3) [crossing] => Type II-A (Fierce)  | root -> C1(W=0)
+  d=1 peels=0 pole=(6,0) [smooth  ] => Type II-B (Smooth)  | root -> C1(W=2)
+  d=1 peels=0 pole=(6,0) [smooth  ] => Type II-A (Fierce)  | root -> C1(W=1)
+  d=1 peels=0 pole=(4,6) [crossing] => Type I              | root -> C2(infty)
+  >>> RESULT: 100% CLEANED across all 4 K_0-rational branches (max depth = 1)!
+
+================================================================================
+PART 2: @AUDITOR #23 CHECKPOINT 1 — JOINT-DIVISOR NO PING-PONG TEST (p = 2, 3)
+================================================================================
+Setup: f_1 = 1 / (Z_1 Z_2) [CLEAN at (0,0)!] AND f_2 = 1 / (Z_1 (Z_2 - Z_1)) [pole along Z_2=Z_1].
+Step 1: Blow up (0,0) via Z_2 = Z_1(1 + W') to resolve f_2's strict transform W' = 0.
+        At the new crossing D_joint = V(u * W'), f_1 becomes 1 / (u^2 (1 + W')) --
+        Type II-B clean wrt V(u) alone, YET NOT CLEAN wrt JOINT D = V(u * W')!
+Step 2: Peel f_1 and blow up the joint crossing (u, W') = (0, 0) along ALL K_0-centers!
+
+[p=2] After Step 1 blowup at W = 1 (new coords u, v = W'):
+  f_1 wrt V(u) alone:      peels=1, pole=(2,0) => clean=True (Type II-B (Smooth))
+  f_1 wrt JOINT V(u*v):    peels=1, pole=(2,0) => clean=False (NOT_CLEAN)
+  f_2 = 1/(u^2 v) JOINT:   pole=(2,1) => clean=True (Type I)
+  [p=2] Jointly blowing up (u, v) = (0, 0) for BOTH (f_1, f_2) simultaneously:
+    d=2 BOTH CLEAN! f1:(1,0) Type I            | f2:(3,1) Type I            | Step1(u,v) -> C1(c0=0)
+    d=2 BOTH CLEAN! f1:(1,0) Type II-B (Smooth) | f2:(3,0) Type I            | Step1(u,v) -> C1(c0=1)
+    d=2 BOTH CLEAN! f1:(1,0) Type I            | f2:(3,0) Type I            | Step1(u,v) -> C1(c0=t)
+    d=2 BOTH CLEAN! f1:(2,1) Type I            | f2:(2,3) Type I            | Step1(u,v) -> C2(infty)
+    >>> ZERO PING-PONG: Joint cleaning of (f_1, f_2) terminated cleanly on ALL branches (max depth 3)!
+
+[p=3] After Step 1 blowup at W = 1 (new coords u, v = W'):
+  f_1 wrt V(u) alone:      peels=0, pole=(2,0) => clean=True (Type I)
+  f_1 wrt JOINT V(u*v):    peels=0, pole=(2,0) => clean=True (Type I)
+  f_2 = 1/(u^2 v) JOINT:   pole=(2,1) => clean=True (Type I)
+
+================================================================================
+PART 3: TYPE II-B SPLITTING TRAP & SIMULTANEOUS N=3, N=7 MULTI-COVER AVOIDANCE
+================================================================================
+
+[3A] @auditor #23 Checkpoint 2: Type II-B cover f_1 = 1/(Z_1^2 (1 + Z_2)) + 1  (p=2)
+     Peeled form: clean=True, type=Type II-B (Smooth), pole=(2, 0)
+     BAD  (e1=1, e2=1): M=1: mu=1 | M=2: mu=1 | M=3: mu=1
+     GOOD (e1=2, e2=1): M=1: mu=0 | M=2: mu=1/16 | M=3: mu=0
+
+[3B] SIMULTANEOUS MULTI-COVER AVOIDANCE (N = 3 AND N = 7 + 3 INSEPARABLE gamma_i, p = 2):
+     Curve: Z1 = (1+t)*T^3, Z2 = (1+t+t^2)*T^1, T = t^2/U(t)  [enum 64 polys U mod t^7]
+     Exact avoiding fraction (N=3 covers):             11/16
+     Exact avoiding fraction (N=7 covers):             11/16
+     Exact avoiding fraction (N=7 + 3 insep gamma_i):  11/16
+     EXPLICIT VERIFIED WITNESS: U(t) = 1 + t^1
+       Cover valuations on witness (ALL not in wp):    [-6, -2, -8, -15, -11, -20, -1]
+       Inseparable gamma_i (ALL certified not in K^p): [('Z2/Z1', -4, True), ('Z1*Z2+t', 1, True), ('Z1+t*Z2', 3, True)]
+     [Smooth-boundary N=4 check (Type I + II-A + II-B(p|m) + II-B(p∤m)), e1=2, e2=1, c1=1+t, p=2]:
+       Avoiding fraction: 23/32 | Witness U(t) = 1 + t^1
+
+[3B] SIMULTANEOUS MULTI-COVER AVOIDANCE (N = 3 AND N = 7 + 3 INSEPARABLE gamma_i, p = 3):
+     Curve: Z1 = (1+t)*T^2, Z2 = (1+t+t^2)*T^1, T = t^2/U(t)  [enum 81 polys U mod t^5]
+     Exact avoiding fraction (N=3 covers):             1
+     Exact avoiding fraction (N=7 covers):             1
+     Exact avoiding fraction (N=7 + 3 insep gamma_i):  1
+     EXPLICIT VERIFIED WITNESS: U(t) = 1
+       Cover valuations on witness (ALL not in wp):    [-4, -2, -6, -17, -11, -18, -1]
+       Inseparable gamma_i (ALL certified not in K^p): [('Z2/Z1', -2, True), ('Z1*Z2+t', 1, True), ('Z1+t*Z2', 3, True)]
+     [Smooth-boundary N=4 check (Type I + II-A + II-B(p|m) + II-B(p∤m)), e1=3, e2=1, c1=1+t, p=3]:
+       Avoiding fraction: 1 | Witness U(t) = 1
+
+ALL PROBE 3B ASSERTIONS PASSED WITH ZERO WARNINGS!

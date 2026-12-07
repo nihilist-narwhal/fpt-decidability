@@ -1,0 +1,52 @@
+
+##############################################################################
+# PROBE 36B — ALL-DIM WALL C & AXIOMATICS: HERBRAND L=4, WHITNEY, M-STEP, TAME
+##############################################################################
+
+==============================================================================
+PART [36B-1]: SA-36.3 (THM. M36.1) — HERBRAND l_L LAW & L=4 C_{p^4} MULTI-PEEL
+==============================================================================
+    [Herbr]  18/18 pairs (p=2,3,5; L=1..6): l_L=(p^{2L-1}+1)/(p+1), u_L=1, det(M_L)==+1, exact M_{L-1}^{-1} in SL_L(Z)!
+    [C16-2]  p=2 L=4 (Wave-35 M_3): A36A-3 exact 5 peels [-60, -56, -54, -52, -46] -> -43 (-43/16);
+             M_{ASW,4} lifts ORIGINAL Q_1=Q_2=Q_3=Q_4^{peel}==0 mod t^210 & ALL 4 UNPEELED Witt C_16 eqs mod t^120!
+    [C81-3]  p=3 L=4 exact Z-lift ghost S_3: raw pole -711 (11 peels [-711, -675, -669, -657, -633, -621, -615, -591, -585, -561, -555]) -> EXACT -547 (-547/81)!
+  [PASS 36B-1] SA-36.3 (Thm. M36.1) all-length Herbrand Witt & L=4 multi-peel collapse verified!
+
+==============================================================================
+PART [36B-2]: SA-36.3 (THM. M36.2a) — WHITNEY-UMBRELLA WILD RIDGE ESCAPE
+==============================================================================
+    [Whit-p2] p=2: non-isolated ridge nabla===0, det=+1 collapse, off-ridge ORIGINAL == 0 mod t^100 & deep ridge S_2 lifted mod t^100!
+    [Whit-p3] p=3: non-isolated ridge nabla===0, det=+1 collapse, off-ridge ORIGINAL == 0 mod t^126 & deep ridge S_2 lifted mod t^100!
+    [Whit-p5] p=5: non-isolated ridge nabla===0, det=+1 collapse, off-ridge ORIGINAL == 0 mod t^240 & deep ridge S_2 lifted mod t^100!
+    [Whit-p7] p=7: non-isolated ridge nabla===0, det=+1 collapse, off-ridge ORIGINAL == 0 mod t^410 & deep ridge S_2 lifted mod t^100!
+  [PASS 36B-2] SA-36.3 (Thm. M36.2a) non-isolated Whitney-ridge escape verified!
+
+==============================================================================
+PART [36B-3]: SA-36.3 (THM. M36.2b) — SAME-DENOMINATOR N_{b_1,b_2} DEFECT
+==============================================================================
+    [Coup-p2] p=2: det(N_{1,1})=+1, dQ~_2/dT_3===0 mod T_1; BOTH (i) X_2-pivot & (ii) 1/p^2 peel ORIGINAL == 0 mod t^120!
+    [Coup-p3] p=3: det(N_{1,1})=+1, dQ~_2/dT_3===0 mod T_1; BOTH (i) X_2-pivot & (ii) 1/p^2 peel ORIGINAL == 0 mod t^120!
+    [Coup-p5] p=5: det(N_{1,1})=+1, dQ~_2/dT_3===0 mod T_1; BOTH (i) X_2-pivot & (ii) 1/p^2 peel ORIGINAL == 0 mod t^120!
+  [PASS 36B-3] SA-36.3 (Thm. M36.2b & TRAP 36-6) same-denominator coupled defect verified!
+
+==============================================================================
+PART [36B-4]: SA-36.4A (THM. 36D.1) — ARBITRARY-M-STEP CLASS-IV TERMINATION
+==============================================================================
+    [C4-M]   (d=4, p=2, M=3, D=9): 2 Class-IV steps -> 13 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^100!
+    [C4-M]   (d=4, p=3, M=2, D=13): 1 Class-IV steps -> 9 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^100!
+    [C4-M]   (d=4, p=3, M=4, D=13): 3 Class-IV steps -> 17 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^125!
+    [C4-M]   (d=5, p=2, M=3, D=11): 2 Class-IV steps -> 16 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^104!
+    [C4-M]   (d=5, p=3, M=2, D=16): 1 Class-IV steps -> 11 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^108!
+    [C4-M]   (d=6, p=5, M=2, D=31): 1 Class-IV steps -> 13 leaf charts; NO empty, YES exact mu=1 ORIGINAL == 0 mod t^153!
+  [PASS 36B-4] SA-36.4A (Thm. 36D.1 & TRAP 36-8b) M-step Class-IV termination verified!
+
+==============================================================================
+PART [36B-5]: SA-36.4B (THM. 36D.2) — DEF, TRAP 36-8a, & TAME ABHYANKAR CURVE
+==============================================================================
+    [Tame-p2] p=2, e=3, genus g=3: y^3 = x + t*x^2 + x^4 -> x=pi~^3, ORIGINAL == 0 mod pi~^100 & H-embedded!
+    [Tame-p3] p=3, e=2, genus g=2: y^2 = x + t*x^2 + x^5 -> x=pi~^2, ORIGINAL == 0 mod pi~^100 & H-embedded!
+    [Tame-p5] p=5, e=3, genus g=3: y^3 = x + t*x^2 + x^4 -> x=pi~^3, ORIGINAL == 0 mod pi~^100 & H-embedded!
+    [Def/T8] Flag-2 Def Sylvester resultant (e=1,2,3; f=1,2) & TRAP 36-8a wild Frobenius-tail obstruction (p=2,3) verified!
+  [PASS 36B-5] SA-36.4B (Thm. 36D.2) Def, TRAP 36-8a, & all-genus tame Abhyankar-curve embedding verified!
+
+ALL 5 SUITES IN PROBE 36B PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

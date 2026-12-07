@@ -1,0 +1,169 @@
+====================================================================================
+PART 1: SIDON GOLD STANDARD & LINEAR / DELTA_1 BASELINES (p = 2, 3)
+====================================================================================
+
+--- p = 2 ---
+  Family                               |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  ------------------------------------------------------------------------------
+  Sidon span{t^(4^r)}                  |  32 |   2 |    0 |     4 |     4 | 1/1 (1.0000)
+  H_N = ker(lambda_0 - id)             |  32 |  16 |    8 |    26 |   256 | 13/128 (0.1016)
+  Power slice F_2[t^8]/(t^N)           |  32 |   4 |    2 |     4 |    16 | 1/4 (0.2500)
+  Sidon span{t^(4^r)}                  |  64 |   3 |    0 |     9 |     9 | 1/1 (1.0000)
+  H_N = ker(lambda_0 - id)             |  64 |  32 |   16 |    58 |  1024 | 29/512 (0.0566)
+  Power slice F_2[t^8]/(t^N)           |  64 |   8 |    4 |     8 |    64 | 1/8 (0.1250)
+  Sidon span{t^(4^r)}                  |  96 |   3 |    0 |     9 |     9 | 1/1 (1.0000)
+  H_N = ker(lambda_0 - id)             |  96 |  48 |   24 |    90 |  2304 | 5/128 (0.0391)
+  Power slice F_2[t^8]/(t^N)           |  96 |  12 |    6 |    12 |   144 | 1/12 (0.0833)
+  Sidon span{t^(4^r)}                  | 128 |   3 |    0 |     9 |     9 | 1/1 (1.0000)
+  H_N = ker(lambda_0 - id)             | 128 |  64 |   32 |   122 |  4096 | 61/2048 (0.0298)
+  Power slice F_2[t^8]/(t^N)           | 128 |  16 |    8 |    16 |   256 | 1/16 (0.0625)
+
+--- p = 3 ---
+  Family                               |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  ------------------------------------------------------------------------------
+  Sidon span{t^(5^r)}                  |  27 |   2 |    0 |     4 |     4 | 1/1 (1.0000)
+  Sidon span{t^(5^r)}                  |  54 |   2 |    0 |     4 |     4 | 1/1 (1.0000)
+  Sidon span{t^(5^r)}                  |  81 |   2 |    0 |     4 |     4 | 1/1 (1.0000)
+
+====================================================================================
+PART 2: ADDITIVE-POLYNOMIAL KERNELS & FROBENIUS-TWISTED ODEs (p = 2, 3)
+====================================================================================
+
+[2A] Additive-polynomial kernels ker(a0*u + a1*u^2 + a2*u^4 == 0 mod t^N) in F_2[t]/(t^N):
+  Operator L(u) == 0 mod t^N             |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  --------------------------------------------------------------------------------
+  t^8 u + u^2                            |  64 |   9 |    8 |     1 |    81 | 1/81 (0.0123)
+  t^16 u + u^2                           |  64 |  17 |   16 |     1 |   289 | 1/289 (0.0035)
+  t^24 u + u^2                           |  64 |  25 |   24 |     0 |   625 | 0/1 (0.0000)
+  t^32 u + u^2                           |  64 |  32 |   32 |     0 |  1024 | 0/1 (0.0000)
+  t^8 u + t^2 u^2 + u^4                  |  64 |   9 |    8 |     1 |    81 | 1/81 (0.0123)
+  (t^8+t^9) u + (1+t) u^2                |  64 |   9 |    8 |     1 |    81 | 1/81 (0.0123)
+  t^20 u + (1+t^3) u^2 + t u^4           |  64 |  21 |   20 |     1 |   441 | 1/441 (0.0023)
+
+[2B] Frobenius-twisted ODEs ker(u' + b(t)*u + a(t)*u^2 == 0 mod t^{N-1}) in F_2[t]/(t^N):
+  ODE                                    |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  --------------------------------------------------------------------------------
+  u' + u^2 == 0                          |  64 |  32 |   16 |    61 |  1024 | 61/1024 (0.0596)
+  u' + (1 + t^2) u^2 == 0                |  64 |  32 |   16 |    61 |  1024 | 61/1024 (0.0596)
+  u' + (1 + t + t^3) u^2 == 0            |  64 |  16 |   16 |     0 |   256 | 0/1 (0.0000)
+  u' + t u + (1 + t^2) u^2 == 0          |  64 |   1 |    1 |     0 |     1 | 0/1 (0.0000)
+  u' + (1+t^3) u + (t+t^4) u^2 == 0      |  64 |   2 |    1 |     2 |     4 | 1/2 (0.5000)
+
+[2C] Additive kernel t^k u + u^3 == 0 mod t^54 in F_3[t]/(t^54):
+  t^9  u + u^3 == 0 mod t^54           |  54 |   9 |    9 |     0 |    81 | 0/1 (0.0000)
+  t^18 u + u^3 == 0 mod t^54           |  54 |  18 |   18 |     0 |   324 | 0/1 (0.0000)
+  t^27 u + u^3 == 0 mod t^54           |  54 |  27 |   27 |     0 |   729 | 0/1 (0.0000)
+
+====================================================================================
+PART 3: NUCLEAR TEST — EXISTS-DEFINABLE SUBSPACES U = {u mod t^N : a*u^{p^r} in wp(K)}
+====================================================================================
+Recall: For v(a) >= -(p^r * N - 1), U_{a, r, N} = {u in O_K/t^N : a*u^{p^r} in wp(K)}
+is 100% WELL-DEFINED mod t^N, 100% F_p-LINEAR, and 1-PARAMETER EXISTS-DEFINABLE!!
+Testing whether ANY parameter a (or pair a1, a2) achieves ZERO tail-leak AND R(U) == d^2!!
+
+--- Characteristic p = 2 ---
+  Family / Parameters                      |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  ----------------------------------------------------------------------------------
+  1-param a*u in wp (r=0, pole N-1)        |  32 |  15 |    7 |    21 |   225 | 7/75 (0.0933)
+  2-param a1*u,a2*u in wp (M2=11)          |  32 |  12 |    7 |    18 |   144 | 1/8 (0.1250)
+  1-param a*u^2 in wp (r=1, M=63)          |  32 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u^4 in wp (r=2, M=84)          |  32 |  10 |   10 |     0 |   100 | 0/1 (0.0000)
+  1-param a*u in wp (r=0, pole N-1)        |  64 |  31 |   15 |    45 |   961 | 45/961 (0.0468)
+  2-param a1*u,a2*u in wp (M2=63)          |  64 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u^2 in wp (r=1, M=127)         |  64 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u in wp (r=0, pole N-1)        |  96 |  47 |   23 |    69 |  2209 | 69/2209 (0.0312)
+  2-param a1*u,a2*u in wp (M2=95)          |  96 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u^2 in wp (r=1, M=191)         |  96 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u in wp (r=0, pole N-1)        | 128 |  63 |   31 |    93 |  3969 | 31/1323 (0.0234)
+  2-param a1*u,a2*u in wp (M2=125)         | 128 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u^2 in wp (r=1, M=253)         | 128 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+
+--- Characteristic p = 3 ---
+  Family / Parameters                      |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  ----------------------------------------------------------------------------------
+  1-param a*u in wp (r=0, pole N-1)        |  27 |   9 |    6 |    11 |    81 | 11/81 (0.1358)
+  2-param a1*u,a2*u in wp (M2=26)          |  27 |   2 |    2 |     0 |     4 | 0/1 (0.0000)
+  1-param a*u^3 in wp (r=1, M=54)          |  27 |   9 |    9 |     0 |    81 | 0/1 (0.0000)
+  1-param a*u in wp (r=0, pole N-1)        |  54 |  17 |   11 |    22 |   289 | 22/289 (0.0761)
+  2-param a1*u,a2*u in wp (M2=44)          |  54 |   3 |    3 |     0 |     9 | 0/1 (0.0000)
+  1-param a*u^3 in wp (r=1, M=108)         |  54 |  17 |   17 |     0 |   289 | 0/1 (0.0000)
+  1-param a*u in wp (r=0, pole N-1)        |  81 |  27 |   18 |    41 |   729 | 41/729 (0.0562)
+  2-param a1*u,a2*u in wp (M2=80)          |  81 |   2 |    2 |     0 |     4 | 0/1 (0.0000)
+  1-param a*u^3 in wp (r=1, M=162)         |  81 |  26 |   26 |     0 |   676 | 0/1 (0.0000)
+
+====================================================================================
+PART 4: DEEP ANALYSIS — DOES U_{a, r, N} ACTUALLY HIT R(U) == d^2 AT UNBOUNDED d?!
+====================================================================================
+
+[4A] EXACT TAIL-LEAK ANALYSIS FOR {a * u^{2^r} in wp(K)} AT N = 64, 128, 200 (p = 2):
+
+  >>> Operator: a * u^1 in wp(F_2((t)))  [max well-defined pole = 1*N - 1]
+    N= 32, M= 31: d= 16, tail_dim=  8 (forced trivial tail >=  0), R(U)=  24 vs d^2=  256 [3/32 (0.0938)]
+    N= 64, M= 63: d= 32, tail_dim= 16 (forced trivial tail >=  0), R(U)=  45 vs d^2= 1024 [45/1024 (0.0439)]
+    N= 96, M= 95: d= 47, tail_dim= 23 (forced trivial tail >=  0), R(U)=  69 vs d^2= 2209 [69/2209 (0.0312)]
+    N=128, M=127: d= 64, tail_dim= 32 (forced trivial tail >=  0), R(U)=  96 vs d^2= 4096 [3/128 (0.0234)]
+
+  >>> Operator: a * u^2 in wp(F_2((t)))  [max well-defined pole = 2*N - 1]
+    N= 32, M= 54: d= 12, tail_dim=  9 (forced trivial tail >=  4), R(U)=   0 vs d^2=  144 [0/1 (0.0000)]
+    N= 64, M=112: d=  8, tail_dim=  8 (forced trivial tail >=  7), R(U)=   0 vs d^2=   64 [0/1 (0.0000)]
+    N= 96, M=174: d= 10, tail_dim= 10 (forced trivial tail >=  8), R(U)=   0 vs d^2=  100 [0/1 (0.0000)]
+    N=128, M=234: d= 14, tail_dim= 14 (forced trivial tail >= 10), R(U)=   0 vs d^2=  196 [0/1 (0.0000)]
+
+  >>> Operator: a * u^4 in wp(F_2((t)))  [max well-defined pole = 4*N - 1]
+    N= 32, M= 54: d= 19, tail_dim= 16 (forced trivial tail >= 18), R(U)=   3 vs d^2=  361 [3/361 (0.0083)]
+    N= 64, M=112: d= 36, tail_dim= 32 (forced trivial tail >= 35), R(U)=   0 vs d^2= 1296 [0/1 (0.0000)]
+    N= 96, M=174: d= 53, tail_dim= 48 (forced trivial tail >= 52), R(U)=   0 vs d^2= 2809 [0/1 (0.0000)]
+    N=128, M=234: d= 69, tail_dim= 64 (forced trivial tail >= 69), R(U)=   0 vs d^2= 4761 [0/1 (0.0000)]
+
+[4B] ANTI-TAIL STRUCTURED SEARCH: 2-PARAM LOW-RANK PERTURBATION a2 = a1 + delta (p = 2):
+    N= 32 (best over 2-param a1,a2, k_terms= 3): d=  7, tail= 3, R(U)=  14 vs d^2=  49 [2/7 (0.2857)]
+    N= 64 (best over 2-param a1,a2, k_terms= 1): d=  2, tail= 2, R(U)=   0 vs d^2=   4 [0/1 (0.0000)]
+    N= 96 (best over 2-param a1,a2, k_terms= 1): d=  2, tail= 2, R(U)=   0 vs d^2=   4 [0/1 (0.0000)]
+
+[4C] NUCLEAR BREAKTHROUGH TEST: lambda_0-INTERSECTION SUBSPACE (EXISTENTIAL!):
+     U(a1, a2, N) = {u in O_K/t^N : forall v in O_K, c_0(a1 u v^2)=0 AND c_0(a2 u v^2)=0}
+                  = {u in O_K/t^N : lambda_0(a1 * u) in t*O_K AND lambda_0(a2 * u) in t*O_K}!
+     Checking if U(a1, a2, N) achieves ZERO tail-leak AND R(U) == d^2 at N = 32, 64, 96, 128!!
+  Parameters (N, M1, M2, seed)         |   N |   d | tail |  R(U) |   d^2 | R(U)/d^2
+  ------------------------------------------------------------------------------
+  2-param (N-1, N-9) (sd=2)            |  32 |  14 |    8 |    10 |   196 | 5/98 (0.0510)
+  2-param (N-1, N-13) (sd=6)           |  32 |  14 |    8 |    10 |   196 | 5/98 (0.0510)
+  3-param (N-1, N-17, N-33) (sd=12)    |  32 |  12 |    9 |     1 |   144 | 1/144 (0.0069)
+  3-param balanced (sd=5)              |  32 |   5 |    5 |     0 |    25 | 0/1 (0.0000)
+  2-param (N-1, N-9) (sd=6)            |  64 |   4 |    4 |     0 |    16 | 0/1 (0.0000)
+  2-param (N-1, N-13) (sd=3)           |  64 |   6 |    6 |     0 |    36 | 0/1 (0.0000)
+  3-param (N-1, N-17, N-33) (sd=1)     |  64 |   8 |    8 |     0 |    64 | 0/1 (0.0000)
+  3-param balanced (sd=1)              |  64 |  10 |   10 |     0 |   100 | 0/1 (0.0000)
+  2-param (N-1, N-9) (sd=3)            |  96 |   4 |    4 |     0 |    16 | 0/1 (0.0000)
+  2-param (N-1, N-13) (sd=3)           |  96 |   6 |    6 |     0 |    36 | 0/1 (0.0000)
+  3-param (N-1, N-17, N-33) (sd=6)     |  96 |   8 |    8 |     0 |    64 | 0/1 (0.0000)
+  2-param (N-1, N-9) (sd=1)            | 128 |   4 |    4 |     0 |    16 | 0/1 (0.0000)
+  2-param (N-1, N-13) (sd=1)           | 128 |   6 |    6 |     0 |    36 | 0/1 (0.0000)
+  3-param (N-1, N-17, N-33) (sd=1)     | 128 |   8 |    8 |     0 |    64 | 0/1 (0.0000)
+
+[4D] RAZOR-EDGE CHECK: M1 = M2 = N - 1 FOR lambda_0(a1*u) = lambda_0(a2*u) = 0 (200 trials):
+    N= 32 (200 random M1=M2=N-1 pairs): best d= 2, tail= 2, R(U)=  0 vs d^2=  4 [0/1 (0.0000)] | zero-tail hits: []
+    N= 64 (200 random M1=M2=N-1 pairs): best d= 2, tail= 2, R(U)=  0 vs d^2=  4 [0/1 (0.0000)] | zero-tail hits: []
+
+[4E] GENIUS INVERSE SOLVER — CAN A(U_Sidon) CUT OUT U_Sidon (OR A FULL-RANK SUPERSET)?!
+  N= 32 (U_Sidon dim=2, d_s^2=4):
+    [lambda_0(a*u) in t*O_K]: dim(A)= 2 => hull dim= 30, tail=16, R= 28 [7/225 (0.0311)]
+    [a*u in wp(K)          ]: dim(A)= 2 => hull dim= 29, tail=16, R= 27 [27/841 (0.0321)]
+    [a*u^2 in wp(K)        ]: dim(A)=17 => hull dim=  3, tail= 1, R=  4 [4/9 (0.4444)] (k_params=8)
+      u_hull_wp2 basis: ['t^1', 't^4', 't^31']
+  N= 64 (U_Sidon dim=3, d_s^2=9):
+    [lambda_0(a*u) in t*O_K]: dim(A)= 2 => hull dim= 62, tail=32, R= 60 [15/961 (0.0156)]
+    [a*u in wp(K)          ]: dim(A)= 2 => hull dim= 61, tail=32, R= 59 [59/3721 (0.0159)]
+    [a*u^2 in wp(K)        ]: dim(A)=11 => hull dim= 44, tail=32, R= 45 [45/1936 (0.0232)] (k_params=11)
+  N= 96 (U_Sidon dim=3, d_s^2=9):
+    [lambda_0(a*u) in t*O_K]: dim(A)= 2 => hull dim= 94, tail=48, R= 92 [23/2209 (0.0104)]
+    [a*u in wp(K)          ]: dim(A)= 2 => hull dim= 93, tail=48, R= 91 [91/8649 (0.0105)]
+    [a*u^2 in wp(K)        ]: dim(A)=11 => hull dim= 76, tail=48, R= 77 [77/5776 (0.0133)] (k_params=11)
+  N=128 (U_Sidon dim=3, d_s^2=9):
+    [lambda_0(a*u) in t*O_K]: dim(A)= 2 => hull dim=126, tail=64, R=124 [31/3969 (0.0078)]
+    [a*u in wp(K)          ]: dim(A)= 2 => hull dim=125, tail=64, R=123 [123/15625 (0.0079)]
+    [a*u^2 in wp(K)        ]: dim(A)=11 => hull dim=108, tail=64, R=109 [109/11664 (0.0093)] (k_params=11)
+
+  >>> Part 3 random sweeps found ZERO full-rank (R == d^2, d >= 4) hits.
+
+ALL PROBE 3C ASSERTIONS PASSED WITH ZERO WARNINGS!

@@ -1,0 +1,41 @@
+==============================================================================================
+PROBE 11B — DEL PEZZO d=2, CHAR-2 DEL PEZZO d=4 & FIRST-ORDER S_9 JUMP SPECTRUM LAB
+==============================================================================================
+
+[11B-1] Smooth Del Pezzo Surfaces of Degree 2 (W^2 = F_4(X, Y, Z), p = 3) Over H <= H_{sqrt(2)}:
+  * Regime A (W^2 = -(X^4+t*Y^4+t^2*Z^4)+...): anisotropic in BOTH H & H_R (distinct v_t mod 4, -1 not in F_3^2).
+  * Regime B (wildly degenerating dP2 + a_{sqrt(2)}): irrational point in H_{sqrt(2)} (first irr exp 2*sqrt2 in W~, mod s^10)
+    slides 6/6 Pell convergents into exact smooth H-points!
+  * Regime C (obstructed origin -s^2*Z^4): U=V=0 blocked (-1 not square), YET U=1,V=0 flips -2=+1 and lifts mod s^10!
+
+[11B-2] Char-2 Smooth Del Pezzo Surface of Degree 4 (Q_1 = Q_2 = 0 in P^4_H, p = 2):
+  * Anisotropic char-2 dP4 (Q_1=Q_4+s*X_5^2, Q_2=t*Q_4+X_5^2): empty in BOTH H & H_R.
+  * 2-stage wildly degenerating char-2 dP4 (+ a_{sqrt(2)}, Jac rank 1 after blow-up 1):
+    irrational point in H_{sqrt(2)} (first irr exp 2*sqrt2 in Y_3, mod s^9) slides 6/6 Pell into H!
+
+[11B-3] Exact First-Order Jump Spectrum J(S_{9, alpha, beta}) on K_0 = F_3((t)) vs. H = F_3((t))((s^Q)):
+  (a) Exact K_0 = F_3((t)) Jump Spectra J(alpha, beta) cap [-21, +6] & mod-9 patterns:
+      (t^2, -t^-3+t^2) [Prop 9C.2]   | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -7, -1]
+      (t^2, -t^-12+t^2) [M=1 gap]    | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -7, -1]
+      (t^2, -t^-21+t^2) [M=2 gap]    | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -1]
+      (t^2, -t^-30+t^2) [M=3 gap]    | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -1]
+      (t^2, -t^-39+t^2) [M=4 gap]    | neg mod 9: [8]              | >=0 jumps: []             | sample: [-19, -1]
+      (t^-6, -t^-3+t^2) [va=-6<0]    | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -7]
+      (t^-4, -t^-3+t^2) [va=-4<0]    | neg mod 9: [2, 8]           | >=0 jumps: [2]            | sample: [-19, -16, -10, 2]
+      (t^9, -t^-3+t^2) [va=+9>0]     | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -7, -1]
+      (t^9, t^2) [va=+9, mono b]     | neg mod 9: [3, 6]           | >=0 jumps: [0]            | sample: [-21, -15, -12, -6, -3, 0]
+      (t^2, t^2) [mono b=t^2]        | neg mod 9: [3, 6]           | >=0 jumps: [0]            | sample: [-21, -15, -12, -6, -3, 0]
+      (t^-9, -t^-9+t^2) [both -9]    | neg mod 9: [5, 8]           | >=0 jumps: []             | sample: [-19, -13, -10, -4, -1]
+      (1, -t^-3+t^2) [va=0]          | neg mod 9: [2, 8]           | >=0 jumps: []             | sample: [-19, -16, -10, -7, -1]
+  (b) Over H = F_3((t))((s^Q)) at (t^2, -t^{-3}+t^2):
+      - Verified Laurent-polynomial Cartier waves g_0 = t^n for ALL n in {-4,-3,-1,0,2,3} (BOTH n<0 & n>=0!)
+        and exact approximation of ALL 7 non-{2,8} mod 9 classes at q = -1:
+        => J(t^2, -t^{-3}+t^2)_H == {gamma in Gamma_{H,<0} : gamma === 2 or 8 mod 9*Gamma_H} (IDENTICAL to K_0!)
+  (c) Cross-regime comparison (all (w_c(alpha), w_c(beta)) sign regimes vs large-M F_3((t))):
+      - EXACT FIRST-ORDER GAP LAW DISCOVERED: for alpha = t^2, beta = -t^{-3-9M} + t^2 (even M = 2m),
+        max(J \ {-1}) = (v(beta)+3)/2 - 1 (M=2 -> -10, M=4 -> -19); in H at beta_H = -s^{-1}*t^{-3}+t^2,
+        EVERY (q, n) on (-1/2, 0) + (0, <=-2) + (-1/2, >=+2) cancels while (-1/2, -1) = (v(beta_H)+3)/2 - 1
+        is obstructed (coupled F_3-rank + C(t*g_0 dt) == -g_0 dt verified to deg 40 on g_0 = sum (-1)^j t^{(3^j-1)/2})!
+      - Checked w_c(alpha) > 0, w_c(alpha) < 0 (gamma_* = (+1/2,+2)), & w_c(beta) > 0: ZERO first-order separation!
+
+PROBE 11B COMPLETE — ALL dP2, CHAR-2 dP4 & S_9 JUMP SPECTRUM TESTS PASSED.

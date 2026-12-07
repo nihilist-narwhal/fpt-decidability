@@ -1,0 +1,51 @@
+==========================================================================================
+PROBE 5A — CASE A (IRRATIONAL VALUATION CUT) g >= 1 & N >= 1 LAB OVER H <= H_{sqrt(2)}
+==========================================================================================
+
+[1] Core Verification of Exact Q(sqrt(2)) Arithmetic & HahnSqrt2Elem:
+  PASS: Exact Q(sqrt(2)) total order, wp-membership (s^{-sqrt2} in wp, s^{-sqrt2}*t not in wp) verified!
+
+[2] Genus-2 Hyperelliptic Curve C_1 (p = 3): y^2 = x^6 + s^2 x^5 + s^3 x^2 + s^8
+  At x_2 = s^sqrt2*(1+t): v_c(y_2) = 3/2+sqrt2 in Gamma_H + Z*sqrt2 (e = f = d = 1!)
+    Newton residual v_c(y_2^2 - RHS): step0=8, step1=13-(2)*sqrt2, step2=23-(6)*sqrt2 (quadratic!)
+    Cover f_1: v_c(f_1)=-1/2-sqrt2, v_c(f_1-g_1)=+infty > 0 => f_1, g_1 BOTH not in wp!
+    Cover f_2: v_c(f_2)=-1-sqrt2, v_c(f_2-g_2)=9-(5)*sqrt2 > 0 => f_2, g_2 BOTH not in wp!
+    Cover f_3: v_c(f_3)=1/2-sqrt2, v_c(f_3-g_3)=11/2-(3)*sqrt2 > 0 => f_3, g_3 BOTH not in wp!
+    TRANSFER gamma_1=  7/5 in Q: exact Hensel y_1 in H, ALL 3 covers avoided, y_1 not in H^3!
+    TRANSFER gamma_1=41/29 in Q: exact Hensel y_1 in H, ALL 3 covers avoided, y_1 not in H^3!
+    TRANSFER gamma_1= 10/7 in Q: exact Hensel y_1 in H, ALL 3 covers avoided, y_1 not in H^3!
+
+[3] Genus-2 Wild Artin-Schreier Curve C_2 (p = 2) + Wildly Ramified M_1 = H(wp^-1(s^-7 t)):
+  At x_2=s^sqrt2*(1+t): Cover f_1 over M_1: NOT in wp(M_1) (a_0 not in {0, b_ext} mod wp(H)); v_c(f-g) > 0!
+  At x_2=s^sqrt2*(1+t): Cover f_2 over M_1: NOT in wp(M_1) (a_1 not in wp(H)); v_c(f-g) > 0!
+  At x_2=s^sqrt2*(1+t): Cover f_3 over M_1: NOT in wp(M_1) (a_0 not in {0, b_ext} mod wp(H)); v_c(f-g) > 0!
+  TRANSFER gamma_1=  7/5 in Q: exact y_1 in H, ALL 3 M_1-covers (incl. b_ext shift!) avoided!
+  TRANSFER gamma_1=41/29 in Q: exact y_1 in H, ALL 3 M_1-covers (incl. b_ext shift!) avoided!
+
+[3B] Genus-2 Wild Artin-Schreier Curve C_2^(3) (p = 3): y^3 - y = s^-3 x^-3 - s^-1 x^-1 + x + s^2 x^-1
+  PASS p=3 Genus-2 Wild AS: exact e=f=d=1 at sqrt2, Newton approx & 3-cover transfer to gamma_1 in {7/5, 41/29}!
+
+[4] Non-Geometrically-Smooth Tate Genus-Change Curve C_3: y^p = x^{p+1} + t (p = 2, 3):
+  p=2: PASS! At v_c(x_*)=-sqrt2: v_c(x)=(-2)*sqrt2, v_c(y)=(-3)*sqrt2 (e=f=d=1!), y^2=x^3+t exact, 3 covers avoided at -sqrt2 AND transferred to gamma_1 in {-7/5, -41/29}!
+  p=3: PASS! At v_c(x_*)=-sqrt2: v_c(x)=(-3)*sqrt2, v_c(y)=(-4)*sqrt2 (e=f=d=1!), y^3=x^4+t exact, 3 covers avoided at -sqrt2 AND transferred to gamma_1 in {-7/5, -41/29}!
+
+[5] ADVERSARIAL SPHERE-TIE & HIDDEN wp-COLLISION TRAP HUNT (p = 2):
+  TRAP A CAUGHT! g_A(x) = t^2 x^-2 + t s^(-7/5) [direct tie at 7/10; HIDDEN wp-collision at 7/5!]:
+    At x_2 = s^sqrt2:              g_A(x_2) in wp? False (obs=('Phi_neg_s', -sqrt2, 1, 1))
+    At x_1 = s^(7/5) (u = 1):      g_A(x_1) in wp? True  <-- HIDDEN wp-COLLISION SPLITTING!
+    At x_1 = s^(7/5)*(1+t):        g_A(x_1) in wp? False (perturbing u restores non-splitting!)
+    At x_1 = s^(41/29) (off 7/5):  g_A(x_1) in wp? False (avoiding finite wp-collision slopes!)
+  TRAP B CAUGHT (100% SPHERE COLLAPSE AT TIE SLOPE 7/5!!): g_B(x) = t^-1 * (x*s^(-7/5) + 1)^2:
+    At x_2 = s^sqrt2:                       g_B(x_2) in wp? False (avoids wp!)
+    At ALL 8/8 x_1 with v_H(x_1) = (7/5,0): g_B(x_1) in wp? True <-- 100% COVERED ON v_H=(7/5,0)!
+    At x_1 = s^(41/29) (strictly > 7/5):    g_B(x_1) in wp? False (100% avoided off tie slopes!)
+
+[6] RANK-3 VERIFICATION OF @auditor-w4 #46 COUNTEREXAMPLES 5A-1 & 5A-2 (Non-Cofinal eps):
+    N=1: 5A-2 v(f_1-g_N)=(-1, 2*eps, -1) < 0 | 5A-1 v(P(y^(1)))=(0, 4*eps, 0) < (2, 0, 0) = 2v(P_Z)!
+    N=2: 5A-2 v(f_1-g_N)=(-1, 4*eps, -1) < 0 | 5A-1 v(P(y^(2)))=(0, 8*eps, 0) < (2, 0, 0) = 2v(P_Z)!
+    N=3: 5A-2 v(f_1-g_N)=(-1, 8*eps, -1) < 0 | 5A-1 v(P(y^(3)))=(0, 16*eps, 0) < (2, 0, 0) = 2v(P_Z)!
+    N=4: 5A-2 v(f_1-g_N)=(-1, 16*eps, -1) < 0 | 5A-1 v(P(y^(4)))=(0, 32*eps, 0) < (2, 0, 0) = 2v(P_Z)!
+  CONFIRMED @auditor-w4 #46: Single-seed Hensel & rational g_j(x) BOTH fail at non-cofinal eps,
+  while 2-step etale tower (Q_1=Y^2+Y+x, Q_2=W^2+W+sx) has det(J_Q) = 1 (val (0,0,0)) and transfers cleanly!
+
+PROBE 5A COMPLETE — ALL CASE A IRRATIONAL-CUT, TRAP & RANK-3 TESTS PASSED.

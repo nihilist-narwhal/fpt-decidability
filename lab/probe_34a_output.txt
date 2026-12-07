@@ -1,0 +1,54 @@
+
+##############################################################################
+# PROBE 34A — ALL-DIM WALLS A & B: ORDER-p CLOSURE, MULTI-WEIGHT, ALL-HEIGHT
+##############################################################################
+
+==============================================================================
+PART [34A-1]: SA-34.1 — COMPLETE PRIME-ORDER Z/pZ WILD QUOTIENT CLOSURE
+==============================================================================
+    [1a-mix] Mixed non-triangularizable d=3 (p=2,3,5): exact order p, U_L free shift v->v+1,
+             ORIGINAL singular F_{mix,p} == 0 mod t^80 strictly in m_{K_0}^4 (dF/dY_4 vals 3, 6, 12)!
+    [1b-S3]  Non-central chi=-1 S_3 -> C_2 (p=3, TRAP 34-2): Fermat chi^{1-p}=1 -> W_inv=-(v^3+v)+(t-t^3)*alpha S_3-inv!
+    [1c-Q8]  Non-split Q_8 -> V_4 (p=2): exact Q_8 relations & W_inv=v^2+v+t^{-1}*a_1+(t^{-3}+t^{-1})*a_2 Q_8-inv!
+  [PASS 34A-1] SA-34.1 (Thm. W34.1) complete prime-order Z/pZ wild closure verified!
+
+==============================================================================
+PART [34A-2]: SA-34.1 — HIGHER p^b (Z/pZ)^2 2-BLOWUP COLLAPSE & RADIAL
+==============================================================================
+    [2a-Z2]  Non-triangularizable (Z/pZ)^2 (p=2,3,5): Blowup 1 at [t^3:1] gives nonzero shift a(t^3-t^6)+b(t^5-t^7)
+             on all 3/3, 8/8, 24/24 nontrivial elements; Blowup 2 at [1:1] collapses inertia to I_{x_2}={1} (ETALE)!
+    [2b-rad] Commuting purely radial (Z/pZ)^2 (p=2,3,5): 1 blowup fixes v_1 & proves 2-step principal regularity
+             h_2*(w_2^{-1}) - w_2^{-1} == 1 - v_1^{p-1} (Kiraly & Lutkebohmert 2013 Thm. 2, non-triangular!)
+  [PASS 34A-2] SA-34.1 (Thm. W34.2) higher-p^b 2-blowup collapse & radial reduction verified!
+
+==============================================================================
+PART [34A-3]: SA-34.2 — UNIMODULAR (p+1, p) MULTI-WEIGHT ESCAPE (TRAP 34-3)
+==============================================================================
+    [nl-d4p2] (d=4, p=2, non-origin zeta_3=1+tau*t): (p+1,p) unimodular det=+1 -> (1+t)*I_1;
+              ORIGINAL V_{4,nl}^(t) == 0 mod t^80 (lead 12, dF/dX_2 val = 8, SMOOTH)!
+    [nl-d4p3] (d=4, p=3, non-origin zeta_3=1+tau*t): (p+1,p) unimodular det=+1 -> (1+t)*I_2;
+              ORIGINAL V_{4,nl}^(t) == 0 mod t^86 (lead 36, dF/dX_2 val = 27, SMOOTH)!
+    [nl-d5p5] (d=5, p=5, non-origin zeta_3=1+tau*t): (p+1,p) unimodular det=+1 -> (1+t)*I_4;
+              ORIGINAL V_{5,nl}^(t) == 0 mod t^200 (lead 150, dF/dX_2 val = 125, SMOOTH)!
+  [PASS 34A-3] SA-34.2 (Thm. S34.1) unimodular (p+1,p) escape & L67 catch verified!
+
+==============================================================================
+PART [34A-4]: SA-34.2 — ALL-HEIGHT m >= 2 GRADED BLOWUPS ON V_{d,m}^{(t)}
+==============================================================================
+    [hm-p2m2] (p=2, m=2, q=4, d=4): 3-step blowup -> diag(1,1+t,...,1+t) in GL_3(O_{K_0});
+              ORIGINAL V_{4,2}^(t) == 0 mod t^80 (lead 17, dF/dX_2 val = 12, SMOOTH)!
+    [hm-p3m2] (p=3, m=2, q=9, d=4): 8-step blowup -> diag(1,1+t,...,1+t) in GL_8(O_{K_0});
+              ORIGINAL V_{4,2}^(t) == 0 mod t^131 (lead 82, dF/dX_2 val = 72, SMOOTH)!
+    [hm-p2m3] (p=2, m=3, q=8, d=4): 7-step blowup -> diag(1,1+t,...,1+t) in GL_7(O_{K_0});
+              ORIGINAL V_{4,3}^(t) == 0 mod t^114 (lead 65, dF/dX_2 val = 56, SMOOTH)!
+  [PASS 34A-4] SA-34.2 (Thm. S34.2a) all-height m >= 2 graded ambient blowups verified!
+
+==============================================================================
+PART [34A-5]: SA-34.2 — MIXED HEIGHT-2 SUBTOWER (TRAP 34-4) & 2-STEP ESCAPE
+==============================================================================
+    [sub-h2] TRAP 34-4 nabla([tau_2^2](Z_2^2))===0 verified; coupled W in M_{pZ} + Z_1 gives GL_{p^2+p-2}(O_{K_0})
+             unit Jacobian (4x4 at p=2, 10x10 at p=3) & ORIGINAL coupled height-2 lifts == 0 mod t^80..131!
+    [2step]  2-step iterated ambient escape (p=2,3): cures step-1 nabla(-N_1+N_2)===0 -> ORIGINAL == 0 mod t^80!
+  [PASS 34A-5] SA-34.2 (Thm. S34.2b) mixed height-2 subtower & 2-step iterated escape verified!
+
+ALL 5 SUITES IN PROBE 34A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

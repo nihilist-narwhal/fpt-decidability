@@ -1,0 +1,63 @@
+==========================================================================================
+PART 1: GENUS-2 STRUCTURAL CHECK (per=1 ALWAYS!) & POONEN-STOLL CURVES (per=1, I=2)
+==========================================================================================
+  [1.0] Riemann-Roch Identity at g = 2:
+        For ANY smooth genus-2 C/K and ANY P != 0 in Pic^0_{C/K}(K):
+          h^0(C, P + K_C) = deg(P + K_C) - g + 1 = 2 - 2 + 1 = 1
+        => unique effective D in |P + K_C| is G_K-invariant => D in Div^2(C)
+        => delta_C(P) = delta_C(P + K_C) = 0 IDENTICALLY => per(C) = 1 ALWAYS at g = 2!
+        (Thus non-trivial delta_C(Pic^0) requires g >= 3 for per = 2, g >= 4 or g = 1 for per = 3!)
+
+  [1A] Smooth Genus-2 Curve C_{PS,3} / F_3((t)): y^2 = -(x^2 - t)(x^2 - t^3)(x^2 - t^5)
+    PASS: C_{PS,3}(F_3((t))) = empty (127 truncated orbits checked + exact all-odd-e proof!),
+          splits over F_9((t)) at x=infty => EXACT per(C_{PS,3}) = 1, I(C_{PS,3}) = 2!
+          Brauer obstruction on Pic^1: delta_C(L_1) = (-1, t)_{F_3((t))} != 0 in Br(F_3((t)))[2]!
+
+  [1B] Wild Char-2 Smooth Genus-2 Curve C_{PS,2} / F_2((t)):
+       y^2 + (x^3 + x + 1)*y = t*(x^3 + x^2 + x + 1)^2 + (x^3 + x + 1)^2
+    PASS geometric smoothness: all 3 Weierstrass points in F_8 have h'(a) != 0, g(a) != 0 (plus smooth at infty)!
+    PASS: C_{PS,2}(F_2((t))) = empty (49 truncated orbits checked + exact all-odd-degree proof!),
+          splits over F_4((t)) at x=infty (w^2 + w = 1 + t) => EXACT per(C_{PS,2}) = 1, I(C_{PS,2}) = 2!
+          Brauer obstruction on Pic^1: delta_C(L_1) = [t^-1, 1+t)_{F_2((t))} != 0 in Br(F_2((t)))[2]!
+
+==========================================================================================
+PART 2: SMOOTH GENUS-3 CURVES WITH per(C) = I(C) = 2 (WILD p = 2 & TAME p = 3)
+        Explicit delta_C(P) via AJ_4^{-1}(P + K_C) === Q and AJ_8^{-1}(P + 2 K_C)!
+==========================================================================================
+
+  [2A] Wild p = 2, Genus g = 3 Curve C_{3, p=2} / F_2((t)) [per(C) = I(C) = 2!]:
+    Conic Q_2: U^2 + UV + t^-1 V^2 = (1+t) W^2  | exact Schmid-Witt [t^-1, 1+t) = 1 != 0 (NON-SPLIT!)
+    Curve C_{3, p=2}: Z^2 + W*(U+W)*Z = U^4 + W*U^2*V + W^2*V^2 + t*W^4  on Q_2:
+      * Verified exact char-2 local Swan conductors: m(E_W) = 1 (2 pts, 1/W coeff = 1),
+        m(E_{U+W}) = 1 (2 pts, 1/eps coeff = r^2/r^2 = 1) => 2g-2 = -4 + 4*2 = 4 => EXACT GENUS g = 3!
+      * Explicit 2-torsion P = L_2 - [R_W] in Pic^0_{C/K}(K)[2] (R_W = {W=0} cap C in Div^2(C), 2 R_W ~ K_C):
+        - AJ_4^{-1}(P + K_C) = |L_2 + R_W| === Q_2  =>  delta_C(P) = [Q_2] = [t^-1, 1+t) != 0 in Br(F_2((t)))[2]!
+        - AJ_8^{-1}(P + 2 K_C) (5-dim Severi-Brauer) has exact same Brauer class [Q_2] != 0!
+        - Since Q_2(L) = empty for all odd-deg L/F_2((t)) and Q_2 splits over L' = F_2((t))(wp^-1(t^-1)):
+          EXACT per(C_{3, p=2}) = I(C_{3, p=2}) = 2 (WILD p = 2 TORSION IN Br(F_2((t)))[2]!)
+    PASS: Exhaustive primitive check on Q_2 mod t^3: 0/56 solutions (0 solutions => Q_2(F_2((t)))=empty!)
+
+  [2B] Tame p = 3, Genus g = 3 Curve C_{3, p=3} / F_3((t)) [per(C) = I(C) = 2!]:
+    Conic Q_3: U^2 + V^2 = t*W^2 | exhaustive primitive check mod t^2: 0/702 solutions (NON-SPLIT!)
+    Curve C_{3, p=3}: Z^2 = W*(U^3 + V^3 + t*W^3) on Q_3 (8 distinct geometric branch pts => smooth g = 3!):
+      * Explicit 2-torsion P = L_2 - [R_W] in Pic^0_{C/K}(K)[2] (R_W = {W=0} cap C in Div^2(C)):
+        AJ_4^{-1}(P + K_C) === Q_3 => delta_C(P) = [Q_3] = (-1, t)_{F_3((t))} != 0 in Br(F_3((t)))[2]!
+
+==========================================================================================
+PART 3: WILD p = 3 TORSION IN Br(F_3((t)))[3] — SEVERI-BRAUER CUBIC E_{SB,3} (per = I = 3!)
+==========================================================================================
+  Exact char-3 cyclic norm form N(x0 + x1*y + x2*y^2) [y^3 - y = a]:
+    N = a^2*x2^3 + 2*a*x1*x2^2 + a*x1^3 + x0*x2^2 + 2*x0*x1^2 + 2*x0^2*x2 + x0^3
+  Exact Schmid-Witt symbol [t^-1, 1+t)_{F_3((t))} = 1 != 0 in Br(F_3((t)))[3]!
+  PASS: Exhaustive primitive check on integral norm model N(z0, t*z1, t*z2) = (1+t)*w^3:
+        0/80 primitive residue classes survive mod t^3 (0 solutions => norm hypersurface empty over F_3((t))!)
+        (Note: in char 3, d(w^3)/dw = 0 so naive hyperplane sections are non-smooth; for a 100% GEOMETRICALLY SMOOTH
+         genus-1 curve with per = I = 3 in char 3, we verify the smooth Hesse cubic E_{Hesse,t} below!)
+
+  [3B] 100% GEOMETRICALLY SMOOTH Genus-1 Hesse Cubic E_{Hesse,t} / F_3((t)):
+       X_0^3 + t*X_1^3 + t^2*X_2^3 + t*X_0*X_1*X_2 = 0  in P^2_{F_3((t))}
+       * Smoothness over F_3((t))^alg: grad = (t*X1*X2, t*X0*X2, t*X0*X1) != 0 everywhere on E!
+       * Exhaustive primitive check mod t^3: 0/702 solutions + exact AM-min proof for all 3∤e!
+       * Splits over separable cubic X_0^3 + t*X_0 + t + t^2 = 0 => EXACT per(E) = I(E) = 3 (WILD p=3!)
+
+PROBE 6A COMPLETE — ALL LICHTENBAUM / ABEL-JACOBI / WILD-BRAUER TESTS PASSED.

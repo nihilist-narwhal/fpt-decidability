@@ -1,0 +1,48 @@
+==============================================================================
+PART [23B-1]: BRANCH-SWITCHING VALUE-GROUP SLIDING LAB ON H < H_R (TRAP 23-4)
+==============================================================================
+
+--- [23B-1a] Pure-Backward H_R-Point at X = s^{sqrt(2)} & Universal Slide Breakage ---
+    [H_R pure-backward Z_+ (c_+ * s^sqrt(2))] 4/4 exps < 0 | exact M=6 telescoping verified | lead w_c(Z) = Rad(-3/4+1/2s2+0s3)
+    [H_R pure-backward Z_- (c_- * s^-sqrt(2))] 4/4 exps < 0 | exact M=6 telescoping verified | lead w_c(Z) = Rad(1/2+-1/2s2+0s3)
+    [Slide Breakage] Every tested rational q flips >= 1 exponent across 0 (destroying pure-backward well-orderedness!)
+
+--- [23B-1b] Exact Branch-Switching (Backward < 0 + Forward Hensel > 0) in PURE H ---
+    [Branch-Switch q = 13/10  (< sqrt(2))] Z_+: (4 back, 0 fwd), w_c=-1/10   | Z_-: (1 back, 3 fwd), w_c=-3/20   | PURE H EXACT!
+    [Branch-Switch q = 141/100(< sqrt(2))] Z_+: (4 back, 0 fwd), w_c=-9/200  | Z_-: (2 back, 2 fwd), w_c=-41/200 | PURE H EXACT!
+    [Branch-Switch q = 283/200(> sqrt(2))] Z_+: (2 back, 2 fwd), w_c=-17/400 | Z_-: (4 back, 0 fwd), w_c=-83/400 | PURE H EXACT!
+    [Branch-Switch q = 71/50  (> sqrt(2))] Z_+: (1 back, 3 fwd), w_c=-1/25   | Z_-: (4 back, 0 fwd), w_c=-21/100 | PURE H EXACT!
+    [Branch-Switch q = 143/100(> sqrt(2))] Z_+: (1 back, 3 fwd), w_c=-7/200  | Z_-: (4 back, 0 fwd), w_c=-43/200 | PURE H EXACT!
+    [Branch-Switch q = 145/100(> sqrt(2))] Z_+: (1 back, 3 fwd), w_c=-1/40   | Z_-: (4 back, 0 fwd), w_c=-9/40   | PURE H EXACT!
+  [PASS 23B-1b] Branch-Switching solves BOTH Z_+^2+Z_+=c_+ s^q & Z_-^2+Z_-=c_- s^{-q} in PURE H across all 6/6 rational q!
+
+--- [23B-1c] s^0-Barrier Stress-Test (Discrete Pole vs. Global Constant Barrier) ---
+    [Discrete Pole q=17/12] c_+ s^(17/12) hits c_(0,0)=1 (psi_v=(Fraction(0, 1), 0)) -> blocked ONLY on discrete {r_k^+-}!
+    [Constant s^0-Barrier +t^-1] Blocks Q (psi_v=(0,-1)) AND simultaneously kills X=s^sqrt(2) in H_R (s^0-slice=t^-1)!
+  [PASS 23B-1c] TRAP 23-4 confirmed: discrete poles leave open intervals open, and constant s^0-barriers kill H_R too!
+
+==============================================================================
+PART [23B-2]: O_{H, w_c} / DISCRETE-SET / PHEIDAS-VIDELA DEFINABILITY PROBE
+              (HONORING TRAP 23-5 & Thm. M17.4!)
+==============================================================================
+
+--- [23B-2a] Presburger Congruence Realization on Non-Standard m_{H, w_c} ---
+    [Presburger Gamma_v] Non-standard s^(1/m)*t^n in m_{H,w_c} realizes 100% of residue classes mod m (m=2..6)!
+    [TRAP 23-5 Link] Z <=_{el} Q x_lex Z => {0} x Z is NOT definable in Gamma_v; defining O_{H,w_c} refutes H === F_p((t))!
+
+--- [23B-2b] Artin-Schreier Monomial Spectrum & Universal psi_AS(a) Coarsening Probe ---
+    [phi_AS on s*t^n (n=-3..3)] s^-1*t^-n in wp(H) iff n==0: [(-3, False), (-2, False), (-1, False), (0, True), (1, False), (2, False), (3, False)]
+    [psi_AS(a)] a = s [in m_{H,w_c}]       | forall u in O_{H,v} (a u^2 in wp(H)) = True
+    [psi_AS(a)] a = t [in m_{K_0}, w_c=0!] | forall u in O_{H,v} (a u^2 in wp(H)) = True
+    [psi_AS(a)] a = 1 [v_H=(0,0)]          | forall u in O_{H,v} (a u^2 in wp(H)) = False
+  [PASS 23B-2b] psi_AS isolates FINE m_{H,v} (NOT coarse m_{H,w_c}), matching Jahnke-Koenigsmann (2015, 2017)!
+
+--- [23B-2c] Pheidas (1987/1991) Gadget: Monomial Success vs. Non-Monomial Collapse ---
+    [Monomial Pheidas p=2] 100% exact on all 256/256 pairs (1<=a,b<=16): t^-a+t^-b in wp <=> a/b in 2^Z!
+    [Non-Monomial Collapse p=2] v_t(x)=2, v_t(y)=6 (ratio 3 not in 2^Z!), YET z=t^-1+t^-3 solves z^2+z=x^-1+y^-1 EXACTLY!
+    [Non-Monomial Collapse p=3] v_t(x)=3, v_t(y)=6 (ratio 2 not in 3^Z!), YET z=t^-1+t^-2 solves z^3-z=x^-1+y^-1 EXACTLY!
+  [PASS 23B-2c] Confirmed TRAP 23-5: Pheidas AS-divisibility collapses on non-monomials in F_p((t)) without a P-predicate!
+
+==============================================================================
+ALL PROBE 23B CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

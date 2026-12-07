@@ -1,0 +1,34 @@
+==============================================================================
+PART [26B-1]: PIVOT C — ALL-d CUBIC PROJECTION & UNIVERSAL EULER IDENTITY
+==============================================================================
+    [C-4-p2] d=4, p=2 (nabla F_2===0!): F(P)==0, nabla F(P)!=0, Euler W.nabla F == F_2^2*F_3 VERIFIED!
+    [C-4-p3] d=4, p=3 (nabla F_3===0!): F(P)==0, nabla F(P)!=0, Euler W.nabla F == F_2^2*F_3 VERIFIED!
+    [C-5-p5] d=5, p=5 double point:     F(P)==0, nabla F(P)!=0, Euler W.nabla F == F_2^2*F_3 VERIFIED!
+    [C-4-cone-p3] d=4, p=3 triple-point cone: smooth base d=3 lift [0:1:0:0:1:1], F==0, dF/dX_4=2*t^0!
+  [PASS 26B-1] All-d cubic projection (p=2,3,5; d=4,5) & universal Euler smoothness verified!
+
+==============================================================================
+PART [26B-2]: PIVOT C — d = 4 QUARTIC DOUBLE FOURFOLDS & 2-STEP RADICAL DESCENT
+==============================================================================
+    [Q-m3] mult_Q=3 on d=4 quartics (p=2, 3, 5): P=[-F_4(W):F_3(W)*W] gives F(P)==0, dF/dX_0==F_3(W)^4 != 0!
+    [Q-m2-p3(i)]  Off-branch Delta(1,0,1,1,0) == t^2 -> smooth F_3((t))-point on ORIGINAL d=4 quartic (mod t^20)!
+    [Q-m2-p3(ii)] TRAP 26-3B(ii) smooth branch point W_0=(1,0,0,0,0) in B_6^sm -> P_0=[1:1:0:0:0:0], F==0, dF/dZ_2=1*t^1!
+    [Q-m2-p2(i)]  Char-2 F_3===0 purely inseparable double fourfold: P=[1+t:0:0:1:1:0], F==0, dF/dZ_3=(1+t)^2!
+    [Q-m2-p2(ii)] Char-2 F_3!=0 AS double fourfold: bounded-pole smooth lift (mod t^20) & Swan pole v_H=(-2,-1) not in wp(H)!
+    [Rad-2step]   Depth-2 s=0 radical descent (d=4, char 2): deg_X': 4 -> 2 -> 1 (<= floor(log_2 4)=2 steps!),
+                  w(M_*): 8 -> 4 -> 0 (SMOOTH!), F^(0)==H_1^(1)==H_10^(2)==H_11^(2)==0 mod s^16!
+  [PASS 26B-2] d=4 quartics, double fourfolds, & depth-2 radical degree-division termination verified!
+
+==============================================================================
+PART [26B-3]: DOUBLY-NONLINEAR COUPLED SINGULAR CLASS-II n = 3 PHI-GLUING LAB
+==============================================================================
+    [DN-1] Coupled nonlinear Y_1 Y_2 + DC-AS: ALL 7/7 probes (t^-3..t^3) locked at w_c(Phi)=8, w_c(Delta_{12})=4!
+    [DN-2] 2D Adjugate-Hensel (gamma=5 > 2*2=4): collapses doubly-nonlinear Class-II -> LITERAL ZERO mod s^16!
+    [DN-3] Off-diagonal Class-II surprise: symmetric (1, 1) has LITERAL ZERO at (0, 0, s^2);
+           asymmetric (1, 0) locks A_1+A_2 = W^2+W+1 at s^4 -> max w_c(Phi)=8 (15/15 probes)!
+    [DN-4] Deg-4 X + nonlinear G=Y_1 Y_2+s^2+s^3 c_inf X^2: 100% zero-free, max w_c(Phi)=8 attained at (0, s^2, 1)!
+  [PASS 26B-3] Doubly-nonlinear coupled singular Class-II n=3 Phi-gluing lab verified!
+
+==============================================================================
+ALL PROBE 26B SUITES PASSED (EXIT 0, 100% EXACT ZERO-FLOAT ARITHMETIC)
+==============================================================================

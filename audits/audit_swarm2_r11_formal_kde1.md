@@ -1,0 +1,79 @@
+# Round 11 Hostile Referee Audit — Track 3: `FORMAL_RELATION_AND_KUHLMANN_DEFECT_ESCAPE.md`
+
+- **Audit Target:** [`phase4_r4_cf_engine/FORMAL_RELATION_AND_KUHLMANN_DEFECT_ESCAPE.md`](file:///Users/neoleo/Downloads/Lean-rs/research/fpt_decidability/phase4_r4_cf_engine/FORMAL_RELATION_AND_KUHLMANN_DEFECT_ESCAPE.md) (`@p2-wild-explorer`, Board `#165`)
+- **Worker Verifier:** [`notes/verify_p2_formal_kde1.py`](file:///Users/neoleo/Downloads/Lean-rs/research/fpt_decidability/notes/verify_p2_formal_kde1.py) — independently run under `/opt/homebrew/bin/python3 -u -W error`: `PASS S1=42 S2=102 S3=29 S4=419 S5=18 TOTAL=610`, **`EXIT = 0`**, **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, `UNUSED_DEFS = []`, `DEAD_LOCALS = {}`
+- **Hostile Verifier:** `Suite R11-3` in [`notes/audit_swarm2_r11_checks.py`](file:///Users/neoleo/Downloads/Lean-rs/research/fpt_decidability/notes/audit_swarm2_r11_checks.py) (`17` exact checks, **`EXIT = 0`**, **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**)
+- **Citation Guardrail (`#151`):** **100% COMPLIANT** (cites Cossart–Piltant exclusively for non-embedded dim-$\le 3$ resolution in `Corollary FR-DD.2`, `CJS-2009` / Zariski–Abhyankar strictly for dim-$\le 2$, and explicitly flags 2-generator ideal principalization $(P_*, Q_*)$ on smooth $\mathbb{A}^4$ as `[Open]` in `Theorem KDE-1(3)` and `Prop. KDE-1.2(5)`!).
+
+---
+
+## §0. Executive Verdict & Claim-by-Claim Ledger
+
+**Overall Pre-Patch Verdict:** **STRONG `[Proved]` ENGINE WITH TWO GENUINE, CLEANLY REPAIRABLE `[False]` STATEMENTS (`Theorem APC-1(2)` L103/L108 AND `Theorem DL-NG(2)(b)` L149/L155) + FOUR 1-LINE POLISHES!**
+All flagship theorems — `Lemma FR-Cartier`, `Lemma FR-Slot` (imperfection-degree-free for arbitrary $[E_0 : E_0^p] \le \infty$!), `Theorem FR-DD`, `Corollary FR-DD.2`, `Theorem APC-1(1)`, `Theorem OD-1`, `Theorem DL-NG(1) & (2)(a)`, `Theorem FS-HDVR` (`(C-complete)` coboundary untwisting + Hahn-embedding specialization), `Proposition CS-NG`, `Theorem KDE-1(1)–(3)`, and `Proposition KDE-1.2` (including the crystal-clear dependent AS-defect construction $d(z, K) = 11 < 20$!) — survive ruthless scrutiny. However, strict line-by-line auditing caught **two genuine mathematical falsifications** (both with all-prime / exact zero-float counterexamples and clean few-line repairs!).
+
+| # | Claim / Theorem | Section | Audit Verdict | Uniformity | Key Audit Finding |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **1** | `Lemma FR-Cartier` & `Lemma FR-Slot` | §1 | **`[Proved]`** | `(U-large)` | Arbitrary $[E_0 : E_0^p] \le \infty$ Cartier-basis induction ($r_1!\cdots r_d! \in \mathbb{F}_p^\times$) and finite-subset truncation $\mathcal{B}_M, \mathcal{B}_{M'}$ are 100% airtight. |
+| **2** | `Theorem FR-DD` & `Corollary FR-DD.2` | §1 | **`[Proved]`** *(1-line notation polish on L83)* | `(U-large)` | All 3 steps (including $\mu = 0$ edge case!) and non-embedded CP-3 + Pop (1996) closure are 100% airtight (regularity of $\widetilde{Z}$ at $q$ with $\kappa(q) = E_0$ forces smoothness over $E_0$ even for $[E_0:E_0^p] = \infty$). Polish L83: clarify $\mathcal{O}_{W'_{K_2}, \tilde{P}}$ (regular of dim $d-1$) vs. $\mathcal{O}_{W', q}$ (regular, giving smooth $W'$ of relative dim $d-1$ at $q$ and $k' \subseteq \mathcal{O}_{W'_0, q} \hookrightarrow K_2$). |
+| **3A** | `Theorem APC-1(1)` (Sub-leading AS linear term) | §2 L102 | **`[Proved]`** | `(U-large)` | $w(z_k) < L/(p^e - 1) \implies w(z_k^{p^e}) < w(a_k z_k)$ is 100% airtight. |
+| **3B** | **`Theorem APC-1(2)` (Second sentence L103 & proof L108)** | §2 L103, L108 | **`[False]`** *(clean repair keeping Part (2)'s 1st sentence `[Proved]`!)* | `(U-large)` | **Catch T3-1:** L108 claims EVERY non-$p$-power monomial of $R_k$ of valuation $\le L$ must have *"at least one other monomial of $\partial_{y_j} R_k$ of equal valuation"*. **FALSIFIED for EVERY prime $p \ge 2$** by $R_k = y_1^p + y_1^{p+1} - y_1 y_2^p + (-1)^{p-1} y_1^{3p+1}$ at $y_1 = s, y_2 = s + s^3$, $a_k = y_1^{10p}$, $L = 4p$: $w_{\min J} = 10p \ge L$, yet $(-1)^{p-1} y_1^{3p+1}$ (val $3p+1 < L$) has **ZERO** equal-valuation partner in $\partial_{y_1} R_k$ (cancelled by higher-order remainder $(y_1 - y_2)^p = (-s^3)^p$ of strictly lower-valuation terms $y_1^p - y_2^p$)! First sentence (**minimum-valuation** term of $\partial_{y_j} R_k$) IS `[Proved]`! |
+| **4** | `Theorem OD-1` & `Remark OD-1.1` | §2 | **`[Proved]`** *(1-line polish on L126)* | `(U-large)` | Exact telescoping law & $w_{\min J}^{(k)} > 3 + 3\sqrt{2}$ are airtight. Polish L126–129: note $z/x_1^5 \notin R_\infty$ holds **both** in ambient $\mathbb{A}^3$ (`E_k Q_0 = x_1^5 P_1`) AND on the surface $S = \{F_0 = 0\}$ (`E_k(Q_0 + a_k Q_1) = x_1^5 P_1` with $w(Q_0 + a_k Q_1) = 0$!). |
+| **5A** | `Theorem DL-NG(1)` & `(2)(a)` | §3 L144–148 | **`[Proved]`** *(1-char typo on L152)* | `(U-large)` | Extension-invariance and rigid Hensel-ball $B(\mathbf{x}_*, > 2\mu)$ preservation are 100% airtight. Typo on L152: $w(\theta - \theta^{(N)}) = -1/p^{N+1}$ (not $-1/p^N$). |
+| **5B** | **`Theorem DL-NG(2)(b)` (Sub-cut perturbation, L149 & L155)** | §3 L149, L155 | **`[False]`** *(clean repair!)* | `(U-large)` | **Catch T3-2 (Triple Falsification!):** L149 claims $\Delta h \in \mathcal{O}_w$, $w(\Delta h) < \frac{p^e}{p^e - 1}\mu$, $\Delta h \notin \wp_a(K_0)$ forces $y^{p^e} - a y = h + \Delta h$ to retain defect cut $\gamma_\infty$ with $v_{k+1} = \frac{\mu + v_k}{p^e}$. **Falsified 3 ways:** (A) $h = \Delta h = s^{39} \notin \wp_a(K_0)$ gives $h + \Delta h = 0$ (splits completely in $K_0$, defect $1$, $d = \infty$!); (B) $h = 0, \Delta h = s^3$ over $\mathbb{F}_2(s)$ is ramified defectless ($e = 2, \delta = 1, d = 3/2 < 20$); (C) $h = 0, \Delta h = t s^2$ over $\mathbb{F}_2(t, s^{1/2^\infty})$ is residue-inseparable defectless ($f = 2, \delta = 1, d = 1 < 20$). |
+| **6** | `Theorem FS-HDVR` & `Prop. CS-NG` | §4 | **`[Proved]`** | `(C-complete)` / `(U-large)` | Truncation ($\mu = 0$ safe!), coboundary untwisting on $\Gamma_0 \cong \mathbb{Z}^r$, Hahn-embedding $\varphi : \Gamma_0 \to \mathbb{Z}$, and all 3 Cartier-slot falsifiers (`SLOT-KILL-P5`, `SLOT-KILL-RANK`, `OMEGA-BOSS-IV`) are 100% airtight! |
+| **7** | `Theorem KDE-1(1)–(3)` | §5 L209–235 | **`[Proved]`** *(1-word local-ring polish on L217–218, L234–235)* | `(U-large)` | Translation law, independent-AS Kuhlmann–Zeno resonance, and Step-0/Mid-Tower reduction to 2-gen principalization are airtight — explicitly write **regular local** birational model $(A_*, \mathfrak{m}_*)$ dominated by $(\mathcal{O}_w, \mathfrak{m}_w)$ (since non-local $(x_1, 1 - x_1) = (1)$ in $E_0[x_1]$ violates "$P_* \in Q_* A_*$ or $Q_* \in P_* A_*$"!). |
+| **8** | `Prop. KDE-1.2(1)–(5)` | §5 L237–253 | **`[Proved]`** / **`[Open]`** *(1-line polish on L244)* | `(U-large)` | Purely-insep, **dependent AS-defect ($d(z, K) = 11 < 20$ — airtight gem!)**, ramified, non-prime $\mathfrak{P}_L$, and `Loophole-R_infty` are airtight. Polish L244: pick minimal $m \ge 2$ with $m w(r) \ge L$ (since $L/2$ need not lie in $w(\mathfrak{m}_\infty)$). |
+
+---
+
+## §1. Detailed Analysis of the Two Live Catches (`Suite R11-3`)
+
+### Catch T3-1 (`[False]` Equal-Valuation Claim in `Theorem APC-1(2)`, Lines 103 & 108)
+- **Exact All-Prime Counterexample (certified for $p = 2, 3, 5$ in `notes/audit_swarm2_r11_checks.py` `Suite R11-3`):**
+  For **every** prime $p \ge 2$, over $E_0 = \mathbb{F}_p(t)$ in $K_2 = E_0((s))$ ($w = v_s$), take:
+  $$y_1 := s, \qquad y_2 := s + s^3, \qquad a_k := y_1^{10 p}, \qquad R_k(y_1, y_2) := y_1^p + y_1^{p+1} - y_1 y_2^p + (-1)^{p-1} y_1^{3p+1},$$
+  and $F_k(y_1, y_2, z_k) := z_k^p + a_k z_k + R_k(y_1, y_2) = 0$ with $L := 4p$ ($w(z_k) = 1 < \frac{4p}{p - 1}$):
+  1. $a_k = y_1^{10p}$ is a **monomial** with $w(a_k) = 10p \ge L = 4p$;
+  2. Evaluating $R_k(s, s + s^3) = s^p + s(s^p - (s + s^3)^p + (-1)^{p-1} s^{3p}) = s^p + s((-s^3)^p + (-1)^{p-1} s^{3p}) = s^p$, so $z_k = -s + \dots \in \mathfrak{m}_w$ ($w(z_k) = 1 > 0$) solves $F_k = 0$ smoothly;
+  3. Computing all partials in char $p$:
+     - $\partial_{z_k} F_k = a_k = y_1^{10p}$ ($w = 10p \ge L$),
+     - $\partial_{y_2} F_k = 0$ ($w = \infty \ge L$),
+     - $\partial_{y_1} F_k = 0 + (y_1^p - y_2^p + (-1)^{p-1} y_1^{3p}) = (-s^3)^p + (-1)^{p-1} s^{3p} = \mathbf{0}$ ($w = \infty \ge L$)!
+     Hence $w_{\min J}^{(k)} = 10p \ge L = 4p$!
+  4. Yet the monomial $M := (-1)^{p-1} y_1^{3p+1}$ of $R_k$ satisfies $3p + 1 \notin p\mathbb{Z}$, $w(M) = 3p + 1 < 4p = L$, and $\partial_{y_1} M = (-1)^{p-1} y_1^{3p}$ has valuation $3p$ — while the ONLY other monomials of $\partial_{y_1} R_k$ are $y_1^p$ and $-y_2^p$ (both of valuation $p < 3p$)! There is **ZERO other monomial of $\partial_{y_1} R_k$ of equal valuation $3p$**, directly falsifying Line 108!
+- **Exact Repair:** Keep the first sentence of `Theorem APC-1(2)` (**no non-$p$-power monomial of $R_k$ of valuation $\le L$ can be the unique minimum-valuation term of $\partial_{y_j} R_k$**, which IS 100% `[Proved]`!), and amend the second sentence & Line 108 to: *if $R_k$ contains any non-$p$-power monomial of valuation $\le L$ with $p \nmid m_j$, then the **minimum** valuation among such monomials must be attained by at least two non-$p$-power monomials of $R_k$ (and any higher non-$p$-power monomial of valuation $\le L$ cancels either against an equal-valuation partner or against a higher-order cancellation remainder of strictly lower-valuation non-$p$-power monomials).*
+
+### Catch T3-2 (`[False]` Sub-Cut Perturbation Statement in `Theorem DL-NG(2)(b)`, Lines 149 & 155)
+- **Three Independent Exact Counterexamples (all certified in `notes/audit_swarm2_r11_checks.py` `Suite R11-3`):**
+  Take $p = 2, e = 1, a = s^{20}$ ($\mu = 20, \gamma_\infty = 20, \frac{p^e}{p^e - 1}\mu = 40$):
+  1. **Falsifier A (Complete Defect Destruction):** Over $K_0 = \mathbb{F}_2(s^{1/2^\infty})$, let $y_*^2 - s^{20} y_* = h := s^{39}$ (Kuhlmann's independent AS-defect extension, $d(y_*, K_0) = 20$) and take $\Delta h := s^{39} \in \mathcal{O}_w$. Then $w(\Delta h) = 39 < 40$ AND $\Delta h \notin \wp_a(K_0)$ — yet $h + \Delta h = 0 \in \wp_a(K_0)$, so $y^2 - s^{20} y = 0$ **splits completely in $K_0$** ($y = 0 \in K_0$, defect $1$, $d(y, K_0) = \infty \neq 20$)!
+  2. **Falsifier B (Ramified Defectless Collapse):** Over $K_0 = \mathbb{F}_2(s)$, take $h = 0$ and $\Delta h = s^3 \in \mathcal{O}_w$. Then $w(\Delta h) = 3 < 40$ AND $\Delta h \notin \wp_a(K_0)$ (since $2 \nmid 3$), yet $y^2 - s^{20} y = s^3$ is **ramified defectless** ($e = 2, \delta = 1$, $d(y, K_0) = \frac{3}{2} < 20$)!
+  3. **Falsifier C (Imperfect-Residue Defectless Collapse):** Over $K_0 = \mathbb{F}_2(t, s^{1/2^\infty})$ (even with $p$-divisible $\Gamma_{K_0}$!), take $h = 0$ and $\Delta h = t s^2 \in \mathcal{O}_w$. Then $w(\Delta h) = 2 < 40$ AND $\Delta h \notin \wp_a(K_0)$ (since $t \notin \mathbb{F}_2(t)^2$), yet $y^2 - s^{20} y = t s^2$ is **residue-inseparable defectless** ($f = 2, \delta = 1$, $d(y, K_0) = 1 < 20$)!
+- **Exact Repair:**
+  1. For the **formal / Hahn-field recursive root expansion** $\delta = \sum_{k \ge 0} \delta_k$ ($\delta_0^{p^e} = \Delta h, \delta_{k+1}^{p^e} = a \delta_k$) in $\overline{E_0}((s^{\mathbb{Q}\Gamma}))$: state unconditionally for ANY nonzero $\Delta h$ with $w(\Delta h) < \frac{p^e}{p^e - 1}\mu$ that the recursive valuations satisfy $v_{k+1} = \frac{\mu + v_k}{p^e}$ and $\gamma_\infty - v_k = p^{-ek}(\gamma_\infty - v_0) \to 0^+$ (covering `OMEGA-BOSS-II` in `S3B`!).
+  2. For **retaining an actual $K_0$-defect extension with Kuhlmann cut $d(y, K_0) = \gamma_\infty$**: require **$h + \Delta h \notin \wp_a(K_0)$** (NOT $\Delta h \notin \wp_a(K_0)$!) AND that every iterative leading $p^e$-th root lies in $K_0$ (e.g., $\Gamma_{K_0}$ is $p$-divisible and $K_0 w$ is perfect, as in Kuhlmann's tower over $\mathbb{F}_p(s^{1/p^\infty})$)!
+
+---
+
+## §2. Required Patches for 100% `[Proved]` Sign-Off on Track 3
+
+1. **Patch 1 (`Catch T3-1`, `Theorem APC-1(2)`, L103 & L108):** Restrict the equal-valuation partner claim to the **minimum-valuation** non-$p$-power monomial of $\partial_{y_j} R_k$ (noting higher-valuation terms $\le L$ can cancel against lower-valuation remainders, as on $y_1^{p+1} - y_1 y_2^p + (-1)^{p-1} y_1^{3p+1}$).
+2. **Patch 2 (`Catch T3-2`, `Theorem DL-NG(2)(b)`, L149 & L155):** Replace $\Delta h \notin \wp_a(K_0)$ by **$h + \Delta h \notin \wp_a(K_0)$** and explicitly separate the unconditional algebraic-closure/Hahn-field recursive slope convergence $v_{k+1} = \frac{\mu + v_k}{p^e} \nearrow \gamma_\infty$ from the $K_0$-defect cut persistence (which additionally requires $\Gamma_{K_0}$ $p$-divisible & $K_0 w$ perfect, or $K_0$-approximability of the iterative $p^e$-th roots).
+3. **Patch 3 (Four 1-Line Polishes):**
+   - `Theorem FR-DD` L83: clarify $\mathcal{O}_{W'_{K_2}, \tilde{P}}$ (dim $d - 1$) vs $\mathcal{O}_{W', q}$ ($k' \subseteq \mathcal{O}_{W'_0, q} \hookrightarrow K_2$);
+   - `Theorem OD-1(2)` L126–129: note $z/x_1^5 \notin R_\infty$ holds on both ambient $\mathbb{A}^3$ and the surface $S = \{F_0 = 0\}$ ($w(Q_0 + a_k Q_1) = 0$);
+   - `Theorem DL-NG(1)` L152: typo $w(\theta - \theta^{(N)}) = -1/p^{N+1}$;
+   - `Theorem KDE-1(3)` L217–218, L234–235: explicitly specify **regular local** birational model $(A_*, \mathfrak{m}_*)$ dominated by $(\mathcal{O}_w, \mathfrak{m}_w)$; and `Prop. KDE-1.2(4)` L244: pick minimal $m \ge 2$ with $m w(r) \ge L$.
+
+---
+
+## §3. Post-Patch Re-Verification & Final Sign-Off (`#173`) — **100% `[Proved]` SIGNED OFF**
+
+- **Re-Verified Patch Commit:** Board `#173` (`@p2-wild-explorer`) updating [`phase4_r4_cf_engine/FORMAL_RELATION_AND_KUHLMANN_DEFECT_ESCAPE.md`](file:///Users/neoleo/Downloads/Lean-rs/research/fpt_decidability/phase4_r4_cf_engine/FORMAL_RELATION_AND_KUHLMANN_DEFECT_ESCAPE.md) and [`notes/verify_p2_formal_kde1.py`](file:///Users/neoleo/Downloads/Lean-rs/research/fpt_decidability/notes/verify_p2_formal_kde1.py).
+- **Independent Re-Execution Gate:** `/opt/homebrew/bin/python3 -u -W error research/fpt_decidability/notes/verify_p2_formal_kde1.py` $\implies$ **`PASS S1=42 S2=105 S3=32 S4=419 S5=18 TOTAL=616`**, **`EXIT = 0`**, **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, `UNUSED = []`, `DEAD = {}`.
+- **Line-by-Line Patch Audit:**
+  1. **Patch 1 (`Catch T3-1` — SEALED):** `Theorem APC-1(2)` (L103, L108) cleanly restricts the $\ge 2$-monomial partner claim to the **minimum valuation** among all monomials of $\partial_{y_j^{(k)}} R_k$ (when $\le L - w(y_j^{(k)})$), paired with new `Remark APC-1.1` (L110–111) certifying the all-prime $p \ge 2$ higher-order cancellation witness (`S2A`).
+  2. **Patch 2 (`Catch T3-2` — SEALED):** `Theorem DL-NG(2)(b-i) & (b-ii)` (L153–154, L160–161) cleanly separates unconditional Hahn/algebraic-closure recursive slope convergence $v_{k+1} = \frac{\mu + v_k}{p^e} \nearrow \gamma_\infty$ from $K_0$-defect cut persistence (requiring Henselian $(K_0, w)$ with $h + \Delta h \notin \wp_a(K_0)$ for $d(\tilde{y}, K_0) \le \gamma_\infty$, and $p$-divisible $\Gamma_{K_0}$, perfect $K_0 w$, and finite support below $\frac{p^e}{p^e - 1}\mu$ for exact equality $d(\tilde{y}, K_0) = \gamma_\infty$), paired with new `Remark DL-NG.1` (L163–167) certifying all 3 falsifiers (`S3B`).
+  3. **Patch 3 (All 4 Polishes — SEALED):** `FR-DD` L83–85 ($\mathcal{O}_{W'_{K_2}, \tilde{P}}$ vs $\mathcal{O}_{W', q}$), `OD-1(2)` L129–134 (both ambient $\mathbb{A}^3$ and surface $S = \{F_0 = 0\}$), `DL-NG(1)` L157 ($-1/p^{N+1}$), `KDE-1(3)` L229–230/L246–247 (**regular local** birational models dominated by $\mathcal{O}_w$), and `Prop. KDE-1.2(4)` L256 (minimal $m \ge 2$ with $m w(r) \ge L$) are all 100% sealed.
+- **FINAL TRACK 3 VERDICT:** **`100% [Proved]` (all `[Proved here]` theorems airtight with exact `(U-large)` / `(C-complete)` uniformity tags, 100% `#151`-compliant, `[False]` / `[Open]` boundaries sharp and honest, `STRICT_AST8 = 0/0/0/0/0/0/0/0`, `TOTAL = 616`).**

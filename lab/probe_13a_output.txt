@@ -1,0 +1,26 @@
+==============================================================================
+[13A-1] EXACT STRESS-TEST OF ALL 4 SURVIVING r = 4, n = 17 K_0-RESIDUE
+        REGIMES (c2_wave12.md §2.2: S3-A, S3-B, S2, S1) OVER F_3((t))
+==============================================================================
+  Sub-Regime (S3-A) [s=3, m=1,2,3 Skew-Paired C_3==0 Wall]: 36/36 EXACT SMOOTH K_0-ZEROS!
+    (Mechanisms: m=1 [12/12] Z_0=1 hyperbolic double-elimination; m=2,3 [24/24] secondary singular zero u_0 in U -> Thm. C2-12.3(1)!)
+  Sub-Regime (S3-B) [s=3, m=0 Degenerate (q_2,q_3,q_4)|_{R_0} Wall]: 36/36 EXACT SMOOTH K_0-ZEROS!
+    (Mechanism: smooth zero w_* in R_0 of q_2|_{R_0}=0 imposes <=2 cuts on Q_1 -> Q_1|_{H_0^{(w_*)}} isotropic!)
+  Sub-Regime (S2) [s=2, H_0=K_0^{14} O(eps^2)-Fails -> O(eps^4) Quartic Blow-Up]: 32/32 EXACT SMOOTH K_0-ZEROS!
+  Sub-Regime (S1) [s=1, H_0=K_0^{15} O(eps^2)-Fails -> O(eps^4) Quartic Blow-Up]: 24/24 EXACT SMOOTH K_0-ZEROS!
+  [PASS 13A-1] GRAND TOTAL ACROSS ALL 4 SURVIVING r=4 WALL REGIMES: 128/128 SMOOTH K_0-ZEROS (0 SURVIVORS!)
+
+==============================================================================
+[13A-2] CHAR-2 r = 3, n = 13 (C_2(2, 2, 2) AT p = 2): SINGULAR ALTERNATING
+        PENCILS OVER F_2((t)) & ACCUMULATING-SUPPORT a_{sqrt(2)} LIFT OVER H
+==============================================================================
+  Part (a) Char-2 Singular Alternating-Pencil Triples (dim cap R_B in {1, 2, 3}, d_3 = 13):
+           24/24 EXACT SMOOTH K_0-ZEROS (24 closed-form F_2(t) + 0 exact F_2((t)) Artin-Schreier Hensel, full 3x3 Jacobian!)
+  Part (b) Accumulating-Support a_{sqrt(2)} Char-2 13-Var Triple Over H = F_2((t))((s^Q)):
+           Exact H-shear + char-2 s^{3/2}-minimization + 3x3 Newton-Hensel lift:
+           Original unrescaled Q_1 = Q_2 = Q_3 == EXACT 0 mod s^13 (w_c(X_0) = 1)!
+  [PASS 13A-2] Char-2 C_2(2, 2, 2) singular alternating pencils & accumulating-support lift verified!
+
+==============================================================================
+ALL PROBE 13A ASSERTIONS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC, EXIT 0)!
+==============================================================================

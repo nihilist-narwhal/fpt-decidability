@@ -1,0 +1,51 @@
+
+##############################################################################
+# PROBE 37A — ALL-DIM WALLS A & B: COMPLETE WALL-A SEAL, (a,b)-CUSP, PUISEUX
+##############################################################################
+
+==============================================================================
+PART [37A-1]: SA-37.1 (TRAP 37-1) — NON-REGULAR INTERMEDIATE U_1 / V_4 ON A_4
+==============================================================================
+    [W37-P1] Blueprint TRAP 37-1(a) REFUTED: T_2*w_0^2+w_0+T_1^2==0 => K'[[v_1,u_2]]^{V_4}=K'[[T_1,T_2]] REGULAR (emb.dim=2)!
+    [A1-W1]  True singular A_1 witness tau(v_1)=v_1*(1+d*u_2^3)^(-2): 0 order-1 invs, Z_1^2==w_0*Z_2, emb.dim=3 > 2!
+  [PASS 37A-1] SA-37.1 (TRAP 37-1 refutation + true A_1-singular intermediate V_4-quotient) verified!
+
+==============================================================================
+PART [37A-2]: SA-37.1 (THM. W37.1) — COMPLETE WALL-A SEAL ON A_4 & V_9 x| C_4
+==============================================================================
+    [W37-p2] A_4 = V_4 x| C_3 (|E|=4, 0 Gamma_0-stable order-2 subgps): Phi (2,2,1)->(2,2,0)->(2,1,0)->(0,-,-),
+             L_E in F_2[Z] (c_p=1, c_1=1), ORIGINAL singular quotient == 0 mod t^100 (dF/dY val=6)!
+    [W37-p3] V_9 x| C_4 (|E|=9, 0 Gamma_0-stable order-3 subgps): Phi (2,2,1)->(2,2,0)->(2,1,0)->(0,-,-),
+             L_E in F_3[Z] (c_p=0, c_1=1), ORIGINAL singular quotient == 0 mod t^100 (dF/dY val=11)!
+  [PASS 37A-2] SA-37.1 (Thm. W37.1) complete all-group Wall-A de-radialization verified!
+
+==============================================================================
+PART [37A-3]: SA-37.2 (THM. S37.1a) — COPRIME (a,b)-CUSP DROP & TRAP 37-2
+==============================================================================
+    [Branch-I ] (d=3,p=3,a=2,b=5, u'=2,v'=1, detJ=2): R_high!=0 -> ORIGINAL == 0 mod t^248 (v(L)=3, dF/dX_2 val=99)!
+    [Branch-I ] (d=4,p=5,a=3,b=4, u'=1,v'=1, detJ=4): R_high!=0 -> ORIGINAL == 0 mod t^790 (v(L)=10, dF/dX_2 val=350)!
+    [Branch-II] (d=3,p=2,a=2,b=5, u'=2,v'=1, detJ=1): R_high!=0 -> ORIGINAL == 0 mod t^124 (v(L)=1, dF/dX_2 val=42)!
+    [Branch-II] (d=4,p=3,a=3,b=4, u'=1,v'=1, detJ=2): R_high!=0 -> ORIGINAL == 0 mod t^302 (v(L)=4, dF/dX_2 val=120)!
+    [Branch-II] (d=4,p=3,a=3,b=5, u'=3,v'=2, detJ=2): R_high!=0 -> ORIGINAL == 0 mod t^356 (v(L)=4, dF/dX_2 val=147)!
+  [PASS 37A-3] SA-37.2 (Thm. S37.1a & TRAP 37-2) coprime (a,b)-cusp drop verified!
+
+==============================================================================
+PART [37A-4]: SA-37.2 (THM. S37.1b) — 2-STAGE PUISEUX (Z_1^2-Z_2^3)^2 - Z_2^7
+==============================================================================
+    [Puis-p2] p=2 (TRAP37-3 Frob-shift): mult 4->2->1 -> ORIGINAL == 0 mod t^130 (v(L)=2, dF/dX_2 val=60)!
+    [Puis-p3] p=3 (etale 2*I_p): mult 4->2->1 -> ORIGINAL == 0 mod t^280 (v(L)=3, dF/dX_2 val=135)!
+    [Puis-p5] p=5 (etale 2*I_p): mult 4->2->1 -> ORIGINAL == 0 mod t^740 (v(L)=2, dF/dX_2 val=360)!
+  [PASS 37A-4] SA-37.2 (Thm. S37.1b & TRAP 37-3) 2-stage Puiseux 4->2->1 verified!
+
+==============================================================================
+PART [37A-5]: SA-37.2 (THM. S37.2) — MULTI-FACE OBSTRUCTION-1 DICHOTOMY
+==============================================================================
+    [MF-p2]  p=2: Face-A aniso -> Face-B Cartier escape ORIGINAL == 0 mod t^100 (dF/dX_2 val=6);
+             Multi-coset NO ({0,1,2} mod 3 disjoint, smooth minor -L^{2*2} != 0 over K_0^alg) => V^{sm}(K)=empty!
+    [MF-p3]  p=3: Face-A aniso -> Face-B Cartier escape ORIGINAL == 0 mod t^100 (dF/dX_2 val=15);
+             Multi-coset NO ({0,1,2} mod 4 disjoint, smooth minor -L^{2*3} != 0 over K_0^alg) => V^{sm}(K)=empty!
+    [MF-p5]  p=5: Face-A aniso -> Face-B Cartier escape ORIGINAL == 0 mod t^115 (dF/dX_2 val=45);
+             Multi-coset NO ({0,1,2} mod 6 disjoint, smooth minor -L^{2*5} != 0 over K_0^alg) => V^{sm}(K)=empty!
+  [PASS 37A-5] SA-37.2 (Thm. S37.2) multi-face Obstruction-1 escape vs. global NO verified!
+
+ALL 5 SUITES IN PROBE 37A PASSED (100% ZERO-FLOAT, ORIGINAL POLYNOMIALS VERIFIED)!

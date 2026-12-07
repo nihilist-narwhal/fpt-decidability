@@ -1,0 +1,47 @@
+==============================================================================================
+PROBE 9B — C_2(3) (10-VAR CUBICS) & C_2(4) (17-VAR QUARTICS) EXACT HAHN LAB (p = 2, 3)
+==============================================================================================
+
+[9B-1] Direct Verification of Theorem 9B.1 (Torus D(u) Coset-Splitting + Rational Face P cap Q^10):
+  * p=2: Verified Theorem 9B.1 end-to-end on 3-coset irrational r (C_0=Q, C_1=sqrt2+Q, C_2=-2*sqrt2+Q, r_7-r_9=+1/3):
+    6/6 rational face q in P cap Q^10 match Fbar_r; D(u) splits mixed vertex (det_Vand != 0);
+    b'_9 = b_9 - t*s^(+1/3)*b_7 eliminates Z_9 & enlarges U_tilde (r_9 -> r_9-1/4); wrong sign s^(-1/3) explodes to mu=-2/3!
+    + Verified #94 Phi_F polarization identity literally in H[X_0..X_9] for p=2 (zero 1/2-factors!)
+  * p=3: Verified Theorem 9B.1 end-to-end on 3-coset irrational r (C_0=Q, C_1=sqrt2+Q, C_2=-2*sqrt2+Q, r_7-r_9=+1/3):
+    6/6 rational face q in P cap Q^10 match Fbar_r; D(u) splits mixed vertex (det_Vand != 0);
+    b'_9 = b_9 - t*s^(+1/3)*b_7 eliminates Z_9 & enlarges U_tilde (r_9 -> r_9-1/4); wrong sign s^(-1/3) explodes to mu=-2/3!
+    + Verified #94 Phi_F polarization identity literally in H[X_0..X_9] for p=3 (zero 1/2-factors!)
+
+[9B-1b] Smooth 10-Variable Cubics with Accumulating-Support a_{sqrt(2)} & Fractional Weights (p = 2, 3):
+  * p=2: Smooth 10-var cubic with a_{sqrt(2)} & (1, s^1/2, s^3/4, s^5/6) weights lifted to H^10 zero mod s^8 (w_c(X_0-1)=2/3)!
+  * p=3: Smooth 10-var cubic with a_{sqrt(2)} & (1, s^1/2, s^3/4, s^5/6) weights lifted to H^10 zero mod s^8 (w_c(X_0-1)=2/3)!
+
+[9B-2] Singular & SL_10-Unstable 10-Variable Cubics over H (Mission C2-1 Part A Stress Tests):
+  (a) Galois-conjugate singular pair P_+-=[+-i:1:0..0] (p=3): nabla F(P_+-)==0 verified in H[i];
+      secant line P^1(H) meets V with mult >= 4 > 3 => P^1(H) subset V(H) identically!
+  (b) Purely inseparable singular point P=[t^{1/2}:1:0..0] (p=2): forced (X_0^2+t*X_1^2)*(a*X_0+b*X_1)
+      yields EXACT H-point [b : a : 0..0] in V(H) for ANY a, b in H (incl. a_{sqrt(2)})!
+  (c) Purely inseparable deg-3 singular P=[t^(2/3):t^(1/3):1:0..0] (p=3; N_3^(0) verified 26/26 anisotropic):
+      - Subcase L_1 != 0: simple root in X_3 lifts to H^10 zero mod s^8 (w_c(X_3+t)=7/5);
+      - Subcase L_k == 0 (maximal 7-var anisotropic C_7 + a_{sqrt(2)}): smooth zero (-1,0,0,1,0,U,0..0)
+        with partial_{X_5} N_3^(0)(1,0,0) = Tr(alpha^2) = 2 != 0 lifts to H^10 zero mod s^8 (w_c(U)=1);
+      - Verified #94 char-3 ker(Phi_F) w_c-orthogonality: w_c(y_0^3 + t*y_1^3 + t^2*y_2^3) == 3*min w_c(y_k)!
+  (d) Strictly SL_10-unstable 1-PS cubic (w=(2,2,2,1,1,1,-1,-1,-3,-4)): EVERY monomial in X_6..X_9
+      has weight <= -3 < 0 => entire P^3(H) = {X_0=..=X_5=0} lies in V(H)!
+
+[9B-3] C_2(4) (17-Variable Quartics over H, p = 2) — 16-Var Anisotropic Base & Wild Cascades:
+  (a) Verified N_4 (F_16/F_2 norm) == 1 on ALL 15/15 nonzero F_2^4 vectors => G_16 = sum_{b=0}^3 t^b*N_4
+      is strictly ANISOTROPIC over H (sharp n=16 lower bound!), AND partial_{X_4} N_4(1,0,0,0) = Tr(alpha^3) = 1 != 0!
+  (b) Wild pure-square cascade F_{sq,17} = (sum Q_4 + X_17^2)^2 + s*G_16 + s^2*X_17^4 (nabla Fbar == 0!):
+      DEFEATED via 4-divisibility of Q: exact H-zero (1,1,0..0, sum_{k>=0} s^{k/4}) verified mod s^8!
+  (c) Non-pure-power wild cascade F_{wild,17} (accumulating a_{sqrt(2)}, nabla Fbar == 0 identically):
+      Block b=0 blocked by W^4 + 1 + t != 0 in K_0, YET block b=1 (X_5=1, X_8=U, X_17=1) cancels t+t=0
+      and lifts via partial_{X_8} N_4 = Tr(alpha^3) = 1 to exact H^17 zero mod s^8 (w_c(U)=1)!
+  (d) BREAKTHROUGH OBSTRUCTION FOR C_2(4) (Zorn-Maximal-Hull Stall Counterexample at d=4, p=2!):
+      F_{Zorn-stall} = (X_1*X_2+...+X_15*X_16+X_17^2)^2 + s*G_16 + s^2*X_17^4 (p=2, n=17):
+      * Lambda_0 = O_H^17 is ALREADY STRICTLY ZORN-MAXIMAL in M_{hull}(H) & M_{hull}(H_R) (F(s^{-1/8}e_1+e_2) has w_c=-1/4!),
+        with V(Fbar_0) = {0} AND nabla(Fbar_0) == 0 identically => Theorem 9B.1/#94 hull engine STALLS DEAD!
+      * YET F_{Zorn-stall} has exact H-zero (1,0..0, sum s^((2k+1)/4)), AND the non-hull SL_17 move
+        (r_1..r_4)=(-1/4,+1/4,+1/4,-1/4) creates a SMOOTH K_0-zero (partial_U=1), lifted mod s^8 (w_c(U)=2)!
+
+PROBE 9B COMPLETE — ALL THEOREM 9B.1, SINGULAR/UNSTABLE C_2(3) & C_2(4) QUARTIC TESTS PASSED.

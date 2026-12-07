@@ -1,0 +1,54 @@
+==============================================================================
+PART [20B-1]: GLOBAL K_0^x-TWIST SWEEP ON #318 W_{non-sk} & EXACT
+              r = 1, 2 COLLAPSE vs. r = 3 EXTINCTION (W_{non-sk}^{++})
+==============================================================================
+
+--- [20B-1a] Global K_0^x-Twist Sweep on #318 W_{non-sk} (9 Twists) ---
+    c = 1 [local]          | BLOCKED (infinite lacunary)
+    c = t^2                | BLOCKED (infinite lacunary)
+    c = 1 + t              | BLOCKED (infinite lacunary)
+    c = t^3                | BLOCKED (infinite lacunary)
+    c = t*(1+t^2)          | BLOCKED (infinite lacunary)
+    c = a(t)^{-1}          | BLOCKED (infinite lacunary)
+    c = t [#318]           | COLLAPSE (eps=1, K_0((s^1/2))[alpha])
+    c = a(t) [UNIV-1]      | COLLAPSE (eps=1, K_0((s^1/2))[alpha])
+    c = t*a(t) [UNIV-2]    | COLLAPSE (eps=0, PURE K_0((s^1/2))!)
+  [PASS 1a] Verified ALL 3 collapsing twists on ORIGINAL UNRESCALED W_{non-sk} mod s^18, t^44:
+            c = t (#318), universal c = a(t), AND universal c = t*a(t) -> PURE K_0((s^(1/2))) (ZERO alpha)!
+
+--- [20B-1b] DISCOVERY: r = 2 Universal Twist Collapse vs. r = 3 Total Extinction ---
+    [r=2 COLLAPSE] Pair 1: (a3, (1+t^3)*a3)             | universal c(t) hits (eps_1=1, eps_2=0) simultaneously!
+    [r=2 COLLAPSE] Pair 2: (t+t^2+t^32, t+t^5+t^10)     | universal c(t) hits (eps_1=1, eps_2=0) simultaneously!
+    [r=2 COLLAPSE] Pair 3: (t+t^3+t^4, t^2+t^3+t^7)     | universal c(t) hits (eps_1=1, eps_2=0) simultaneously!
+  [PASS 1b] SHARP PHASE TRANSITION PROVED & VERIFIED:
+            r = 2: 100% universally crushed by c = a_1 / (1 + t (h_0/(t h_1))^2);
+            r = 3 (W_{non-sk}^{++}): F_2-indep {D_1=1, D_2=1+t^2, D_3=t} kills ALL 7/7 eps-tuples & 11/11 twists!
+
+==============================================================================
+PART [20B-2]: FIBERWISE d = 1 SPECIALIZATION ON C_{lac}(x), S_{aniso},
+              AND DEPTH-2 / DEPTH-3 FROBENIUS-PARALLEL CASCADES
+==============================================================================
+
+--- [20B-2a] Fiberwise d = 1 Specialization on x-Dependent C_{lac}(x) ---
+    x = s^sqrt(2) [H_R] : ORIGINAL C_{lac}(s^sqrt(2)) == 0 mod s^(15*sqrt(2)) (84 terms)!
+    Pell q = 3/2    [H] : BOTH pure C_{lac}(s^q) (mod s^(45/2)) & mixed (s,x) family SOLVED!
+    Pell q = 7/5    [H] : BOTH pure C_{lac}(s^q) (mod s^(21)) & mixed (s,x) family SOLVED!
+    Pell q = 17/12  [H] : BOTH pure C_{lac}(s^q) (mod s^(85/4)) & mixed (s,x) family SOLVED!
+    Pell q = 41/29  [H] : BOTH pure C_{lac}(s^q) (mod s^(615/29)) & mixed (s,x) family SOLVED!
+    Pell q = 99/70  [H] : BOTH pure C_{lac}(s^q) (mod s^(297/14)) & mixed (s,x) family SOLVED!
+  [PASS 2a] Fiberwise d = 1 specialization succeeds across ALL 5/5 Pell convergents on BOTH pure & mixed C_{lac}(x)!
+
+--- [20B-2b] All-Prefix Anisotropic (B3-ii) Surface S_{aniso} (H_{alg} vs. H) ---
+    H_{alg}-prefix K=1: uncancelled odd-t obstruction at (Fraction(3, 2), 1) (0 solutions in H by Lemma 19A.0!)
+    H_{alg}-prefix K=2: uncancelled odd-t obstruction at (Fraction(63, 32), 1) (0 solutions in H by Lemma 19A.0!)
+  [PASS 2b] S_{aniso}: all-prefix anisotropic over H_{alg} (verified K=1,2), yet smooth H-point (y_*, s_0, x_{**}) verified on ORIGINAL S_{aniso} == 0 mod s_0^18!
+
+--- [20B-2c] Depth-2 (#318 Thm. 19C.1(2)) & Depth-3 Frobenius-Parallel Cascades ---
+  [PASS 2c-d2] Depth-2 Frobenius-parallel cascade (#318 Thm. 19C.1(2)) crushed by 1-step canonical p-basis peel:
+               3x3 Y-Hensel solves ORIGINAL unrescaled F_casc2 == 0 mod u^8 (v^64), t^30!
+  [PASS 2c-d3] Depth-3 Frobenius-parallel cascade (2 nested square absorptions!) crushed cleanly:
+               3x3 Y-Hensel (unit det = Y_{1,0}^4) solves ORIGINAL unrescaled F_casc3 == 0 mod u^8 (v^64), t^44!
+
+==============================================================================
+ALL PROBE 20B CHECKS PASSED (100% EXACT ZERO-FLOAT ARITHMETIC)!
+==============================================================================

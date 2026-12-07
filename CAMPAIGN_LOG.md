@@ -144,3 +144,37 @@
 
 
 
+
+---
+
+## Round 37 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R36, Projective–Kochen `K -> 1` Equivalence, Computability Audit, `SuperW30` Knockout, & Broad Computable $D = 2$ Uniformity)
+
+- **Date:** 2026-12-07
+- **Agent:** `r37-a5ord-uniformity` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R37_A5ORD_AUDIT_EQUIV_AND_W30_UNIFORMITY.md` + `lab/lab_r37_a5ord_audit_equiv_and_w30_uniformity.py` (`2,640` lines, `75` defs, `136` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r37_a5ord_audit_equiv_and_w30_uniformity.py` $\implies$ **`LAB_R37_A5ORD_AUDIT_EQUIV_AND_W30_UNIFORMITY_PASS s1=4 s2=4 s3=3 s4=3 total=14`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 45/45` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Audit of Round 36 (`CONDITIONAL PASS`, 4 genuine catches `R36-C1`–`R36-C4`, 100% constructively patched, zero fatal flaws in core theorems):**
+   - `R36-C1` (CRITICAL/MODERATE): Refuted R36 `Thm 1.1(3)` 1-line `W13-WildAS` slice kill via live smooth $\mathbb{F}_2[[t]]$-point in the outer cancellation band $0 < \tau < \gamma$ (`v(g) = 10 < 16 = 2\gamma`); patched to inner band + `Thm S5(4)`. Nonlinear `Thm 1.1(1)` stress-tested and confirmed sound.
+   - `R36-C2` (MODERATE): Refuted direct $k_q = 1$ on Wave 46 contracted Artin–Winters Type `(d1)` curves ($Q(x_1, x_2) + \dots = t^{2\gamma+1}$); patched via constructive Zariski-local $\pi_\gamma$-weighted blowup restoring $k_q = 1$ everywhere at $D = 1$.
+   - `R36-C3` (MINOR/MODERATE): Fixed dim-$2 \to 1$ birational slip on `W13-Empty` (non-degenerate rational map OR birational Segre $\mathcal{C} \times \mathbb{P}^1$) + added explicit $(r, B_{\mathrm{mult}})$ and smooth-open hypersurface scope in Patched `Def 3.2*`.
+   - `R36-C4` (MINOR): Proved `W30-AnisoEmpty` $\beta \ge 2$ sharpness (live $\mathbb{F}_3((t))$-root at $\beta = 1$) + patched strict $0 \le a < k_q$ absorption & symbolically verified all `3` strata (`52/52` $\mathbb{F}_3$-points); independently verified `R36 Thm 2.3(2)` (`D_t` + norm-1 continuity + exact `1/m`) and generalized `S_N^{\mathrm{guard}}` to arbitrary non-power-of-2 / nonstandard $\beta$ across all `4` strata.
+2. **Part 2 — `Theorem A` (`PROJ-ORD-KOCHEN-EQUIV`), `Corollary A.1` (`K -> 1` Collapse), & `Theorem B` (`THREE-LEVEL-COMPUTABILITY-AUDIT`):**
+   - **`Theorem A` & `Cor A.1` (ZERO Krull, ZERO RoS, ALL $D \ge 1, p \ge 2$, arbitrary-rank `(A1)`):** Constructively proves **Projective `(D-ORD-t^k)` $\Longleftrightarrow$ $1 \in t R_\gamma^{\mathrm{alg}}(K^*(Y))_{\mathrm{loc}}$ ($\Longleftrightarrow 1 = t R \in t R_\gamma^{\mathrm{alg}}$) $\Longleftrightarrow$ Projective `(D-ORD-t^1)` (`K = 1` ALWAYS!)** via explicit elementary compilers (`C4` chart tournament + Lagrange $\ell_c$ in Dir. 1; Segre $\overline{Y} \times (\mathbb{P}^1)^{r+N}$ in Dir. 2), plus Global Reduction mod $F$ and 4-line `Thm S1` guard pullback $X_i \in R_\gamma^{\mathrm{alg}}(K^*(Y_{\mathrm{guard}}))_{\mathrm{loc}}$. Verified live by exact `frf_eq` on `W13-Empty` and 2D `W30-AnisoEmpty`.
+   - **`Theorem B` (Strict Logic Honesty):** Separates Level 1 (pointwise RoS $\implies \mathrm{Th}_\exists$ only), Level 2 (non-constructive uniformity $\implies$ complete model-complete $T_{\mathrm{ord}}(f) \equiv \mathrm{Th}(\mathbb{F}_p((t)), t)$, NOT yet r.e. decidable!), and Level 3 (full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ decidability $\Longleftrightarrow$ computable bound $g(D, d, p)$ $\Longleftrightarrow$ provability from an already-r.e. sound subtheory $T_0$).
+3. **Part 3 — `Theorem C` (`SuperW30` Knockout), `Theorem D` (5 Broad Computable $D = 2$ Classes), & Honest 3-Wall Isolation:**
+   - **`Theorem C`:** Crushes `W30-CurvedAniso`, `W30-CoupledE`, and combined `SuperW30` across ALL odd $p \ge 3$ and ALL arbitrary nonstandard $\beta \ge 2$ via explicit $\beta$-independent `(D-ORD-t^k)` models ($k_q \le p + 1$, `7/7` strata) + `Thm S1` infinity sealing (live unbounded Hensel roots exhibited for unguarded versions). Exhaustively audited on `676` $\mathbb{F}_3$-points, `21/21` special-fiber $\mathbb{F}_3$-points, and `775` $\mathbb{F}_5$-points ($p = 5$, $k_q \le 6$).
+   - **`Theorem D`:** Computable uniform `(D-ORD-t^1)` bounds ($K = 1$) across 5 broad $D = 2$ classes: `(D1)` all $\Delta_1$-smooth hypersurfaces, `(D2)` ALL smooth quadratics ($M_0 = 3, B = 2, K = 1$, all $p \ge 2$) & smooth cubics ($p \ge 5$), `(D3)` ALL tame cyclic covers $W^m = b(X_1, X_2)$ ($\deg b < p, p \nmid m$) & $W$-monic depressed cubics ($p \ge 5, \deg P \le 3$), `(D4)` quad/cubic-base constant-$a_0$ AS surfaces, AND **`(D5)` NEW**: ALL disguised multi-channel pure-$p$-th-power constant-$a_0$ AS surfaces $W^p - a_0 W = L(Z_*) + c_0 + \sum_{r=1}^{p-1} t^r G_r^p$ (**ALL $p \ge 2$, ALL degrees $d, d_Z \ge 1$, arbitrary nonstandard $a_0$!**) proved inside r.e. $T_{\mathrm{imp}}$!
+   - **Honest 3-Wall Isolation at $D = 2$ (`[Open]`):** `(O-I)` wild variable-$a(X_1, X_2)$ crossing AS ($\deg a \ge p$, with live sub-leading $t^0$-cancellation self-catch on $S_N^{\mathrm{varA}}$), `(O-II)` constant-$a_0$ AS with below-critical mixed remainder $S(X_1, X_2) \not\equiv 0$ (live $p = 3$ witness), and `(O-III)` wild $d \ge p$ conic bundles at nonstandard depth ($\Psi_{\mathrm{box}}^{\mathrm{div}(2)}(2, d \ge p, p)$) & general $d \ge 4$ non-AS surfaces.
+
+### Strict Anti-Creep Odds Ledger (Wave 37)
+
+| Target | W0 | R33 | R34 | R35 | R36 | **R37 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `78%` | `79%` | `80%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `90%` | `91%` | `92%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — while `Theorem A` (`K -> 1` + exact Zero-Krull equivalence), `Theorem C` (`SuperW30` knockout), and `Theorem D(5)` (all-degree, all-prime pure-$p$-th-power AS inside $T_{\mathrm{imp}}$) seal major structural ground and validate R36 cleanly, `Theorem B` clarifies that non-constructive `(A5)_D^{\mathrm{ord}}` uniformity does NOT yet yield r.e. decidability and three explicit `[Open]` $D = 2$ walls `(O-I)`–`(O-III)` plus lifting $D = 2 \to D \ge 3$ remain open!)*

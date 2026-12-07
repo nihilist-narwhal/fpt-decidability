@@ -73,3 +73,39 @@
 
 *(Anti-creep rationale: Held to `+1%` pending independent hostile referee verification of R34's `Thms 1.1–3.2` — especially `Thm 2.3(1)` `K-Hull` + `T17-AllDeg-UKP2` compatibility — in Round 35!)*
 
+---
+
+## Round 35 (Single-Agent `gemini-4-neon-xhigh` — Ruthless Hostile Audit of R34 + All-$n$ $m = 1$ Kill + `ZR_D <=> H_D^{plain, cof}` Crown Bridge + Generalized `Q_m^p` Collapse)
+
+- **Date:** 2026-12-07
+- **Agent:** `r35-zr-alln-auditor` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R35_AUDIT_R34_AND_ALLN_ZR_CURVE_SURFACE.md` + `lab/lab_r35_audit_r34_and_alln_zr_curve_surface.py` (`1,975` lines, `54` defs, `128` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r35_audit_r34_and_alln_zr_curve_surface.py` $\implies$ **`LAB_R35_AUDIT_R34_AND_ALLN_ZR_CURVE_SURFACE_PASS s1=5 s2=3 s3=4 s4=4 total=16`** (`EXIT = 0`, `3.22s`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 66/66` (`BAD = []`)**.
+
+### Part 1 — Phase-B Hostile Audit of Round 34 (`5` Real Catches `R34-C1..C5` + Char-$p$ Curve Catch `R35-T3-NS`, ALL Patched; Zero Fatal Flaws)
+- **CLEAN PASS:** `R34 Thm 1.1` (all 3 patches on `G1 Thm 2.1`), `R34 Thm 1.2` (`ABHYANKAR-CODIM1-PROJECTION-KILL`, zero `(A2)` needed!), `R34 Cor 1.3`, `R34 Thm 2.1`, `R34 Thm 2.2(1)`, `R34 Thm 2.4(1,3)`, `R34 Thm 3.1(2)` (`24/24` dense non-monic Laurent fuzz evals across both $\pm\sqrt{P}$ sheets), `R34 Thm 3.2`.
+- **Patched Catches:**
+  - `R34-C1a/b` (CRITICAL on `Thm 2.3(1)`): `K-Hull` gives $\widetilde{L} \models \text{(A1)}$ (not $n$-var `(A2)–(A4)`), patched via component audit proving `T17-AllDeg-UKP2` uses only `(A1)` on $K_2$; non-monic `F = t^2 Y^2 - 1` trap patched via exact 2-case shear + Hensel–Weierstrass reduction.
+  - `R34-C2` (`Thm 2.2(2)`): literal set equality $a S_\alpha = b S_\beta + c$ patched to Dedekind cut equality $\downarrow(a S_\alpha) = \downarrow(b S_\beta + c)$.
+  - `R34-C3` (`Thm 2.2(3)`): proved $2\bar w(\partial_X F(\alpha, \beta)) \notin \mathcal{S}_\Psi$ at $n = 2$ (1-var tie-avoidance), and exhibited explicit $n = 3$ counterexample $P = (Y - Z + \pi_{\omega_1}) X + \pi_{3\omega_1} G(Y, Z)$.
+  - `R34-C4` (`Thm 2.4(2)`): refuted naive $M_s^{\mathrm{alg}}$ defectlessness via `Thm NH-1(1)` / `Thm 46S.2`, patched cleanly via explicit transcendental-type elimination.
+  - `R34-C5` (`Thm 3.1(1)`): sharpened Hensel band $(p/(p-1)a, 2a]$ and $p \ge 5$ knee $\lfloor a/(p-1) \rfloor$.
+  - `R35-T3-NS` (Char-$p$ curve catch): regular non-smooth normal projective models (e.g. $Y^2 = X^3 + t$ in char 2) segregated cleanly to mult-$\ge 2$ Type `(d2)` in `(A5)^reg`.
+
+### Part 2 — Grand All-$n$ Theorems (`Theorems A, B0–B3, C`, `[Proved here]`)
+1. **`Theorem A` (`ALL-N-CURVE-STRATUM-M1-KILL`):** Over **`(A1) + (A5)^reg` ALONE** (ZERO `T17`, ZERO `(A2)/(A3)/(A4)`!), kills **100% of ALL $m \le 1$ curve strata across ALL $n \ge 2, d \ge 1, p \ge 2$** — giving a **5-line proof of $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p) < \infty$** (ALL $d, p$!) and pinching **100% of $n = 3$** to 2D surfaces $(m = 2, s \in \{0, 1\})$!
+2. **`Theorem B0` (`ALL-N-STANDARD-JACOBIAN-STRATUM-KILL`):** Pure `(A1)` alone kills EVERY phantom valuation across ALL $n, d, p, m, s$ with $\bar w(\partial_{X_k} F(\bar{\mathbf{X}})) \in \Delta_1$.
+3. **`Theorem B1` & `Theorem B2`:** Perturbation $\tilde z_1 = z_1 + \pi_\beta u_1$ makes every $(m = 2, s = 1)$ fibration generically smooth and kills all fiber-Hensel-exceeding & base-slice-deformable ($2 J_W < \gamma_1$) surfaces; All-$n$ `(A2)` forces mixed-sign Dedekind lock and breadth max-matching $\max_P \Delta(S_k) = \max_N \Delta(S_l)$, killing 100% of pairwise-distinct immediate breadths across all $n \ge 2$.
+4. **`Theorem B3` (Crown-Jewel Bridge to `Theorem HP-3`):** Over pure `(A1)` alone, proves **`ZR_D(K*) <=> H_D^{plain, cof}(K* \subseteq \widetilde{L})`** (and `ZR_D^{imm} <=> H_D^{plain, imm}`) for **ALL $D \ge 1$**, dropping `HP-3(2)` by **ONE FULL DIMENSION** ($\mathcal{H}_{n-1}^{\mathrm{plain, cof}} \implies \Phi^{\mathcal{O}}(n, d, p) < \infty$) with **ZERO `(R4)`**!
+5. **`Theorem C` (All-$m$ `Q_m^p` 1-Shift Collapse):** Generalizes `R34 Thm 3.1` to ALL $m \ge 2, p \ge 2, D_X \ge p$ via companion matrix $M_{H_1}(P)$ & cyclic Frobenius permutation + complete **6-var Formal-Rank-2, 2-Switch, 3-Leaf, ZERO-`C2`, ZERO-Basepoint Zero-Krull Certificate** for cubic $Q_3^2$ (`m=3, p=2, D_X=4`, `20` live Laurent evals, live unbounded root).
+
+### Strict Anti-Creep Odds Ledger (Wave 35)
+
+| Target | W0 | R31 | R32 | R33 | R34 | **R35 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `75%` | `77%` | `78%` | `79%` | **`80%` (`+1%`)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `86%` | `89%` | `90%` | `91%` | **`92%` (`+1%`)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ (Phase 1) + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+

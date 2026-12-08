@@ -398,3 +398,39 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: First `+1%` bump after SEVEN consecutive HOLD rounds R36–R42! Earned by: (i) Phase-B sealing of R42's universal wild Weierstrass $e = p$ engine (`R42-C1`) and implicit AS tubes (`R42-C3`), (ii) one unified proof doubling the unconditional all-odd-$p$, all-$p \nmid m$ cyclic-cover ceiling all the way through $1 \le d \le 2p - 1$ (`Prop 2.0`, `Thm 2.1`, `Cor 2.2`), and (iii) crushing `B2-2p` inside full r.e. `T_imp` across $R_* \equiv 0$, $\operatorname{Res}_V \equiv 0$, all non-cancelling $R_*$, and 100% of $\deg_V R_* = 0$ at $p = 3, d = 6$! Still leaves a disciplined `7%` for the remaining hard walls `B2-2p-CoupTie`, `B4-tower`, general non-cyclic $D = 2$ surfaces, and Wall 2 `B5` $D \ge 3$.)*
+
+---
+
+## Round 44 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R43 & Pole-Free Multi-Edge Walk, Closing All $U$-Independent `B2-6-CoupTie` Sextics, Smashing `B4-tower` via Birational Triangular Tubes, & First Architectural Strike on Wall 2 `D = 3`)
+
+- **Date:** 2026-12-08
+- **Agent:** `r44-b2-6-b4tow-d3` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R44_AUDIT_R43_AND_B26_B4TOWER_D3.md` + `lab/lab_r44_audit_r43_and_b26_b4tower_d3.py` (`2,621` lines, `66` defs, `183` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r44_audit_r43_and_b26_b4tower_d3.py` $\implies$ **`LAB_R44_AUDIT_R43_AND_B26_B4TOWER_D3_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 37/37` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 43 (`CONDITIONAL PASS`, `3/3` critical/moderate catches `R43-C1`–`R43-C3` permanently sealed):**
+   - **`R43-C1` (CRITICAL–MOD, `R43 Prop 2.0` Step 3 + `Thm 3.1(2)`):** Refuted H-J cones live via massive poles (`-35, -140, -50`) on $V^9 + U_s V^6 + t^{300}$ ($p = 5, e = 9$) and `Thm 3.1(2)` global scope via $G = V^2 - t^3, B_1 = 2 G V^2 + t^6$ ($B_1(0) = t^6$); **permanently replaced H-J cones with the Fixed-Newton-Polygon Multi-Edge Walk** (ZERO H-J cones, ZERO poles, automatic $\ge 1$ $\mathbb{Z}$-group band margin!), sealing `R43 Prop 2.0`, `Thm 2.1`, and `Cor 2.2` (`1 <= d <= 2p - 1`, ALL odd $p \ge 3$, ALL $p \nmid m$) cleanly!
+   - **`R43-C2` (CRITICAL–MOD, `R43 Thm 3.3` Subcase C2-b):** Refuted automatic deg-2 break via live Eisenstein-irreducible cubic $V^3 + t^{10} V^2 + t^{15}(1 + t) - t^{100}$; permanently sealed via Case C2-b-1 ($2\tilde v(c_1) < \tilde v(e_2) + \delta_2 \implies$ exact root $\xi_0 \in \mathcal{O}_{M^{\mathrm{alg}}} \implies b = 0$, `R35 Thm A`) vs. Case C2-b-2 (deg-2 Genus-0 Conic Drop, plus $\pi_k$ for arbitrary rank).
+   - **`R43-C3` (MINOR–MOD):** Repaired dropped higher terms and full tuples in `R43 Boss 1` & `Boss 3`.
+2. **Part 2 — Closing All $U$-Independent `B2-6-CoupTie` Sextics (`Theorem 2.1`):**
+   - **100% Full-$T_{\mathrm{imp}}$ closure of ALL $U$-independent $R_*(V)$ `B2-6-CoupTie` sextics at $p = 3, d = 6$** (smashing R43's `b_{true-coup}` & all arbitrary-$\beta$ generalizations via linear/quadratic/generalized non-monic `P3-EXACT-C2-KILL` + unbounded-$\xi_3$ factorization + Genus-0 Conic Drop in $U$!), plus all-odd-$p$ closure for constant-lead linear $R_* = r_1 V + r_{\mathrm{const}}(U)$ and degree-$\le 2$ stereographic conic parametrization of $-c_6 S^2 = R_*(U, V)$ over a 1D curve $Z_{\mathrm{con}} \to \mathbb{A}^1_U$.
+   - Isolated the exact surviving residual cores: strictly bi-variate **`B2-6-BiCoupTie`** (live `729/729` witness `b_{bicoup}`) at $p = 3, d = 6$, and the **genus-$\frac{p-3}{2} \ge 1$ hyperelliptic fiber** $W^2 = A G_{p-1}(V)$ over $M = K^*(z_2)^h$ at $p \ge 5, d = 2p$.
+3. **Part 3 — SMASHING `B4-tower` via Birational Triangular Implicit Tubes (`Theorem 3.1` & `Corollary 3.2` — `p^L -> p + 1 + D_0`, Pure `(A1)`!):**
+   - Proved **100% birational** triangular collapse (ZERO finite cover, 100% immune to `R38 Thm 4.3`!) for ALL rational-back-substitution depth-$L$ AS towers (ALL $p \ge 2, L \ge 1$) + **Prime-Degree 2-Level Rigidity (`Cor 3.2`)** proving even nonlinear 2-level AS towers ($V_2^p - V_2 = U V_1^2$) are 100% birational!
+   - Live knockouts at $p = 3, L = 2$ (`9 -> 3` / `18 -> 5`, raw 5-var `frf_eq` + 6-leaf `C4(Z_2/U)` `frf_eq` + `(D-ORD-t^1)`), $p = 5, L = 2$ (`25 -> 5` / `50 -> 7`, raw 5-var `frf_eq` + `750 + 150` `(D-ORD-t^1)`), depth-3 `27 -> 4` tower, and honest purely inseparable `R38 Thm 4.3` boundary $Z^3 = U + t V^3$.
+4. **Part 4 — Hostile Crucible & First Architectural Strike on Wall 2 (`D = 3`, `Theorems 4.1–4.2`):**
+   - Arbitrary-$\beta$ `(D-ORD-t^1)` knockouts (`3/3` global pullbacks, unit-empty Frobenius-$p$ tie blowups, live unbounded roots mod $t^{36}$) on BOTH `B2-6-CoupTie` ($p = 3, d = 6$) and `B2-10-CoupTie` ($p = 5, d = 10$).
+   - **`Theorem 4.2(1)` (`ALL-D-PURE-A1-WILD-EP-REDUCTION`):** Unconditional **ALL-DIMENSION ($D \ge 1$)** pure-`(A1)` reduction from Wild Weierstrass $e = p \to$ Tame $e < p$ on $\mathcal{O}_{K^*}^D$ (ALL odd $p \ge 3$, ALL $p \nmid m$, **ZERO `(A2)`, ZERO `UKP_{D-1}`, ZERO `RoS`!**), plus exact $D = 3, p = 3, d = 3 \to \deg 6 = 2p$ discriminant bridge (`Thm 4.2(2)`).
+   - **First 3D Wild Conic-Bundle Boss (`D = 3, n = 4`, `S_{3D-AS, 3, beta}`):** `1,458/1,458` triples, live unbounded Hensel root mod $t^{36}$, **LITERAL RAW 6-VAR `frf_eq`**, `3/3` global pullbacks on $\mathbb{P}^2_{[P_1 : P_2 : \pi_\beta]}$, and complete $\beta$-independent `(D-ORD-t^1)`!
+
+### Strict Anti-Creep Odds Ledger (Wave 44)
+
+| Target | W0 | R40 | R41 | R42 | R43 | **R44 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `80%` | `80%` | `81%` | **`81%` (HOLD)** | **`93%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `92%` | `92%` | `93%` | **`93%` (HOLD)** | **`93%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `93% / 81%` (`+0%`) pending Phase-B audit of R44's Multi-Edge Walk, `Thm 2.1`, `Thm 3.1`, and `Thm 4.2` in Round 45 — note Round 44 permanently repaired R43's H-J cone poles & C2-b cubic gap, smashed `B4-tower` (`p^L -> p+1`), closed all single-var `R_*` at `p = 3, d = 6`, and achieved the first pure-`(A1)` all-$D$ wild $e = p \to e < p$ reduction + 3D boss knockout!)*

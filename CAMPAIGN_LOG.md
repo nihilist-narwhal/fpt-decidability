@@ -364,3 +364,37 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) pending Phase-B audit of `R42 Thms 2.1, 3.1–3.3` in Round 43 — note that `Thm 3.1` (`e = p` universal wild closure) immediately unlocks a unified all-odd-$p$ attack on ALL $d < 2p$ AND deploying full r.e. `T_imp` (`(A1)+(A2)+(A5)_1^{\mathrm{reg}}`) straight at `B2-2p` (`Orbit c L^{2p}`)!)*
+
+---
+
+## Round 43 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R42, Unified All-Odd-`p`, All-`d < 2p`, All-`p \nmid m` Cyclic-Cover Closure, & Full-`T_imp` Breach of `B2-2p`)
+
+- **Date:** 2026-12-08
+- **Agent:** `r43-all-lt2p-and-b2-2p` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R43_AUDIT_R42_AND_ALL_LT2P_B2_2P.md` + `lab/lab_r43_audit_r42_and_all_lt2p_b2_2p.py` (`2,765` lines, `75` defs, `189` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r43_audit_r42_and_all_lt2p_b2_2p.py` $\implies$ **`LAB_R43_AUDIT_R42_AND_ALL_LT2P_B2_2P_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 71/71` (`BAD = []`)** *(coordinator fixed 1 filename link typo on L8)*.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 42 (`CONDITIONAL PASS`, `3/3` catches `R42-C1`–`R42-C3` patched & verified; core `R42 Thm 2.1`, `Thm 3.1` wild `e = p` engine, `Thm 3.3` `9\gamma` Sylvester + deg-$2p$ square-root depression, & `Thm 4.1` bosses SEALED SOUND!):**
+   - `R42-C1` (MODERATE, `R42 Thm 3.1`): Patched symmetric double-collar excision $\{1 \le v(X_1) \le k\}$ + $\{1 \le v(X_2) \le k\}$, exact annulus width cap $\le p(m - 1) + m \in \Delta_1$ (refuted previous $\frac{b_r}{a_r} s + 1$ live at $p = 7, m = 4$), and Subcase B $v_0 \ge p$ (refuted $v_0 \le p$ live at $p = 7, m = 3, s = 2$).
+   - `R42-C2` (MODERATE, `R42 Thm 3.2` Subcase 2C): Patched Cone B $e_{\min} < p + 2$ drop, $\rho(T_2) = 1$ ($v_0 = p + 1$ odd-$T_2^{p+2}$ simple-root forcing & $v_0 = p$ via patched `Thm 3.1`), and $b_r = 1$ `Case (a)` transition collars via `(A2)`.
+   - `R42-C3` (MINOR–MOD): Fixed defect-crossing AS exponent to exact $-\frac{p^{j+1}-1}{p-1}$ and repaired simplified verifier checks in `R42 check_2c` (`900`), `Boss 2` (`486`), & `Boss 3` (`265`).
+2. **Part 2 — GRAND UNIFIED ALL-ODD-$p$, ALL-$1 \le d \le 2p - 1$, ALL-$p \nmid m$ CLOSURE (`Prop 2.0`, `Thm 2.1`, `Cor 2.2` — Pure `(A1) + (A2)` $\subseteq T_{\mathrm{imp}}$!):**
+   - **ONE unified proof** closing **$\Psi_{\mathrm{box}}^{\mathrm{div}(m)}(2, d, p) < \infty$ UNCONDITIONALLY** (plus computable Level-3 `(D-ORD-t^1)` bounds $g_{\mathrm{cyc}}(2, d, p, m) < \infty$) for **EVERY odd prime $p \ge 3$**, **EVERY degree $1 \le d \le 2p - 1$**, and **EVERY $m \ge 2$ with $p \nmid m$**!
+   - Replaces all degree-by-degree casework via $p^2$-ball $M_0 = D_0$ reduction + $(U^p V - U V^p) \ge 3$ simple-root theorem + unimodular Noether shear $\to$ `Prop 2.0` strong induction on Weierstrass $V$-degree $e \le \deg_V \le 2p - 1$ ($e < p$ `Lem 3.1*`, $e = p$ patched `R42 Thm 3.1`, $p + 1 \le e \le 2p - 1$ via $H_1 = D_V^{(e-1)}$, $2 e > 2p - 1 \implies r = 1$, Bézout zero-`P_bad` $D_0$, and H-J fan drop $e \to \le e - 2$!).
+3. **Part 3 — Full-$T_{\mathrm{imp}}$ Assault on `B2-2p` (`d = 2p`, `Orbit c L^{2p}` = $c_{2p} Q_*^2 + R_*$, `Theorems 3.1–3.3`):**
+   - **`Thm 3.1`:** 100% closure of $R_* \equiv 0$ (ALL odd $p$, ALL $d = 2e$, literal raw `frf_eq` 2-switch lift) + $\operatorname{Res}_V(Q_*, R_*) \equiv 0$ ($p = 3, d = 6$ 100% closed & all $\deg_V \gcd \le 2$).
+   - **`Thm 3.2`:** 100% closure of ALL 2-power-free $t^{r_0} R_*$ without cancelling ties — **SMASHING BOTH R42 coupled witnesses** ($p = 3, d = 6$ via literal 6-leaf 5-var `frf_eq`, AND $p = 5, d = 10$!) + `ALLN Thm 1.5` simple-root tube excision.
+   - **`Thm 3.3`:** **100% full-$T_{\mathrm{imp}}$ closure of ALL $\deg_V R_* = 0$ `B2-6-Core` sextics at $p = 3, d = 6$** (including ALL wild cancelling ties!) via cofinal `Master Corollary T17-AllDeg-UKP2` + 3-case `P3-EXACT-C2-KILL` + Genus-0 Conic Drop to `R35 Thm A` (plus Possibilities A, B, C1, and standard-depth C2 for ALL odd $p \ge 3$!), isolating the single minimal surviving $p = 3, d = 6$ micro-core **`B2-6-CoupTie`** (live `729/729` witness $t((V^3 - t^8 U)^2 - t^6 + t^7(2 - V^2))$).
+4. **Part 4 — Hostile Crucible (`Theorem 4.1`, 3 Bosses):** Uniform $\beta$-independent exact **`(D-ORD-t^1)` ($k_q = 1$ EVERYWHERE!)** + all genuine zero-pole global pullbacks + live unbounded roots mod $t^{36}$ + guards on Boss 1 ($p = 5, d = 9 = 2p - 1$), Boss 2 ($p = 3, d = 6 = 2p$ coupled `B2-6-Core`), and Boss 3 ($p = 5, d = 10 = 2p$ coupled `B2-2p`).
+
+### Strict Anti-Creep Odds Ledger (Wave 43)
+
+| Target | W0 | R35 | R40 | R41 | R42 | **R43 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `80%` | `80%` | `80%` | **`81%` (`+1%`)** | **`93%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `92%` | `92%` | `92%` | **`93%` (`+1%`)** | **`93%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: First `+1%` bump after SEVEN consecutive HOLD rounds R36–R42! Earned by: (i) Phase-B sealing of R42's universal wild Weierstrass $e = p$ engine (`R42-C1`) and implicit AS tubes (`R42-C3`), (ii) one unified proof doubling the unconditional all-odd-$p$, all-$p \nmid m$ cyclic-cover ceiling all the way through $1 \le d \le 2p - 1$ (`Prop 2.0`, `Thm 2.1`, `Cor 2.2`), and (iii) crushing `B2-2p` inside full r.e. `T_imp` across $R_* \equiv 0$, $\operatorname{Res}_V \equiv 0$, all non-cancelling $R_*$, and 100% of $\deg_V R_* = 0$ at $p = 3, d = 6$! Still leaves a disciplined `7%` for the remaining hard walls `B2-2p-CoupTie`, `B4-tower`, general non-cyclic $D = 2$ surfaces, and Wall 2 `B5` $D \ge 3$.)*

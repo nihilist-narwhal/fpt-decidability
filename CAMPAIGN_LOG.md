@@ -218,3 +218,42 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — Round 38 sealed R37 cleanly (`5/5` catches patched), lifted `Thm D(5)` to ALL $D \ge 1$ (`Thm 2.1`), eliminated 100% of immediate & base-valuation wild cyclic covers inside r.e. $T_{\mathrm{imp}}$ (`Thm 3.1`), and uniformly crushed wild bosses across all three walls `(O-I)`–`(O-III)`, while honestly ruling out de Jong/Temkin alterations (`Thm 4.3`) and leaving the 4 $D = 2$ micro-cores plus the $D = 2 \to D \ge 3$ computable-uniformity wall genuinely open.)*
+
+---
+
+## Round 39 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R38, Pure-$T_{\mathrm{imp}}$ Assault on `(O-III)'`, Hahn/Independence No-Go Barriers, & Wild Conic-Bundle Crucible)
+
+- **Date:** 2026-12-07
+- **Agent:** `r39-o3-timp-vs-indep` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R39_AUDIT_R38_AND_O3_TIMP_VS_INDEP.md` + `lab/lab_r39_audit_r38_and_o3_timp_vs_indep.py` (`2,441` lines, `73` defs, `120` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r39_audit_r38_and_o3_timp_vs_indep.py` $\implies$ **`LAB_R39_AUDIT_R38_AND_O3_TIMP_VS_INDEP_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 56/56` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 38 (`CONDITIONAL PASS`, `5/5` genuine catches `R38-C1`–`R38-C5`, all patched & verified; core `Thm 3.1(1)–(3)` & `Thm 2.1(1)` sealed sound):**
+   - `R38-C1` (CRITICAL `[False]`): Refuted `R38 Thm 4.1(2)`'s odd-$p$ projective equation (`[P:Q]=[W:H^p]` fails pullback for all $p \ge 3$, and $t^5$ breaks at $p \ge 7, \beta = 2$); patched to exact all-$p$ pullback `[P:Q] = [W : H^{p-1}]` with $\widehat{H}^{p(p-1)}$ ($k_q \in \{1, p(p-1), p(p-1)+1\}$) and sharp $\beta \ge \lceil(p^2-p-4)/(2p+1)\rceil$.
+   - `R38-C2` (MODERATE): Refuted `R38 Thm 2.2` L137's $\mu_\nabla(S) = \mu_\nabla(\widetilde{b})$ via live $\partial_{X_1}(S + E) \equiv 0$ cancellation ($p = 3, \alpha = 18$); patched to $\mu_\nabla(\widetilde{b})$.
+   - `R38-C3` (MODERATE): Patched `R38 Thm 2.3` `check_2d` (`[P:V:t^2]` $P$-chart fails `(D-ORD-t^2)`, misidentified `Z0_1 = 0`, skipped pts) via iterated $t$-blowups.
+   - `R38-C4` (MINOR–MOD): Restricted `Thm 2.1(2)` to nonzero channels $I_{\mathrm{nz}}$ + verified live $p = 5$ 3-channel tournament cycle remainder $V_1+V_2+V_3+t E_{\mathrm{cyc}} = 1$ + Case-1 `frf_eq`; scoped `Thm 3.1(4)` accurately to drop-while-$p$-power.
+   - `R38-C5` (MINOR–MOD): Refuted $T^e = t u$ in `R37-C2b` via separable wildly ramified $Y^p + t Y^{p-1} - t = 0$ ($p \in \{2, 3, 5\}$), patched via general **Eisenstein** `(D-ORD-t^1)`; verified missing `S_{OIII-box5}^*` `(D-ORD-t^2)` + guard cert.
+2. **Part 2 — Pure-$T_{\mathrm{imp}}$ Assault on `(O-III)'` (`Prop 2.1`, `Lem 2.2`, `Thms 2.2–2.5`):**
+   - `Prop 2.1`: Exact purity $\mathbb{Q}\Gamma_{K^*} \cap \Gamma_{\widetilde{L}} = \Gamma_{K^*}$ (0 rational torsion over $\Gamma_{K^*}$) + pure-`(A1)` 1-var `UKP_1` distance bound.
+   - `Thm 2.2` & `Lem 2.2`: At $m = 2$, $m_* = 2, S_{\alpha_i}^- < \gamma_W$, and $\Delta_1$-Hessian $Q_{\mathrm{Hess}}^{(\Delta_1)}$ cannot represent any nonzero square in $\mathbb{F}_p((t))$; 1-line composite kill.
+   - **`Thm 2.3`:** Multi-channel pure-$p$-power degree drop $d \to \lfloor d/p \rfloor$ across ALL $p$ channels over pure `(A1)`, AND **100% closure of ALL $\nabla b \equiv \mathbf{0}$ degree-$p$ wild cyclic covers (ALL $p \ge 2, p \nmid m$)** inside `(A1)+(A5)_1^{\mathrm{reg}}` via Ultrametric Helly Ball Elimination!
+   - `Thm 2.4` & `Thm 2.5`: $D_t$-derivation simultaneous collapse $\min(\tilde v(b_1), \tilde v(b_2), \tilde v(b^{D_t})) \ge \frac{m}{2}\gamma_W > \Delta_1$; algebraic-over-$M_1^{\mathrm{alg}}$ kill; Ostrowski $\min(\deg_{X_1}(b\circ g), \deg_{X_2}(b\circ g)) < p$ Kaplansky kill — isolating exact residual micro-obstruction **`(O-III)''`**.
+3. **Part 3 — Hahn Fields & Three Independence No-Go Barriers (`Thms 3.1–3.4`, `Prop 3.3`):**
+   - `Thm 3.1` & `Thm 3.2`: Unconditional all-curve transfer $\mathcal{H}_1^{\mathrm{plain, gen}}$ on maximally complete $H = \mathbb{F}_p((t))((s^{\mathbb{Q}}))$; over $H$, kills 100% of immediate surfaces, 100% of coarse-Abhyankar ($r_c + f_c = 2$) surfaces (Generalized Stability + Cossart–Piltant `Thm S5-DVR` + $w_s$-Hensel), and 100% of Cut-A ($W_s(w_2) = 0$) wild cyclic covers; `Prop 3.3` exhibits Pell-convergent Cut-C obstruction in $\mathbb{Q} \oplus \mathbb{Q}\sqrt{2}$.
+   - **`Thm 3.4` (`Barriers I–III`):** Genuine independence from $T_{\mathrm{imp}}$ is 100% equivalent to **unbounded minimal `(D-ORD-t^1)` complexity** (zero finite-complexity `(D-ORD-t^k)` boss can witness independence, and hand-building a rank-$\ge 2$ countermodel of full $T_{\mathrm{imp}}$ hits the open Anscombe–Kuhlmann Conjecture!).
+4. **Part 4 — Hostile Wild Conic-Bundle Crucible (`Thm 4.1`) & Strategic Verdict:**
+   - All 4 hostile bosses (`S_{OIII,3,\beta}^{\mathrm{curv6}}`, 2-scale `S_{OIII,3,\delta,\beta}^{\mathrm{2scale5}}`, `S_{OIII,5,\beta}^{\mathrm{box5}}`, `S_{OIII,5,\beta}^{\mathrm{wild6/box7}}` — evading every Part 2 criterion + live unbounded roots mod $t^{36}$) collapse uniformly to $(\delta, \beta)$-independent `(D-ORD-t^k)` certificates ($k_q \le 3$) with 100% verified pullbacks!
+   - **Strategic Verdict:** Decisive dual-barrier lock on `(O-III)''` — pivot Round 40 directly to **Attack B (Uniform Effective `(D-ORD-t^k)` Compiler / wild 2-var $\Psi_{\mathrm{box}}^{\mathrm{div}(2)}(2, d = 4, p = 3) < \infty$)**.
+
+### Strict Anti-Creep Odds Ledger (Wave 39)
+
+| Target | W0 | R35 | R36 | R37 | R38 | **R39 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `80%` | `80%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `92%` | `92%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — Round 39 sealed R38 cleanly (patching critical pullback bug `R38-C1`), closed all $\nabla b \equiv \mathbf{0}$ degree-$p$ wild cyclic covers and all $\min\deg < p$ transcendental-type covers inside $T_{\mathrm{imp}}$, proved Three Independence No-Go Barriers (`Thm 3.4`), and uniformly `(D-ORD-t^k)`-crushed all 4 hostile wild conic-bundle bosses, while leaving `(O-III)''` and uniform effective `(D-ORD-t^k)` compilation at $D \ge 2$ open.)*

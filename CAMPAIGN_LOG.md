@@ -469,3 +469,38 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `93% / 81%` (`+0%`) pending independent Phase-B audit of `R45 Thms 3.1–3.3` in Round 46 — note `Thm 3.2` [All-$D$ quadratic cyclic covers over Pure `(A1)`] and `Thm 3.3` [FIRST unconditional $D = 3, d = 3, p \ge 5$ cubic conic-bundle closure] are major Wall-2 breaches, and Round 46 will simultaneously audit them, lift all-$D$ `e = 2` discriminant reduction + `D = 3` cubics, and break out of conic bundles into general non-cyclic $D = 2$ surfaces `(O-IV)`!)*
+
+---
+
+## Round 46 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit Sealing Wall-2 `R45 Thms 3.1–3.3`, All-$D$ Weierstrass `e = 2` Étale-Graph Reduction, **BREAKING OUT INTO GENERAL NON-CYCLIC `(O-IV)` SURFACES (`W`-Monic Cubics $\deg P \le 2p - 1$)**, & First `D = 4` Wild Fourfold Boss!)
+
+- **Date:** 2026-12-08
+- **Agent:** `r46-alld-e2-and-noncyc` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R46_AUDIT_R45_AND_ALLD_E2_NONCYC.md` + `lab/lab_r46_audit_r45_and_alld_e2_noncyc.py` (`2,912` lines, `64` defs, `181` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r46_audit_r45_and_alld_e2_noncyc.py` $\implies$ **`LAB_R46_AUDIT_R45_AND_ALLD_E2_NONCYC_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`, `2.79s`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 59/59` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 45 (`CONDITIONAL PASS`, `3/3` catches `R45-C1..C3` live-refuted & permanently sealed; Wall-2 `R45 Thms 3.1–3.3` & `R44-C1/C2/C4` CONFIRMED 100% SOUND!):**
+   - `R45-C1` (CRITICAL–MOD, `R45 Thm 2.1(1)`): Live Poss B Tie 1 precision refutation ($b = 2 V^6 + t U V - t^4$, $w_1 = t^{100}$ yields non-square $2 t^{18} + t^{200}$; patched via 3-way $5 v(\widetilde H_2)$ vs $9 v(r_1) + 6$ split + direct $w_1 = \pi_{q_1+1}$ kill!) AND live Tie 2 refutation ($2 S^6 + t^{18} S^4 - t^{48} S + t^{60}$ has Hensel root $s_1^* = t^9(1+\dots)$ with $3 v(s_1^*) = 27 < 30 = v(H)$; patched by proving $3 v(s_1) \le v(H)$ suffices!).
+   - `R45-C2` (MOD, `R44-C3` & `R45 Thm 2.1(2)`): Replaced naive single-$\mathbb{P}^{2L}$ homogenization (vanishing on $\{T_0 = U = 0\}$) by true $(\mathbb{P}^1)^{2L+1}$ multi-homogenization (exact total degree `2p + 1 + D_0`, $L$-free, `1 = 0` at every infinity point!); locked slope convention $\widetilde V - \tilde v_0 = T(S - s_0)$ & 5-pair $P_{\mathrm{small}}$ smooth étale factorization.
+   - `R45-C3` (MIN–MOD, `R45 Thm 3.2` & Boss 2/3): Corrected switch count (`5 C4 + 2..3 C2`), verified ALL `6/6` leaves of Case 2 (incl. `hm2p_3`) in literal raw 6-var `frf_eq` + dynamic $g_\ell = 2 \to 4$ jump ($p = 7, m = 4$), and restored full non-surrogate equations across all residue grids on R45 Boss 2/3.
+2. **Part 2 — All-Dimension $D \ge 1$ Weierstrass `e = 2` Étale-Graph Discriminant Reduction (`Thm 2.1`) & `D >= 4` / `D = 3, p = 3` Cubic Lift (`Cor 2.2`, Pure `(A1)` / `(A1)+(A2)`):**
+   - **`Theorem 2.1`:** Proved universal exact **Étale-Graph Discriminant Identity** $U_Q^2(\widehat b(\mathbf{X}, V) - \widehat b(\mathbf{X}, Y)) - Q(\mathbf{X}, V)^2 U_{\mathrm{Tay}} \equiv 0 \pmod{Q(\mathbf{X}, Y)}$ (ALL $D \ge 1, d \ge 2$, ALL odd $p \ge 3$, literal raw 6-var `frf_eq` for both $r_0 \neq r_\ell$ & $r_0 = r_\ell = 1$!) + direct Cubic (incl. $p = 3$) & Biquadratic identities; uncovered sharp $d = 4$ raw-resultant obstruction $2(t V^2 + V - X_1)^2 + t \pi_{2\beta}(1 + t X_1^2)$ (`729/729` 2pf yet BOTH $\operatorname{Disc}_V$ & $-c_2 \operatorname{Res}_V$ are perfect squares everywhere, closing in 1 line on $\Gamma_{\mathrm{crit}} = \{Q = 0\}$!).
+   - **`Corollary 2.2`:** Proved for **ALL $D \ge 1, p \ge 5$** that $\Psi_{\mathrm{box}}^{\mathrm{div}(2)}(D - 1, 6, p) < \infty \implies \Psi_{\mathrm{box}}^{\mathrm{div}(2)}(D, 3, p) < \infty$ (Forms `(1),(2a),(5),(4(r))` close & Form `(2b)` reduces to Form `(2c)` in pure `(A1)` via $2(D-1) \times 2(D-1)$ Hensel shift + Schwartz–Zippel!). At $D = 3, d = 3, p = 3$, proved `54/54` deg-3 $\mathbb{F}_3$ rigidity + **`0/728` Form `(2b)` Case 2b-II survivors** (via $(X_3^3 - X_3)^2$ deg $6 > 4$), leaving ONLY Form `(2c)` deg-`6 = 2p` + exotic char-3 singular cubics (`729/729` witness).
+3. **Part 3 — BREAKING OUT OF CONIC BUNDLES INTO GENERAL NON-CYCLIC `D = 2` SURFACES `(O-IV)` (`Thms 3.1–3.2`, `Prop 3.3`, Pure `(A1) + (A2)`!):**
+   - **`Theorem 3.1`:** Closed ALL bounded non-monic $W$-quadratic surfaces $A_2 W^2 + A_1 W + A_0 = 0$ through $\deg \Delta \le 2p - 1$ (unit, constant, linear/univariate, or pointless $A_2$, doubling `ALLN Cor 1.6b(1)` from $< p$ to $\le 2p - 1$, literal 5-var `frf_eq` + live non-unit $A_2$ square-disc witness!).
+   - **`Theorem 3.2` (MAJOR `(O-IV)` BREAKTHROUGH):** **UNCONDITIONALLY CLOSED ALL $W$-MONIC DEPRESSED CUBIC SURFACES `W^3 + Q(X_1, X_2) W + P(X_1, X_2) = 0` FOR ALL $p \ge 5$, ALL $1 \le \deg P \le 2p - 1$, AND ARBITRARY $\deg Q \ge 0$** (upgrading `ALLN Thm 4.2` from $\deg P \le 3$ to $\le 2p - 1$!) via the Breakpoint-Free Linear-Slope & Concavity Depth Cap Lemma ($\rho \le 5 D_Q + 5$, and $D_Q$-free $\rho \le s + 6$ via $p - 1 > 2p/3$; sharp live $\rho = 3.2 > 2$ witness + literal 5-var `C2_{Z^3+Z+1}` `frf_eq`!).
+   - **`Proposition 3.3`:** Exact Ferrari/Galois anatomy of smooth `(O-IV)` quartic surfaces (proving $R_{\mathrm{Fer}}$ is never pointless on a pointless quartic, direct `C4 + C2_{Q_d}` beats radical solvability even on $A_5/S_5$, & isolating the true $d_W = 4$ obstruction: **2D coupled deg-2 quadratic breaks** $2 v(a_2) < v(a_0)$ via live $W^4 + 2 W^2 + t^2 W + t^4$ factorization mod $t^{36}$).
+4. **Part 4 — Hostile Crucible (`Theorem 4.1`, 3 Arbitrary-$\beta$ Bosses):** Exact non-surrogate `(D-ORD-t^1)` ($k_q = 1$ everywhere!), global zero-pole pullbacks, live unbounded Hensel roots mod $t^{36}$, & `Thm S1` guards on Boss 1 (`D = 3, d = 3, p = 3` wild cubic 3-fold), Boss 2 (smooth non-cyclic non-AS non-biquadratic `(O-IV)` quartic surface with literal 5-var `C2_{Z^4+Z^2+Z+1}` `frf_eq`), and **Boss 3 (FIRST `D = 4, n = 5` WILD FOURFOLD BOSS** carrying codim-3 wild AS curve `P_1 = P_2 = P_3 = 0`, literal 7-var `frf_eq`, `3/3` raw-4D pullbacks, `486` critical `(D-ORD-t^1)` certs!).
+
+### Strict Anti-Creep Odds Ledger (Wave 46)
+
+| Target | W0 | R42 | R43 | R44 | R45 | **R46 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `81%` | `81%` | `81%` | **`81%` (HOLD)** | **`93%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `93%` | `93%` | `93%` | **`93%` (HOLD)** | **`93%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `93% / 81%` (`+0%`) under strict anti-creep discipline — Wall-2 `R45 Thms 3.1–3.3` are now 100% Phase-B dual-audited & sealed, and `R46 Thm 2.1 / Cor 2.2` + `R46 Thms 3.1–3.2` await hostile Phase-B audit in Round 47; remaining hard structural walls for full all-$D$, all-$d$ Pillar 1 closure are `d >= 2p` in $D = 2$ [starting at `B2-2p` $p \ge 5$], general `(O-IV)` $d_W \ge 4$ coupled breaks, and higher-degree $D \ge 3$ induction!)*
+

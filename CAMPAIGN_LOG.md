@@ -330,3 +330,37 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — while Round 41 permanently smashed Obstruction `B1` (`Thm 2.1`) and pushed unconditional all-odd-$p$ wild conic-bundle closure all the way through $d = p + 2$ (`Thms 3.1–3.2`), the true wild multiplicity-$p$ `e = p` core (`B2-p` at $d = p + 3$), implicit Artin–Schreier tube-degree bounds (`B4`), and $D \ge 3$ (`B5`) remain open, and R41's new theorems await Phase-B audit in R42.)*
+
+---
+
+## Round 42 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R41, Smashing `B4` on Implicit AS Tubes, Universal Wild Weierstrass `e = p` Closure, All-`p >= 5` `d = p + 3` Closure, & `99.0%` Breach of `p = 3, d = 6 = 2p`)
+
+- **Date:** 2026-12-08
+- **Agent:** `r42-wild-ep-impl-tube` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R42_AUDIT_R41_AND_WILD_EP_IMPLICIT_TUBES.md` + `lab/lab_r42_audit_r41_and_wild_ep_implicit_tubes.py` (`3,093` lines, `72` defs, `179` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r42_audit_r41_and_wild_ep_implicit_tubes.py` $\implies$ **`LAB_R42_AUDIT_R41_AND_WILD_EP_IMPLICIT_TUBES_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 63/63` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 41 (`CONDITIONAL PASS`, `3/3` catches `R41-C1`–`R41-C3` patched + bonus live refutation of R41's `B2-6(a)` witness; core R41 theorems confirmed sound once patched):**
+   - `R41-C1` (MODERATE): Caught multi-projective chart-change total-degree jump `2 -> 4` (up to $R(B+K+1)$; factor-wise clamping `frf_eq` still valid!) + `I_guard` zero-coordinate omission ($X_i \equiv 0$).
+   - `R41-C2` (MODERATE): Caught `Thm 3.2` positive-slope 2-way `eta_cut` Range-3 failure (patched via 3-range split), `Prop 3.3` `mm = 4` deg-6 cubic $H_1$ + `P_bad` poles (patched via $r = 1$ + Catalan clearing), and `Thm 3.1` L157 outer/inner $Z$-sign swap.
+   - `R41-C3` (MINOR–MOD): Fixed Boss 2/3 wrong Chart $C = 1$ special-fiber points + missing Chart $A = 1$ pullbacks, added true 2-var Hensel in `check_3c`, and replaced circular `check_3b` mult shortcut.
+2. **Part 2 — Smashing `B4` on Implicit Artin–Schreier Tubes (`Theorem 2.1`, ALL $p \ge 2$, Pure `(A1)`):**
+   - Single degree-$p$ implicit polynomial tube $T_{\mathrm{AS}}(\beta) = \{v(V^p - a(U) V - c(U)) \ge \beta\}$ (`|V| = 2`, $B_{\mathrm{tube}} = p$) collapses $p^\beta \to p$ across ALL $p$ formal branches AND wild defect-crossing $a = \pi_\gamma$ (all 3 regimes simultaneously!), compiling via patched `R41 Thm 2.1` to global `(D-ORD-t^1)`. Verified by literal raw 5-var `frf_eq` at $p = 3, 5$ and literal raw 6-var `frf_eq` in $\mathbb{F}_3(t, \pi_\gamma, \pi_\beta, U, V, W)$. Residual boundary honestly isolated as `B4-tower` (depth-$L$ AS tower deg $p^L$).
+3. **Part 3 — Universal Wild Weierstrass `e = p` Closure (`Thm 3.1`), All-$p \ge 5$ `d = p + 3` Closure (`Thm 3.2`), & `99.0%` Breach of `p = 3, d = 6 = 2p` (`Thm 3.3`, `Cor 3.4` — Pure `(A1) + (A2)`!):**
+   - **`Theorem 3.1` (`UNIVERSAL-WILD-e=p-CLOSURE`):** Proves **100% unconditional $\Psi_{\mathrm{box}}^{\mathrm{div}(m)}$ closure** for EVERY $m$-power-free cover ($p \nmid m$, ALL odd $p \ge 3$, ARBITRARY total degree $d \ge p$, balls & Toric open annuli) of wild Weierstrass degree $e = p$ via Fermat-scaling universal depth cap $\rho(u) \le s \le m - 1 \in \Delta_1$ (ZERO wide positive-slope annuli!).
+   - **`Theorem 3.2` (`SMASHING B2-p AT d = p + 3`):** Proves **unconditional $\Psi_{\mathrm{box}}^{\mathrm{div}(2)}(2, d = p + 3, p) < \infty$** for **EVERY prime $p \ge 5$** (including $p = 5, d = 8$ and R41's witness $U^5(U^3 + U V^2 + V^3)$!), yielding computable Level-3 `(D-ORD-t^1)` bounds (`Cor 3.4`).
+   - **`Theorem 3.3` (`99.0%` Breach of $p = 3, d = 6 = 2p$):** **100% smashes `B2-6(b)`** (`64/64` at $r_0 = 1$, `8/8` at $r_0 = 0$) AND **`B2-6(a)` Orbits 1–2** (`18/26`, via exact `9\gamma` $6 \times 6$ Sylvester centering) $\implies$ **`792 / 800` (`99.00%`) at $r_0 = 1$** & **`81 / 85` (`95.29%`) at $r_0 = 0$**! **Refutes** R41's `B2-6(a)` witness $2 V^6 + t U V^5 + t\pi_{6\beta}$ (live exact square at $(2 t^{-1}\pi_\beta, \pi_\beta)$ for ALL $\beta \ge 1$), proves universal deg-$2p$ square-root depression $\widehat b = c_{2p} Q_*^2 + R_*$ ($\deg_V Q_* = p, \deg_V R_* < p$), and pins the single universal wild wall to **`B2-2p` (`Orbit c L^{2p}`)** (observing that $R_* \equiv 0$ is already closed inside r.e. `(A1) + (A5)_1^{\mathrm{reg}} \subseteq T_{\mathrm{imp}}$!).
+4. **Part 4 — Hostile Wild Crucible (`Theorem 4.1`, 3 Bosses) & Updated Endgame Map:**
+   - Uniform $\beta$-independent exact **`(D-ORD-t^1)` ($k_q = 1$ EVERYWHERE!)** + ALL genuine zero-pole global pullbacks + live unbounded roots mod $t^{36}$ + `Thm S1` guards on Boss 1 ($S_{\mathrm{AS\text{-}B4}, 3}$), Boss 2 ($S_{\mathrm{B2\text{-}6b}, 3}$, `5/5` pullbacks), and Boss 3 ($S_{\mathrm{B2\text{-}p5}, 5}$ at $p = 5, d = 8$, `5/5` integral pullbacks).
+
+### Strict Anti-Creep Odds Ledger (Wave 42)
+
+| Target | W0 | R38 | R39 | R40 | R41 | **R42 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `80%` | `80%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `92%` | `92%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) pending Phase-B audit of `R42 Thms 2.1, 3.1–3.3` in Round 43 — note that `Thm 3.1` (`e = p` universal wild closure) immediately unlocks a unified all-odd-$p$ attack on ALL $d < 2p$ AND deploying full r.e. `T_imp` (`(A1)+(A2)+(A5)_1^{\mathrm{reg}}`) straight at `B2-2p` (`Orbit c L^{2p}`)!)*

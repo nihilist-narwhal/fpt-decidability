@@ -178,3 +178,43 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — while `Theorem A` (`K -> 1` + exact Zero-Krull equivalence), `Theorem C` (`SuperW30` knockout), and `Theorem D(5)` (all-degree, all-prime pure-$p$-th-power AS inside $T_{\mathrm{imp}}$) seal major structural ground and validate R36 cleanly, `Theorem B` clarifies that non-constructive `(A5)_D^{\mathrm{ord}}` uniformity does NOT yet yield r.e. decidability and three explicit `[Open]` $D = 2$ walls `(O-I)`–`(O-III)` plus lifting $D = 2 \to D \ge 3$ remain open!)*
+
+---
+
+## Round 38 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R37, All-$D$ Frobenius-$p$-Power Compiler, Wall `(O-III)` All-Degree Immediate/Base-Val Collapse, & Walls `(O-I)`–`(O-III)` Uniform Boss Knockouts + All-$D$ Endgame Map)
+
+- **Date:** 2026-12-07
+- **Agent:** `r38-o123-alld-strike` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R38_AUDIT_R37_AND_WALL_O123_ASSAULT.md` + `lab/lab_r38_audit_r37_and_wall_o123_assault.py` (`2,184` lines, `72` defs, `98` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r38_audit_r37_and_wall_o123_assault.py` $\implies$ **`LAB_R38_AUDIT_R37_AND_WALL_O123_ASSAULT_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 67/67` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 37 (`CONDITIONAL PASS`, 5 genuine catches `R37-C1`–`R37-C5`, 100% constructively patched, zero fatal flaws in core `Thms A, B, C`):**
+   - Core `Theorem A` (Dir. 2 basepoints, $q_p(z) = z^2 - 1$ at $p \ge 5$, and `Thm A(4)` $v_Y(u) \in \mathbb{Z}$), `Theorem B`, and `Theorem C` (`SuperW30`) all sealed sound.
+   - `R37-C1` (CRITICAL): Refuted R37 `Thm D(5)`'s claim that 0-var `F2` peeling works over pure `(A1)` (nonstandard gap + coupled $p$-basis); patched via $p$-var `(A2)` on $K^*$ (keeping `Thm D(5)` 100% intact inside $T_{\mathrm{imp}}$).
+   - `R37-C2` (MODERATE): Proved 3-line Chart-Change Invariance Lemma for `Thm A` Dir. 1 + fixed `Q_glob >= Q_0*(B+K+1)` + patched `Thm A(5)` for $X_i \equiv 0$ (`0` switches) and reducible guard covers with non-geometrically-integral components (witness $W^3 = 1 + t X_1^3$).
+   - `R37-C3` (MODERATE): Refuted `Thm D(2)`'s universal $\mathbb{P}^3$ quadric claim via smooth Rank-3 cylinders ($X_1^2 + X_2^2 - t = 0$ at $p=3$, $X_1^2 + X_1 X_2 + X_2^2 + t = 0$ at $p=2$); patched to Rank-4 ($M_0 = 3$) + Rank-3 ($M_0 = 2 \le 3$), and fixed `Thm B` Level 2 citation (`KOCH-EQ + K-Hull`).
+   - `R37-C4` (MINOR): Fixed `Thm C` typo, verified global tri-homogenizations $\widetilde{\text{E1}}, \widetilde{\text{E2}}$, infinity strata $Z_1 = 0, Z_2 = 0$, all `7/7` bounded strata at $p = 5$, and worst-case $k = 7, 8$ at $p = 7$.
+   - `R37-C5` (CRITICAL): Refuted R37's `(O-II)` witness — it carries an exact live smooth $\mathbb{F}_3[[t]]$-root $(2 t^2 + t^8 + 2 t^{11} + \dots,\, 1,\, 0)$.
+2. **Part 2 — All-$D$ Lift of `Theorem D(5)` & Wall `(O-II)` Assault (`Theorems 2.1–2.3`):**
+   - **`Theorem 2.1`:** Lifts disguised multi-channel pure-$p$-th-power AS hypersurfaces to **ALL dimensions $D \ge 1$** (`(A1)+(A2)+UKP_D`) AND proves an **All-$D$, All-$p$ Constructive Frobenius-$p$-Powering Zero-Krull Compiler** using ONLY $\binom{p}{2}$ `C4` switches (`0` `C2`, `0` $\gamma_p$, `0` $p$-th roots of $q_B$; exact 6-var `frf_eq` at $p = 3$).
+   - **`Theorem 2.2`:** Inside r.e. $T_{\mathrm{imp}}$, proves **$S$-Subdominant Closure** ($v_G(S) > M_{\max}(B_{\mathrm{pp}})$, even $\ll M_*$) + **Frobenius-Gap $W$-Slice Kill** ($\min(p\delta_W, \alpha + \delta_W) > 2\mu_\nabla$, beating `R36 Thm 1.1` by a factor of $p$) + exact `(O-II)` pinch $\mu_\nabla > \frac{p}{2} S_{u_2}^- + \Delta_1$.
+   - **`Theorem 2.3`:** Constructs first 100% proved genuinely pointless mixed-$S$ bosses (`S_{\mathrm{OII}, 2, \gamma, \beta}^{\mathrm{mix}}` & 2-scale nonstandard-band `S_{\mathrm{OII}, 2, \delta, \beta}^{\mathrm{2scale}}`, `4,096`-pair check + live unbounded root) AND proves complete $(\delta, \beta)$-independent `(D-ORD-t^k)` collapse ($k_q \le 5$).
+3. **Part 3 — Major Wall `(O-III)` Collapse Inside r.e. $T_{\mathrm{imp}}$ (`Theorems 3.1–3.2`):**
+   - **`Theorem 3.1` (5-Line All-Degree, All-Prime Immediate & Base-Valuation Kill):** Inside r.e. $T_{\mathrm{imp}}$, kills **100% of ALL immediate $(m = 2, s = 0)$ phantoms, ALL $\tilde v(w_2) \in \Gamma_{K^*}$ phantoms, AND ALL standard-depth ($M_{\max}(b) \in \Delta_1$) wild cyclic covers $W^m = b(X_1, X_2)$ ($p \nmid m$, ALL degrees $d \ge 1$!)** via `T17-AllDeg-UKP2` + Hensel! Pinches surviving `(O-III)'` 100% to strictly $(m = 2, s = 1)$ non-base $\gamma_W$ with sharp gradient collapse $\mu_\nabla \ge \frac{m}{2}\gamma_W$ (beating `R36 Thm 2.1` for $m \ge 3$), plus single-channel $p$-power degree drop $d \to d/p$ (first open wild conic degree at $p = 3$ is $d = 4$).
+   - **`Theorem 3.2`:** Uniform $\beta$-independent `(D-ORD-t^k)` knockouts of wild deg-6 `S_{\mathrm{OIII\text{-}1}}` (`M_0 = 2, B = 2, K = 1`, $\nabla b \equiv 0$) and wild deg-4/5 `S_{\mathrm{OIII\text{-}deg4}}^*`/`S_{\mathrm{OIII\text{-}box5}}^*` (`52/52` $\mathbb{P}^2 \times \mathbb{P}^1$ points at `k_q = 2` + live unbounded root).
+4. **Part 4 — Wall `(O-I)` All-Prime Crossing AS Bosses & All-$D$ Endgame Map (`Theorems 4.1–4.3`):**
+   - **`Theorem 4.1`:** Cures R37's broken `S_N^{varA}` via first 100% proved globally smooth wild crossing AS boss family across ALL $p \ge 2$ ($a = H_\beta^{p(p-1)}$, $\deg a = 2p(p-1) \ge 2p$, genuine $\{\operatorname{Tr} = 0\}$ crossing, arbitrary nonstandard $\beta \ge 2$, live unbounded root), crushed uniformly via $\beta$-independent `(D-ORD-t^k)` ($k_q \le p + 1$).
+   - **`Theorem 4.2`:** Factored/exposed below-critical variable-$a$ towers (`(D-ORD-t^1)`) + sharp $p = 3$ non-factored cancellation live-root trap.
+   - **`Theorem 4.3`:** Proves **Alterations / Purely Inseparable Covers Wrong-Way Obstruction** (neither de Jong alterations nor Temkin $p$-alterations yield `(D-ORD-t^1)` certs!) and lays out the exact $D = 1 \to D = 2 \to D \ge 3$ Level 1/2/3 irreducibility hierarchy + the 4 surviving $D = 2$ micro-cores (`(O-III)'` strictly $(m = 2, s = 1)$ is the cleanest pure-$T_{\mathrm{imp}}$ vs. independence testbed).
+
+### Strict Anti-Creep Odds Ledger (Wave 38)
+
+| Target | W0 | R34 | R35 | R36 | R37 | **R38 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `79%` | `80%` | `80%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `91%` | `92%` | `92%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — Round 38 sealed R37 cleanly (`5/5` catches patched), lifted `Thm D(5)` to ALL $D \ge 1$ (`Thm 2.1`), eliminated 100% of immediate & base-valuation wild cyclic covers inside r.e. $T_{\mathrm{imp}}$ (`Thm 3.1`), and uniformly crushed wild bosses across all three walls `(O-I)`–`(O-III)`, while honestly ruling out de Jong/Temkin alterations (`Thm 4.3`) and leaving the 4 $D = 2$ micro-cores plus the $D = 2 \to D \ge 3$ computable-uniformity wall genuinely open.)*

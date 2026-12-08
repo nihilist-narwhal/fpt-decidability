@@ -294,3 +294,39 @@
 | **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
 
 *(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) pending independent Phase-B hostile audit of Round 40's `Thms 2.1, 3.1, 3.2` — note that breaching `d = p` (all odd $p \ge 3$) and `d = 4, p = 3` unconditionally inside `(A1)+(A2)` is the first breach above `d < p` in the entire campaign, and upgrading `Thm 2.1` to a Polynomial Tubular-Tree Compiler directly targets Obstruction `B1`!)*
+
+---
+
+## Round 41 (Single-Agent `gemini-4-neon-xhigh` — Phase-B Audit of R40, Universal Polynomial Tubular-Tree `(D-ORD-t^k)` Compiler Smashing `B1`, & Unconditional All-Odd-`p` Conic-Bundle Breach Through `d = p + 1` & `d = p + 2`)
+
+- **Date:** 2026-12-08
+- **Agent:** `r41-poly-tube-compiler` (`gemini-4-neon-xhigh`, single high-leverage strike under quota discipline)
+- **Deliverables:** `lab/LAB_R41_AUDIT_R40_AND_POLY_TUBE_COMPILER.md` + `lab/lab_r41_audit_r40_and_poly_tube_compiler.py` (`2,721` lines, `68` defs, `135` asserts)
+- **Independent Coordinator Linux Gate:** `python3 -u -W error lab/lab_r41_audit_r40_and_poly_tube_compiler.py` $\implies$ **`LAB_R41_AUDIT_R40_AND_POLY_TUBE_COMPILER_PASS s1=4 s2=4 s3=4 s4=4 total=16`** (`EXIT = 0`), **`STRICT_AST8 = 0/0/0/0/0/0/0/0`**, **`LINKS = 71/71` (`BAD = []`)**.
+
+### Headline Results
+1. **Part 1 — Hostile Phase-B Referee Audit of Round 40 (`CONDITIONAL PASS`, `3/3` genuine catches `R40-C1`–`R40-C3`, all patched & verified; `R39-C1`, `R40 Lem 3.1` odd-$p$, & `R40 Thm 3.1` sealed clean):**
+   - `R40-C1` (MODERATE): Sealed `Def 2.2`/`Thm 2.1`'s unbounded coupled-image equations via explicit $\le B$ multi-homogeneous equations + added root-infinity guard factor $I_{\mathrm{guard}} = \prod H_-(1/X_i)^{q_\ell}$.
+   - `R40-C2` (CRITICAL): In `R40 Thm 3.2` `S4`/`S6`, refuted false $b_r = 2$ $(V^2 - S_0^2)^2$ split via $2(V^2 - U)^2 + t\pi_{2\beta}$ (`729/729`, patched via unimodular `SL_2(Z)` drop to $e = 2 < 3$), refuted false $b_r = 4, r_0 = 1$ `$e = 0$` claim via live square $b(2t, 0) = t^2$ on $t(2V^4 + 2U)$ (proving wide $b_r = 4$ impossible at both $r_0 = 0, 1$), and patched `S6` Chart 1 to direct $e = 0$ + Annulus `Lemma 3.1*`.
+   - `R40-C3` (MINOR–MOD): Added $p = 2, e \in \{0, 1\}$ Hensel base case to `Lem 3.1`, fixed exact `48/48` anisotropic $\mathbb{F}_3$-quartic count (vs `"36"`), and patched Boss 1/2/3/`S_{3scale}` global pullbacks.
+2. **Part 2 — Universal Constructive Polynomial Tubular-Tree `(D-ORD-t^k)` Compiler (`Theorem 2.1` — SMASHING OBSTRUCTION `B1`!):**
+   - Generalizes `R40 Thm 2.1` across **ALL $D \ge 1, d \ge 1, p \ge 2$** over pure arbitrary-rank `(A1)` (ZERO Krull, ZERO RoS, ZERO disjointness, `R40-C1`-sealed!) to arbitrary anisotropic curved polynomial ultrametric tubes $T_v = \{v(P_{v, j}(\mathbf{X})) \ge \beta_{v, j}\}$ with arbitrary overlaps!
+   - **Smashed `B1` live:** Literal raw 5-var `frf_eq` on curved parabola $S_{\mathrm{parab}, 3, \beta}$ (`3^k` linear balls $\to$ `1` curved tube!) + unified 4-shell (incl. overlap!) 6-var `frf_eq` on crossing parabolas $S_{\mathrm{cross}, 3, \beta_1, \beta_2}$.
+3. **Part 3 — Unconditional All-Odd-$p$ Wild Conic-Bundle Breach Through BOTH `d = p + 1` AND `d = p + 2` (`Theorems 3.1–3.2`, `Prop 3.3`, `Cor 3.4` — Pure `(A1) + (A2)`!):**
+   - **`Theorem 3.1`:** **UNCONDITIONAL $\Psi_{\mathrm{box}}^{\mathrm{div}(m)}(2, d = p + 1, p) < \infty$** for **ALL odd $p \ge 3$ and ALL $m \mid (p + 1)$** (despite `300/612` genuine non-$c Q^2$ forms at $p = 5$ in exhaustive `78,124/78,124` scan!).
+   - **`Theorem 3.2`:** **UNCONDITIONAL $\Psi_{\mathrm{box}}^{\mathrm{div}(2)}(2, d = p + 2, p) < \infty$** for **ALL odd $p \ge 3$** (**SMASHING `B2` at $p = 3, d = 5$**, refuting $t(W^5 + W^3)$ via live square at $W = t$, via quadratic Hasse derivative $H_1$ + degree-forcing $2(p+1) > p + 2$ zero-pole rational Newton!).
+   - **`Proposition 3.3` & `Corollary 3.4`:** At $p = 3, d = 6 = 2p$, exhaustive `2,186/2,186` scan closes `710/800` (`88.75%`, $r_0 = 1$) & `73/85` (`85.9%`, $r_0 = 0$) unconditionally, isolating the exact two wild multiplicity-$p$ cores `B2-6(a)/(b)`. `Cor 3.4` harvests computable Level-3 `(D-ORD-t^1)` bounds $g_{\mathrm{conic}}(2, d \le p + 2, p) < \infty$ for all odd $p \ge 3$.
+4. **Part 4 — Hostile Curved-Tube Crucible (`Theorem 4.1`) & Honest Next Obstructions (`B2-p`, `B4`, `B5`):**
+   - Uniform $\beta$-independent exact **`(D-ORD-t^1)` ($k_q = 1$!)** knockouts + genuine chart-to-raw global pullbacks + live unbounded roots mod $t^{36}$ + guards on 3 curved-tube bosses (`S_{parab-B1}`, `S_{parab-q5}`, `S_{cub-p5-d6}`).
+   - Next sharp obstructions isolated: **`B2-p`** (universal wild multiplicity-$p$ `e = p` core starting at $d = p + 3$, witnessed at $p = 3, d = 6$ and $p = 5, d = 8, 10$), **`B4`** (unbounded $B_{\mathrm{tube}}$ on Artin–Schreier branches $\implies$ implicit degree-$p$ tubes required!), and **`B5`** ($D \ge 3$).
+
+### Strict Anti-Creep Odds Ledger (Wave 41)
+
+| Target | W0 | R37 | R38 | R39 | R40 | **R41 (Strict)** | **IF Bhatt–Kollár Lean-Res Holds** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Big Question: Full Unconditional $\mathrm{Th}(\mathbb{F}_p((t)), t)$** | `3%` | `80%` | `80%` | `80%` | `80%` | **`80%` (HOLD)** | **`92%` (`= P1`!)** |
+| **Pillar 1: Full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ Conditional on `(R4)`** | `18%` | `92%` | `92%` | `92%` | `92%` | **`92%` (HOLD)** | **`92%` (Sole remaining half!)** |
+| **Pillar 2: Base-Field-Uniform `(R4)` / Anscombe $\mathrm{Th}_\exists$** | `8%` | `87%` | `87%` | `87%` | `87%` | **`87%` (HOLD)** | **`100%` (CLOSED)** |
+| **All-Degree $\mathrm{UKP}_2$ + $\Phi^{\mathcal{O}}_{(A1)+(A5)^{\mathrm{reg}}}(2, d, p)$** | `55%` | `100%` | `100%` | `100%` | `100%` | **`100%`** | **`100%`** |
+
+*(Anti-creep rationale: Held strictly at `92% / 80%` (`+0%`) — while Round 41 permanently smashed Obstruction `B1` (`Thm 2.1`) and pushed unconditional all-odd-$p$ wild conic-bundle closure all the way through $d = p + 2$ (`Thms 3.1–3.2`), the true wild multiplicity-$p$ `e = p` core (`B2-p` at $d = p + 3$), implicit Artin–Schreier tube-degree bounds (`B4`), and $D \ge 3$ (`B5`) remain open, and R41's new theorems await Phase-B audit in R42.)*

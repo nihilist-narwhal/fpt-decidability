@@ -121,3 +121,23 @@ Several errors had the same shape: an argument that was right for one value / on
 - **Cuspidal / toric singular pole $Q = x_1^2 + x_2^3$ ✅:** weighted $K_1$-scaling $(c^3 X_1, c^2 X_2)$ makes the strict transform smooth at $(X_1^*, X_2^*)$, where Theorem 2 fires.
 - **Theorem 2' (arbitrary vanishing depth $\alpha = v(h(X^*)) \ge 0$, all $r \ge 1$) ✅:** shifting $u_i^* = X_i^* + \rho \pi y^*$ with $v(\rho) = \alpha$ dissolves the Artin–Schreier defect whenever $h_{X_i}(X^*) \in \mathcal{O}_E^\times$, even for nonstandard infinite $\alpha$.
 - **Exact irreducible core of both Face A and Face B ❓:** nonstandard-length Cartier-peeling chains $y^p - y = (A_0^p + t h_1)/\pi^p$ ($v(\pi) \in \Gamma_{K_1} \setminus \mathbb{Z}$) where every peeled residual $h_k$ keeps $\nabla \bar{h}_k(\bar{X}^*) = 0$ (each standard peeling step drops $\beta$ by only $O(1)$).
+
+## 13. Addendum (9 Dec): 3-agent macro-route audit (`NC-1` $\lambda$-free / `Route B` verdict / Immediate defect & Perfect-hull audit)
+
+Archived reports + exact zero-float scripts:
+- [NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md](NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md) + [`scripts/test_nc1_lambda_free_route_b.py`](scripts/test_nc1_lambda_free_route_b.py)
+- [IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md](IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md) + [`scripts/test_immediate_defect_audit.py`](scripts/test_immediate_defect_audit.py)
+- [HOSTILE_AUDIT_DEC09_SWARM.md](HOSTILE_AUDIT_DEC09_SWARM.md) + [`scripts/test_hostile_audit_dec09.py`](scripts/test_hostile_audit_dec09.py)
+
+Key outcomes:
+- **Refutations ❌/✅:**
+  - $(K_1^*)^{\mathrm{perf}} = \bigcup_{n \in \mathbb{N}} (K_1^*)^{1/p^n}$ for nonstandard $K_1^* \models \mathrm{Th}(\mathbb{F}_p((t)), t)$ is **NOT** a model of $T_{\mathrm{mc}}$ (refuted by $\sigma_{\mathrm{peel}} :\equiv \forall x\,\exists y\,(v(x - \wp(y)) \ge -v(t))$ at $x = s^{-1}$, $v(s) > \mathbb{Z}$, $p \nmid v(s)$), and $((K_1^*)^{\mathrm{perf}}, w)$ is **NOT** tame (explicit immediate AS defect extension $Y^p - Y = s^{-1}$).
+  - `NC1_EXTENSION.md` §1 Remark (line 61, `{t}`-Cartier CNF over wild $L'/K$) **REFUTED**: for $p = 2, y^2 + y = t^{-(4s+3)}$, $A(x) = t^{2s+1} y x^2$ has `{t}`-CNF cutoff $s + 1 = \mathfrak{d}_{L'/K}/4 \to \infty$ yet exact $\dim_{\mathbb{F}_2}\operatorname{im}(A|_{\mathcal{O}_K}) = 1$.
+  - Benchmark $y^2 - y + t U^2 = R(X)$ collapses in 10 lines for Laurent $R(X)$ (all $p \ge 2$, arbitrary rank) because $S_p = \wp + \sum_{i=1}^{p-1} t^i \square$ has codim 1, **but breaks on inseparable rational $R(X) = t^{-(2^k - 1)}/(X^2 + t)$** ($R' \equiv 0$, $k = \log_2(M+1)$ mod-$S$ peeling steps).
+- **Proved breakthroughs ✅:**
+  - **Universal $\mathfrak{d}_{L'/K}$-independent linear `NC-1` (Thm 1.1):** $\dim_{\mathbb{F}_p}\operatorname{im}(u \mapsto \beta u : t^\delta \mathcal{O}_K \to L'/\wp(L')) \ge c_a(-v_K(\beta) - \delta) - (a + 1)$ ($c_a = \frac{1}{2p}(\frac{p-1}{2p})^{2a}$, $a = v_p(e(L'/K))$) for **every** finite extension $L'/K$, zero dependence on $\mathfrak{d}_{L'/K}$ or $f(L'/K)$.
+  - **100% $\lambda$-free, $\mathfrak{d}_{L'/K}$-independent polynomial `NC-1` with explicit computable constants $(c_0, C_0, B_R)$ (Thm 1.2):** Frobenius-power collapse $C_m = \sum_{k=0}^{d_m} c_{p^k m}^{p^{d_m - k}}$ ($L \ge 0$) avoids `{t}`-CNF blowup and yields a 100% $\lambda$-free qf $\mathrm{Cov}$ in $\mathbb{F}_p((t))$.
+  - **Direct `Route B` port of Mariana's `Section 7` to $d \ge 2$ provably obstructed:** `IP-1`/Tate genus change (`C7(c)`/`C8`) and the exact identity $[\Gamma_{A' E_1} : \Gamma_{A'}] = d(A'/A)$ (`PU-1` $\iff$ `AM-1` in purely immediate extensions).
+  - **All-dimension Dependent Defect Elimination (Thm 2.2):** $E^* \cap ((F_\lambda^h)^{\mathrm{perf}})^h = F_\lambda^h$ for $F_\lambda = K_1^*\langle X^* \rangle_\lambda \subseteq E^*$.
+  - **$r = 1$ pure `(A1)+(A2)` calibration:** Kaplansky forces $k_* = p^e$; localized `(A2)` kills $k_* = 1$; $\lambda_{r_0}$-Contraction kills strictly interior $k_* = p\ell, p \nmid \delta_{p\ell}$; exact surviving $r = 1$ wall is Boundary 1 non-additive ($Z^2 - \pi Z = \pi(u^2 + u^3) + c_0 \to$ supersingular $Y^2 + Y = V^3 + V^2 + \bar{c}$).
+  - **`Q1`/`Q2` on $M = \overline{M_0} \cap E_1$:** `(Q2) \implies (Q1)`; exact sharp `(Q1)` failure criterion $D(b^*, M) < -m/p$; partial-$M$ counterexample $M_{\mathrm{part}} = \overline{K_1(s^{\mathbb{Q}})} \cap E_1$ fails both `(Q1)` and `(Q2)` (full $M$ with $vM = vE_1$ remains ❓ open).

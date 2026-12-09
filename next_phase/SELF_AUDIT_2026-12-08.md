@@ -56,3 +56,14 @@ Several errors had the same shape: an argument that was right for one value / on
 | Kuh16 Thm 1.3 + Presburger sandwich: tuples without transcendence defect transfer | ✅ modulo [Kuh16] |
 | Trdeg-1 layer ⇔ T3 | 🔵 (T3 pending audit) |
 | Transcendence defect in trdeg ≥ 2 | ❓ core wall (= AM-1 = PU-1 = (R4)) |
+
+## 6. Addendum (8 Dec, night): pivot to the minimal-order problem
+
+- **New route:** [STRATEGY_PIVOT_MO.md](STRATEGY_PIVOT_MO.md). Existential decidability ⇔ computable bound for μ(X,s). Proposed sharp form: the Linear Bound Conjecture (LBC). The model-theory tower is paused.
+- **E1 ([E1_RESULTS.md](E1_RESULTS.md)):**
+  - exact solvers: `mu3.c` is the main one; `mu2.c` and `mu_explorer.py` are independent cross-checks;
+  - exhaustive scans of all small hypersurfaces over 𝔽₂: max exact μ is 2–4, with rigorous gap statements (e.g. degree ≤ 3 plane curves over 𝔽₂[t]_{≤1}: μ ≤ 4 or μ > 20);
+  - sparse families: max μ = h+1, from x = t^h(y+y²).
+  - **Caveat:** n ≤ 2 is the resolvable regime, so E1 is evidence, not a test in the hard regime.
+- **E2 seed ([FROBENIUS_DESCENT_LBC.md](FROBENIUS_DESCENT_LBC.md)):** Lemma D ✅ (Frobenius descent; checked numerically on 8 systems). LBC ⇔ a uniform bound for bounded-height descended systems 🔵. The Christol and test-ideal links are 🟡 only.
+- **Nothing in this addendum claims progress on LBC itself.**

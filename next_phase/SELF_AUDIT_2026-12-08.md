@@ -101,3 +101,10 @@ Several errors had the same shape: an argument that was right for one value / on
 - **Naive value-group splitting disproved ❌/✅:** $M_1 = \mathbb{F}_p((t))(s^{\mathbb{Q}})^h$ is a directed union of defectless fields with $K_1 \preceq_\exists M_1$, yet is **neither defectless nor extremal** (explicit witness: $Z^p - s^{p-1}Z - s^{p-1}$).
 - **Sharpened reduction ✅:** Using $\aleph_1$-saturation + Pillar 2 (RoS) + $M := \overline{M_0} \cap E_1$ gives $K_1 \preceq_\exists M$ (zero transcendence defect $\implies$ [Kuh16, Thm 1.3]), $M$ $\lambda$-closed with $[M : M^p] = p$ (no inseparable defect), and $E_1/M$ purely immediate. Remaining questions on $M$: (Q1) separable AM-1, (Q2) extremality of $M$.
 - **Next concrete test:** the $r = 1$ Artin–Schreier defect curve $q(x)^p y^p - q(x)^{p-1} y = p(x)$ over an extremal nonstandard model $K$ vs its maximal immediate extension $E$.
+
+## 10. Addendum (9 Dec): `T3` audit & $d \ge 2$ frontier ([T3_AUDIT_AND_D2_FRONTIER.md](T3_AUDIT_AND_D2_FRONTIER.md))
+
+- **`T3` (Wave 46 `Thm 46S.1`, pure curve-transfer core): PASSES AUDIT ✅** (modulo 🟡 standard published citations: Artin–Winters 1971, Lipman 1969, CFHR 1999, Liu 2002). In particular, all $r = 1$ immediate Artin–Schreier defect curves are closed over `(A1) + (A5)` without needing `(A2)` alone.
+- **Exact remaining wall for full decidability under RoS:** $d \ge 2$, equivalently:
+  - **Face A (`W47-A`):** uniformly bounded-degree existential obstruction atlas for $V_a(K) = \emptyset$ compressing unbounded RoS blowups (logically equivalent to model completeness of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ by Chang–Keisler + compactness ✅);
+  - **Face B:** immediate $r \ge 2$ Artin–Schreier defect surfaces $y^p - y = g(x_1, x_2)$ (where the polar locus is $1$-dimensional) + `(Q1)/(Q2)` on $M = \overline{M_0} \cap E_1$.

@@ -108,3 +108,9 @@ Several errors had the same shape: an argument that was right for one value / on
 - **Exact remaining wall for full decidability under RoS:** $d \ge 2$, equivalently:
   - **Face A (`W47-A`):** uniformly bounded-degree existential obstruction atlas for $V_a(K) = \emptyset$ compressing unbounded RoS blowups (logically equivalent to model completeness of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ by Chang–Keisler + compactness ✅);
   - **Face B:** immediate $r \ge 2$ Artin–Schreier defect surfaces $y^p - y = g(x_1, x_2)$ (where the polar locus is $1$-dimensional) + `(Q1)/(Q2)` on $M = \overline{M_0} \cap E_1$.
+
+## 11. Addendum (9 Dec): Face B Artin–Schreier hypersurface dissolution ([FACE_B_AS_DISSOLUTION.md](FACE_B_AS_DISSOLUTION.md))
+
+- **Theorem 1 (Positive-Cut Collapse, all $r \ge 1$) ✅:** For $V : y^p - y = P(x)/Q(x)$ over an immediate extension $E/K_1$ of henselian defectless fields ($Kv = \mathbb{F}_p$), if $v(g(x^*) - c_0) > 0$ for some $c_0 \in K_1$, then $V(K_1) \neq \emptyset$ (via Popescu 2025 `arXiv:2206.00472` 🟡).
+- **Theorem 2 (Smooth-Pole Dissolution, all $r \ge 1$) ✅:** If $v(y^*) = -\beta < 0$, $v(Q(x^*)) = \gamma > 0$, and $Q_{x_i}(x^*) \in \mathcal{O}_E^\times$ for some $i$ (smooth point of $\bar{Q} = 0$ over $\mathbb{F}_p$), shifting $u_i^* = x_i^* + \rho \pi y^*$ makes $z^* = \pi y^*$ a simple Hensel root over $K_1(u^*)$ (checked with Hasse derivatives in char $p$), dissolving the Artin–Schreier defect completely and yielding $V(K_1) \neq \emptyset$ without even using `(A2)` or `(A5)`.
+- **Exact surviving Face B obstruction ❓:** $\nabla \bar{Q}(\bar{x}^*) = 0$ in $\mathbb{F}_p^r$ (singular or inseparable/wild polar hypersurface, e.g. $Q = x_1^p + t x_2^p$), converging directly with Face A (`W47-A`).

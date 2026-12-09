@@ -52,17 +52,40 @@ Every answer has a mathematical justification:
 
 ## 3. Sparse families (larger \(h\))
 
-SPARSE_PLACEHOLDER
+All \(f\) with at most \(K\) monomials whose coefficients are single powers \(t^a\), \(a\le h\), and \(f\) involving \(x_1\). This is the regime where large \(\mu\) lives (dense random \(f\) almost always have \(\mu=0\)).
+
+| \((n,d,K)\) | \(h\) | #f | refuted \((\mu>c_{\max})\) | inconclusive | **max exact μ** | argmax |
+|---|---:|---:|---:|---:|---:|---|
+| (2,3,3) | 2 | 3 501 | 519 | 0 | **4** | \(x+xy^2+ty^3\) |
+| (2,3,3) | 4 | 15 505 | 2 569 | 0 | **5** | \(x+t^4y+t^4y^2\) |
+| (2,3,3) | 6 | 41 741 | 7 003 | 284 (all lb ≥ 38) | **7** | \(x+t^6(y+y^2)\) |
+| (2,3,3) | 8 | 87 777 | 14 753 | 1 026 (all lb ≥ 38) | **9** | \(x+t^8(y+y^2)\) |
+| (2,4,3) | 2 | 12 900 | 1 854 | 11 (lb ≥ 13) | **6** | \(t^2+xy^3+t^2y^4\) |
+| (2,4,3) | 4 | 58 050 | 8 263 | 984 (all lb ≥ 12) | **8** | \(x^2+t^4xy+ty^4\) |
+| (3,2,4) | 2 | 18 777 | 1 207 | 0 | **3** | \(x+t^2(y+y^2)\) |
+| (3,2,4) | 4 | 135 145 | 11 270 | 0 | **5** | \(x+t^4(y+y^2)\) |
+| (4,2,3) | 1 | 2 930 | 121 | 0 | **2** | \(1+xy+y^2\) |
+| (4,2,3) | 2 | 9 600 | 489 | 0 | **3** | \(x+t^2(y+y^2)\) |
+| (4,2,3) | 3 | 22 420 | 1 288 | 0 | **4** | \(x+t^3(y+y^2)\) |
+| (4,2,3) | 4 | 43 400 | 2 641 | 0 | **5** | \(x+t^4(y+y^2)\) |
+| (4,2,4) | 1 | 21 410 | 485 | 0 | **3** | \(x+ty+xy+y^2\) |
+| (4,2,4) | 2 | 103 155 | 3 718 | 0 | **3** | \(x+t^2(y+y^2)\) |
+
+**Observations.**
+- For \(d=2,3\), max \(\mu=h+1\) exactly, attained by the Artin–Schreier family \(x=t^h(y^2+y)\). Note that \(y^2+y\in tR\) for every \(y\in R\), because \(\mathbb F_2\) has only the residues 0 and 1.
+- For \(d=4\) the degree enters through the residue field: \(xy^3=t^2(1+y)^4\) forces \(y\equiv1\), so \(\mu=2+4=6=h+d\); at \(h=4\), max \(\mu=8=h+d\) again.
+- The inconclusive cases are all cube/fourth-power anisotropy (e.g. \(x^3+t^7y^3\)) with proved lower bounds \(\ge 13\). They are almost certainly \(\mu=\infty\), and the tree is simply long.
+- \(n=4\) (hypersurfaces in the 5-dimensional \(\mathbb A^4_R\), **outside** the range of known embedded resolution) behaves exactly like \(n=2,3\), with 0 inconclusive in every run.
 
 ## 4. Reading of the data
 
-1. **No super-linear growth was found** in any family tested. All observed extremal \(\mu\) are \(\le h+C\) with \(C\le 2\) for hypersurfaces with \(n\le 3\), \(d\le 4\).
+1. **No super-linear growth was found** in any family tested. All observed extremal values satisfy \(\mu\le h+d\) (sparse families) or \(\mu\le 4\) (exhaustive, \(h\le2\)), for hypersurfaces with \(n\le4\), \(d\le4\).
 2. **The mechanisms seen are linear by nature:**
    - Frobenius scaling (\(x=t^hy^{2}\));
    - Artin–Schreier / residue-field smallness (\(y^2+y\in tR\) for all \(y\), \(y+y^{-1}\in t^2R\) for units);
    - compounding of several such constraints. Compounding costs **variables** (the chain \(x_i=x_{i+1}^2\) has \(\mu=2^{n-1}h\)), not height. This matches the shape \(C(n,d)(h+1)\) and shows that \(C\) must depend on \(n\).
 3. **A sharp "gap" is visible.** Finite \(\mu\) is tiny, while every non-certified case was pushed past \(c_{\max}\). This is what a tame (Presburger-type) theory predicts. In char 0 the analogous LBC follows from Denef–Pas cell decomposition, because definable functions into the value group are piecewise linear in valuations of polynomial expressions in the coefficients.
-4. **Limitation (important).** Hypersurfaces with \(n\le2\) live in 3-dimensional \(\mathbb A^2_R\), where embedded resolution is known (Cossart–Jannsen–Saito). There, decidability of the corresponding existential sentences is already known in principle. The genuinely open regime starts at \(n\ge3\), and we can only scan tiny pieces of it (\((3,2,\le1)\) exhaustively, plus sparse \(n=3,4\)). **E1 is evidence for LBC, not a test of it in the hard regime.**
+4. **Limitation (important).** Hypersurfaces with \(n\le2\) live in 3-dimensional \(\mathbb A^2_R\), where embedded resolution is known (Cossart–Jannsen–Saito). There, decidability of the corresponding existential sentences is already known in principle. The genuinely open regime starts at \(n\ge3\). We scan only tiny pieces of it: \((3,2,\le1)\) exhaustively, and sparse \(n=3,4\) up to \(h=4\). These behave exactly like \(n=2\). **E1 is evidence for LBC, not a test of it in the hard regime.** Sparse/small families may simply miss the configurations where wild singularities matter.
 
 ## 5. Reproduce
 

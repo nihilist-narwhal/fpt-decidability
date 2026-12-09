@@ -67,4 +67,19 @@ i.e., $x^*$ specializes to a **singular point** of the special-fibre polar hyper
 **Convergence of Face A and Face B:**
 - Smooth polar hypersurfaces are now closed in **all dimensions $r \ge 1$** (Theorem 2).
 - The surviving Face B obstruction ($\nabla \bar{Q}(\bar{x}^*) = 0$ in nonstandard rank $\ge 2$) is the **exact valuation-theoretic twin** of the Face A obstruction (`W47-A`: wild/non-toroidal singular strata of the special fibre).
-- **Next concrete test on this surviving case:** test $Q(x_1, x_2) = x_1^p + t x_2^p$ (purely inseparable polar curve, $\nabla \bar{Q} \equiv 0$) in $y^p - y = P(x_1, x_2)/(x_1^p + t x_2^p)$: apply 1 step of $\lambda$-descent on $x_1, x_2$ (or Cartier peeling on $y$) to see whether $\nabla \bar{Q}$ becomes a unit after $\lambda$-descent, or whether a wild tower can keep $\nabla \bar{Q} \equiv 0$ at every level.
+
+---
+
+## 5. Two-faced test on $\nabla \bar{Q}(\bar{x}^*) = 0$: inseparable poles, cusps, and nonstandard Cartier peeling ✅ / ❓
+
+1. **Inseparable polar curve $Q = x_1^p + t x_2^p$ reduces to constant denominator $s$ ✅:**
+   Since $v(x_1^{*p}) \equiv 0$ and $v(t x_2^{*p}) \equiv 1 \pmod p$ cannot cancel, one $K_1$-rescaling $(x_1, x_2) = (a X_1, a X_2)$ ($a \in K_1^\times$) makes $Q / a^p \in \mathcal{O}_E^\times$ (or $Q / (t a^p) \in \mathcal{O}_E^\times$) a unit, reducing to $y^p - y = h(X_1, X_2)/s$ with $h$ regular at $X^*$.
+2. **Weighted scaling dissolves toric/quasi-homogeneous singular poles ✅:**
+   For the cusp $Q = x_1^2 + x_2^3$ at $(0, 0)$, when $2 v(x_1^*) = 3 v(x_2^*)$ we have $v(x_1^*) = 3\mu, v(x_2^*) = 2\mu$ ($\mu \in vK_1$), and the weighted $K_1$-scaling $x_1 = c^3 X_1, x_2 = c^2 X_2$ ($v(c) = \mu$) produces strict transform $\widetilde{Q} = X_1^2 + X_2^3$ smooth at $(X_1^*, X_2^*) \in (\mathcal{O}_E^\times)^2$ (in all char $p$), where Theorem 2 fires immediately.
+3. **Theorem 2' (Arbitrary vanishing depth for $y^p - y = h(X)/s$, all $r \ge 1$) ✅:**
+   Let $V : y^p - y = h(X_1, \dots, X_r)/s$ with $h \in \mathcal{O}_{K_1}[X]$, $v(h(X^*)) = \alpha \ge 0$, $v(s) - \alpha = p\beta > 0$ ($v(y^*) = -\beta$). Picking $\rho, \pi \in K_1^\times$ with $v(\rho) = \alpha$, $v(\pi) = \beta$, and shifting $u_i^* = X_i^* + \rho \pi y^*$ gives $G(Z) = Z^p - \pi^{p-1} Z - (\pi^p/s) h(u^* - \rho Z e_i) \in \mathcal{O}_{K_1(u^*)}[Z]$ with $G'(z^*) \equiv (\text{unit}) \cdot h_{X_i}(X^*) \pmod{\mathfrak{m}_E}$. Thus **$h_{X_i}(X^*) \in \mathcal{O}_E^\times$ dissolves the Artin–Schreier defect for arbitrarily large (even nonstandard infinite) $\alpha = v(h(X^*))$**. *(Moreover, whenever $\alpha > 2 v(h_{X_i}(X^*))$, Hensel + Popescu already gives a zero of $h$ in $K_1$, hence $y = 0$ on $V(K_1)$.)*
+4. **Exact irreducible wall (both Face A and Face B) ❓:**
+   What survives all rescalings, Theorems 1–2', and every finite standard peeling step is
+   $$y^p - y = \frac{A_0(X_1, X_2)^p + t h_1(X_1, X_2)}{\pi^p} \qquad (v(\pi) = \beta \in \Gamma_{K_1} \setminus \mathbb{Z} \text{ nonstandard infinite})$$
+   where peeling $y \mapsto y + A_0/\pi$ leaves $h_1$ with $\nabla \bar{h}_1(\bar{X}^*) = 0$ again, repeating through a **nonstandard-length chain** of Cartier-peeling steps (each standard step drops $\beta$ by only $O(1)$). Crossing this requires a nonstandard-depth / $\lambda$-compressed certificate (the higher-dimensional wild analogue of how Wave 47 compressed $q$ nested mult-$p$ layers in $W_{\mathrm{NT}, m}$ into 1 weighted scaling).
+

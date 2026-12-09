@@ -114,3 +114,10 @@ Several errors had the same shape: an argument that was right for one value / on
 - **Theorem 1 (Positive-Cut Collapse, all $r \ge 1$) ✅:** For $V : y^p - y = P(x)/Q(x)$ over an immediate extension $E/K_1$ of henselian defectless fields ($Kv = \mathbb{F}_p$), if $v(g(x^*) - c_0) > 0$ for some $c_0 \in K_1$, then $V(K_1) \neq \emptyset$ (via Popescu 2025 `arXiv:2206.00472` 🟡).
 - **Theorem 2 (Smooth-Pole Dissolution, all $r \ge 1$) ✅:** If $v(y^*) = -\beta < 0$, $v(Q(x^*)) = \gamma > 0$, and $Q_{x_i}(x^*) \in \mathcal{O}_E^\times$ for some $i$ (smooth point of $\bar{Q} = 0$ over $\mathbb{F}_p$), shifting $u_i^* = x_i^* + \rho \pi y^*$ makes $z^* = \pi y^*$ a simple Hensel root over $K_1(u^*)$ (checked with Hasse derivatives in char $p$), dissolving the Artin–Schreier defect completely and yielding $V(K_1) \neq \emptyset$ without even using `(A2)` or `(A5)`.
 - **Exact surviving Face B obstruction ❓:** $\nabla \bar{Q}(\bar{x}^*) = 0$ in $\mathbb{F}_p^r$ (singular or inseparable/wild polar hypersurface, e.g. $Q = x_1^p + t x_2^p$), converging directly with Face A (`W47-A`).
+
+## 12. Addendum (9 Dec): two-faced test on $\nabla \bar{Q} = 0$ ([FACE_B_AS_DISSOLUTION.md](FACE_B_AS_DISSOLUTION.md) §5)
+
+- **Inseparable pole $Q = x_1^p + t x_2^p$ ✅:** no cancellation mod $p$; one $K_1$-rescaling reduces to constant denominator $s$.
+- **Cuspidal / toric singular pole $Q = x_1^2 + x_2^3$ ✅:** weighted $K_1$-scaling $(c^3 X_1, c^2 X_2)$ makes the strict transform smooth at $(X_1^*, X_2^*)$, where Theorem 2 fires.
+- **Theorem 2' (arbitrary vanishing depth $\alpha = v(h(X^*)) \ge 0$, all $r \ge 1$) ✅:** shifting $u_i^* = X_i^* + \rho \pi y^*$ with $v(\rho) = \alpha$ dissolves the Artin–Schreier defect whenever $h_{X_i}(X^*) \in \mathcal{O}_E^\times$, even for nonstandard infinite $\alpha$.
+- **Exact irreducible core of both Face A and Face B ❓:** nonstandard-length Cartier-peeling chains $y^p - y = (A_0^p + t h_1)/\pi^p$ ($v(\pi) \in \Gamma_{K_1} \setminus \mathbb{Z}$) where every peeled residual $h_k$ keeps $\nabla \bar{h}_k(\bar{X}^*) = 0$ (each standard peeling step drops $\beta$ by only $O(1)$).

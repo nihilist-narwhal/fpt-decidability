@@ -44,3 +44,15 @@ I re-checked every claim I (the coordinating agent) wrote in `next_phase/` today
 
 ## 4. Lesson
 Several errors had the same shape: an argument that was right for one value / one element / finite extensions was stated for all values / all elements / all algebraic extensions. Future notes will state the exact quantifier being proved.
+
+## 5. Addendum (8 Dec, late) — `KUHLMANN_REDUCTION.md`
+
+| Item | Status |
+|---|---|
+| Previous-turn conjecture "AKE∃ for divisible value group + imperfect residue field" (top level of "coarsen by ℤ") | ❌ retracted (user-supplied counterexample, Kuh01 + AKP12) |
+| "λ forces separable residue extensions" | ❌ retracted (vacuous in this class) |
+| Counterexample needs a multivariable additive $f$ (one-variable case contradicts Kaplansky/DS-1 Cor 2.2) | ✅ |
+| Counterexample field violates (A2), so it is not a model of $T_{\rm imp}$ | ✅ modulo [AK16] abstract |
+| Kuh16 Thm 1.3 + Presburger sandwich: tuples without transcendence defect transfer | ✅ modulo [Kuh16] |
+| Trdeg-1 layer ⇔ T3 | 🔵 (T3 pending audit) |
+| Transcendence defect in trdeg ≥ 2 | ❓ core wall (= AM-1 = PU-1 = (R4)) |

@@ -67,3 +67,16 @@ Several errors had the same shape: an argument that was right for one value / on
   - **Caveat:** n ≤ 2 is the resolvable regime, so E1 is evidence, not a test in the hard regime.
 - **E2 seed ([FROBENIUS_DESCENT_LBC.md](FROBENIUS_DESCENT_LBC.md)):** Lemma D ✅ (Frobenius descent; checked numerically on 8 systems). LBC ⇔ a uniform bound for bounded-height descended systems 🔵. The Christol and test-ideal links are 🟡 only.
 - **Nothing in this addendum claims progress on LBC itself.**
+
+## 7. Addendum (8 Dec, night): E2 pumping attempt ([E2_PUMPING.md](E2_PUMPING.md))
+
+- **Naive pumping:** ❌. Pumping on the descent tower is pumping on jet images. Splicing witness automata breaks on carries in products.
+- **What survives:**
+  - the valuative characterisation of $R$-points ✅;
+  - the witness-automaton framework ✅;
+  - smooth generic fibre is easy (Nullstellensatz depth plus Elkik/Tougeron) ✅ folklore, with the Elkik citation 🟡.
+- **The wall is located precisely:** smooth $R$-points accumulating at $\operatorname{Sing}(X_K)$ (the SP problem). This is consistent with E1, whose inconclusive cases are all isolated singular points.
+- **Divisorial route:** dFEI and Ishii are over ℂ and use resolution (checked in their sources), so the route is ❌ as stated.
+- **Next bet:** Conjecture EP (eventual periodicity in the distance to a singular point). Proved only in the weighted-homogeneous case, for weighted distance.
+- **RoS claim:** treated as unaudited. If true, existential decidability follows via Denef–Schoutens, and MO's remaining value is quantitative.
+- **Correction made while writing:** a first draft stated exact periodicity for the *plain* distance in the quasi-homogeneous case. Only the weighted-distance version is proved; the plain-distance version is now marked 🔵.

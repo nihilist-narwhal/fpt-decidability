@@ -91,3 +91,13 @@ Several errors had the same shape: an argument that was right for one value / on
   - Campaign Pillar 2 closed in all dimensions ✅; Pillar 1 reduced to **projective regular** geometrically integral $K_1$-varieties ✅.
 - **Why full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is still open:** no uniform integral models in families ($xy=a$, Wave 47 Kulikov); non-noetherian rank $\ge 2$ base $\mathcal{O}_{K_1}$ in nonstandard models; total-space resolution does not smooth morphisms; Popescu ind-smoothness fails for immediate char-$p$ extensions with transcendence defect.
 - **Next two tracks:** Track 3A ($\mathrm{Th}_{\forall_1\exists}$ with $t \implies \mathrm{Th}_{\forall\exists}$); Track 3B (audit T3 + Pillar 1 on projective regular surfaces).
+
+## 9. Addendum (9 Dec): testing Big Idea #1 ([EXTREMALITY_IMMEDIATE_TEST.md](EXTREMALITY_IMMEDIATE_TEST.md))
+
+- **Literature check (`ak16`, `kuh25` sources):**
+  - Coarsenings of extremal fields are NOT known to be extremal ([Kuh25, Open Problem 12]); only residue valuations inherit extremality ([AK16, Lem 4.1]), and coarsenings inherit OAP for $p$-polynomials.
+  - Even "maximal with $\mathbb{Z}$-group $\implies$ extremal" is open in rank $\ge 2$ ([AK16, §1 Conjecture]).
+- **Norm-form reduction ✅:** Over any immediate extension $E/K$ with $Kv = \mathbb{F}_p$, $K \preceq_\exists E$ reduces to single polynomials $F(X) = 0$ on $\mathcal{O}^N$; with extremality, any counterexample must satisfy $\sup_{a \in \mathcal{O}_K^N} v(a^* - a) \le \gamma_{\max}(F) < \infty$ (only possible in rank $\ge 2$ with nonzero breadth).
+- **Naive value-group splitting disproved ❌/✅:** $M_1 = \mathbb{F}_p((t))(s^{\mathbb{Q}})^h$ is a directed union of defectless fields with $K_1 \preceq_\exists M_1$, yet is **neither defectless nor extremal** (explicit witness: $Z^p - s^{p-1}Z - s^{p-1}$).
+- **Sharpened reduction ✅:** Using $\aleph_1$-saturation + Pillar 2 (RoS) + $M := \overline{M_0} \cap E_1$ gives $K_1 \preceq_\exists M$ (zero transcendence defect $\implies$ [Kuh16, Thm 1.3]), $M$ $\lambda$-closed with $[M : M^p] = p$ (no inseparable defect), and $E_1/M$ purely immediate. Remaining questions on $M$: (Q1) separable AM-1, (Q2) extremality of $M$.
+- **Next concrete test:** the $r = 1$ Artin–Schreier defect curve $q(x)^p y^p - q(x)^{p-1} y = p(x)$ over an extremal nonstandard model $K$ vs its maximal immediate extension $E$.

@@ -1,15 +1,21 @@
 # Region 3 & Region 4 Analysis — Pillar 1 at Dimension 2
 
-*Status: working analysis, 2026-12-08. Follows up the four-region decomposition in `DIM2_FRONTIER_EXPLORATION.md` by probing **Region 3** (value-group jump) and **Region 4** (bad reduction over the divisible-value-group coarsening $\mathcal{O}_{w_0}(K_1)$, including a direct check of `res-semistable-reduction-2026-12-08.pdf`).*
+*Status: working analysis, 2026-12-08, **corrected the same day** (see [`SELF_AUDIT_2026-12-08.md`](SELF_AUDIT_2026-12-08.md)). It follows up the four-region decomposition in `DIM2_FRONTIER_EXPLORATION.md`. It probes **Region 3** (value-group jump) and **Region 4** (bad reduction over the divisible-value-group coarsening $\mathcal{O}_{w_0}(K_1)$), including a direct check of `res-semistable-reduction-2026-12-08.pdf`.*
+
+> [!WARNING]
+> **Corrections (2026-12-08).**
+> 1. Prop 1.1 originally cited Kuhlmann's theorem wrongly. It also used the false step "every algebraic extension of a defectless field is defectless", which holds only for *finite* extensions. Defectlessness of $A$ itself is now an open hypothesis **AM-1**.
+> 2. Example 1.3 is only a **candidate** counterexample to PU-1.
+> 3. Prop 1.2 is a **sketch**, conditional on AM-1 + PU-1 + `T3`.
 
 ---
 
 ## 0. Executive Summary
 
 - **Region 3 (value-group jump, $\gamma_* = v(u_2) \in \Gamma_{K_2} \setminus \mathbb{Q}\Gamma_{K_1}$):**
-  1. **Defectlessness of $A$ is AUTOMATIC (proved):** Because $K_1(u_2)/K_1$ is an **Abhyankar** extension ($\operatorname{trdeg} = 1 = \operatorname{rk}_{\mathbb{Q}}(\Gamma_{K_1(u_2)}/\Gamma_{K_1})$) of the defectless field $K_1$, **Kuhlmann's Generalized Stability Theorem (2010, Thm. 1.1)** implies that $K_1(u_2)$ and hence $A = K_1(u_2)^{\mathrm{alg}} \cap K_2$ are **henselian and defectless** (algebraically maximal).
-  2. **Conditional closure of Region 3 (Case A, smooth reduction $q \in \mathcal{C}_s$):** Whenever $\Gamma_A$ is $p$-pure in $\Gamma_{K_2}$ (i.e., `PU-1` holds for $A \subseteq K_2$), `DS-1` Theorem 2.1 yields an algebraic witness $x_A \in A \cap D_q$. Then $(p_A, x_A)$ lies on a **1-dimensional curve** $\Gamma_A / K_1$, and **Theorem S1 + `T3`** ($\mathcal{H}_1^{\mathrm{plain,cof}}$) transfers $(p_A, x_A)$ directly to a $K_1$-point $(p_K, x_K)$ with $x_K \in D_q(K_1)$, lifting via Hensel to $\widetilde{Y}(K_1) \neq \emptyset$!
-  3. **Exact remaining micro-obstruction in Region 3 (`PU-1` $p$-torsion):** We exhibit an explicit example where $\Gamma_{K_2}/\Gamma_A$ **does** have $p$-torsion: $u_2 = z_2^p + t w_2^p \in K_2$ with $v(z_2) = \gamma_*/p$, $v(w_2) > \gamma_*/p$, and $z_2, w_2$ algebraically independent over $K_1$ (C7(b)). Thus `PU-1` is genuinely false in general for $A = K_1(u_2)^{\mathrm{alg}} \cap K_2$, and Region 3 needs either a `PU-1` workaround (matching $v(u_1) \in p\Gamma_{K_1}$ via RS-1) or a direct base-change argument.
+  1. **Defectlessness, proved part.** $K_1(u_2)/K_1$ is an **Abhyankar** extension ($\operatorname{trdeg} = 1 = \operatorname{rr}(\Gamma_{K_1(u_2)}/\Gamma_{K_1})$) of the defectless field $K_1$. So by **Kuhlmann's Generalized Stability Theorem** (F.-V. Kuhlmann, *Elimination of ramification I: the generalized stability theorem*, Trans. AMS 362 (2010) 5697–5727), $K_1(u_2)^h$ and every **finite** extension of it are defectless. Whether $A = K_1(u_2)^{\mathrm{alg}} \cap K_2$ (possibly infinite over $K_1(u_2)^h$) is defectless/algebraically maximal is **open (AM-1)**.
+  2. **Conditional closure of Region 3 Case A (smooth reduction $q \in \mathcal{C}_s$), sketch.** Assume AM-1, and that $\Gamma_A$ is pure in $\Gamma_{K_2}$ (`PU-1`). Then the proof of `DS-1` Thm 2.1 gives an algebraic witness $x_A \in A \cap D_q$, and $(p_A, x_A)$ lies on a 1-dimensional curve over $K_1$. **Theorem S1 + `T3`** ($\mathcal{H}_1^{\mathrm{plain,cof}}$) would then give a $K_1$-point, which lifts via Hensel. The guard/moduli transfer step is not written out in detail.
+  3. **Candidate PU-1 failure.** Take $u_2 = z_2^p + t w_2^p \in K_2$ with $v(z_2) = \gamma_0 \notin \mathbb{Q}\Gamma_{K_1}$, $v(w_2) > \gamma_0$, and $z_2, w_2$ algebraically independent over $K_1$. Then $z_2 \notin A$. **But** $\gamma_0$ could still lie in $\Gamma_A$ via *other* algebraic elements (e.g. roots in $K_2$ of $Y^p - sY - u_2$). So this is not yet a counterexample: one needs an explicit $K_2$ in which no element of $A$ has value $\gamma_0$.
 
 - **Region 4 (bad reduction over the coarsening ring $\mathcal{O}_{w_0}(K_1)$):**
   1. **Divisibility & zero ramification (proved):** For any proper convex subgroup $\Delta_0 \subsetneq \Gamma_{K_1}$ containing $v(t) = 1$, the quotient $\Gamma_{K_1}/\Delta_0$ is **divisible**, and $(K_1, w_0)$ is **henselian and defectless**. Therefore, for **every** finite extension $D/K_1$,
@@ -23,27 +29,37 @@
 
 ## 1. Region 3: Abhyankar Defectlessness, Conditional Closure, and the `PU-1` Obstruction
 
-### Proposition 1.1 (Automatic defectlessness of $A$ in Region 3)
-Let $K_1 \subseteq K_2 \models \text{(A1)}$ and let $u_2 \in K_2$ satisfy $v(u_2) = \gamma_* \in \Gamma_{K_2} \setminus \mathbb{Q}\Gamma_{K_1}$. Let $A := K_1(u_2)^{\mathrm{alg}} \cap K_2$. Then $(A, v)$ is **henselian and defectless** (hence algebraically maximal), with $k_A = \mathbb{F}_p$.
-
-*Proof.* Since $K_1 \models \text{(A1)}$, $(K_1, v_1)$ is defectless. The extension $K_1(u_2)/K_1$ is finitely generated with $\operatorname{trdeg}(K_1(u_2)/K_1) = 1 = \operatorname{rk}_{\mathbb{Q}}(\Gamma_{K_1(u_2)}/\Gamma_{K_1}) + \operatorname{trdeg}(k_{K_1(u_2)}/k_{K_1})$, i.e. an **Abhyankar extension**. By Kuhlmann's Generalized Stability Theorem (Kuhlmann 2010, *Illinois J. Math.* 54, Thm. 1.1), $(K_1(u_2), v)$ is defectless. Every algebraic extension of a defectless valued field is defectless, so $A$ is defectless; $A$ is henselian because it is relatively algebraically closed in the henselian field $K_2$. $\blacksquare$
-
-### Proposition 1.2 (Conditional closure of Region 3 Case A under `PU-1`)
-In the setup of `DIM2_FRONTIER_EXPLORATION.md` §2 (smooth projective $\tilde{\pi} : \widetilde{Y} \to \mathbb{P}^1_{K_1}$, $p_A = c_0 + u_2$ in Region 3, $y_2 \in C_{p_A}(K_2)$ reducing to a smooth point $q \in \mathcal{C}_s(k_{A'})$ of the stable model $\mathcal{C}$ of $C_{p_A}$ over $\mathcal{O}_{A'}$):
-If $\Gamma_{K_2}/\Gamma_A$ is **$p$-torsion-free** (hence torsion-free, since the $\ell \neq p$ part is always torsion-free by Hensel + $k_{K_2} = k_A = \mathbb{F}_p$), then $\widetilde{Y}(K_1) \neq \emptyset$ follows from `T3` ($\mathcal{H}_1^{\mathrm{plain,cof}}$).
+### Proposition 1.1 (Defectlessness in Region 3, corrected)
+Let $K_1 \subseteq K_2 \models \text{(A1)}$ and let $u_2 \in K_2$ satisfy $v(u_2) = \gamma_* \in \Gamma_{K_2} \setminus \mathbb{Q}\Gamma_{K_1}$. Let $A := K_1(u_2)^{\mathrm{alg}} \cap K_2$. Then:
+1. $K_1(u_2)^h$ is defectless, and so is every **finite** extension $A_0 \subseteq A$ of $K_1(u_2)^h$. These fields are henselian with residue field $\mathbb{F}_p$.
+2. $A$ is henselian with $k_A = \mathbb{F}_p$, and $\Gamma_{K_2}/\Gamma_A$ has no $\ell$-torsion for $\ell \neq p$.
 
 *Proof.*
-1. By Proposition 1.1 and torsion-freeness of $\Gamma_{K_2}/\Gamma_A$, `DS-1` Theorem 2.1 applies verbatim to $A \subseteq K_2$: for any algebraic centre $\alpha \in A'$ of the $H$-stable residue disc $D_q$, $\delta_A(\alpha) = \delta_{K_2}(\alpha) > r$, so there exists $x_A \in A \cap D_q$.
-2. Because $x_A \in A = K_1(p_A)^{\mathrm{alg}} \cap K_2$, $\operatorname{trdeg}(K_1(p_A, x_A)/K_1) = 1$, so $(p_A, x_A)$ is a $K_2$-point of a **1-dimensional** smooth geometrically integral curve $\Gamma_A / K_1$ (after taking the smooth locus of the Zariski closure of $(p_A, x_A)$ and applying Lemma S1.1).
-3. The conditions that $p \in \mathbb{P}^1$ specializes to the same moduli reduction $\bar{m}$ and that $x \in D_q$ (i.e. $v(x - \alpha(p)) > r(p)$, expressed via elementary symmetric functions of $H$-conjugates as in `lem:baseconditions`) are a finite system of **positive rational valuation guards** on $\Gamma_A$ satisfied by $(p_A, x_A) \in \Gamma_A(K_2)$.
-4. By **Theorem S1** + **`T3`** ($\mathcal{H}_1^{\mathrm{plain,cof}}$), there exists a $K_1$-point $(p_K, x_K) \in \Gamma_A(K_1)$ satisfying the same guards. At $p_K$, $x_K \in D_q(K_1)$ is a $K_1$-rational point in the residue disc of the smooth point $q \in \mathcal{C}_s$, which lifts via Hensel's Lemma to an exact $K_1$-point of $C_{p_K} \subset \widetilde{Y}$. $\blacksquare$
+(1) $(K_1, v)$ is defectless by (A1). $K_1(u_2)/K_1$ has $\operatorname{trdeg} = 1 = \operatorname{rr}(\Gamma_{K_1(u_2)}/\Gamma_{K_1})$, so it has no transcendence defect. Kuhlmann's Generalized Stability Theorem (Trans. AMS 362 (2010) 5697–5727) then makes $K_1(u_2)$ defectless, and hence also $K_1(u_2)^h$. A finite extension of a henselian defectless field is defectless (multiplicativity of $e f$ in towers).
+(2) $A$ is henselian because it is relatively algebraically closed in the henselian field $K_2$. For $\ell \neq p$: suppose $\ell\gamma = v(a)$ with $a \in A$ and $\gamma = v(b)$, $b \in K_2$. Write $b^\ell = a c (1 + m)$ with $c \in \mathbb{F}_p^\times$ and $v(m) > 0$. By Hensel, $1 + m = u^\ell$ for some $u \in K_2$. Then $(b/u)^\ell = ac \in A$, so $b/u \in A$, and $\gamma \in \Gamma_A$. $\blacksquare$
 
-### Example 1.3 (Counterexample to general `PU-1` for $A = K_1(u_2)^{\mathrm{alg}} \cap K_2$)
+> [!CAUTION]
+> The first version claimed $A$ itself is defectless, via "every algebraic extension of a defectless field is defectless". That step is **false** for infinite algebraic extensions, and $A$ may be infinite over $K_1(u_2)^h$. **AM-1 (open):** is $A$ algebraically maximal?
+
+### Proposition 1.2 (Conditional closure of Region 3 Case A — SKETCH, conditional on AM-1 + PU-1 + `T3`)
+Work in the setup of `DIM2_FRONTIER_EXPLORATION.md` §2:
+- $\tilde{\pi} : \widetilde{Y} \to \mathbb{P}^1_{K_1}$ is smooth projective, and $p_A = c_0 + u_2$ is in Region 3;
+- $y_2 \in C_{p_A}(K_2)$ reduces to a smooth point $q \in \mathcal{C}_s(k_{A'})$ of the stable model $\mathcal{C}$ of $C_{p_A}$ over $\mathcal{O}_{A'}$.
+
+Suppose (AM-1) $A$ is algebraically maximal and (PU-1) $\Gamma_{K_2}/\Gamma_A$ is $p$-torsion-free. Then $\widetilde{Y}(K_1) \neq \emptyset$ should follow from `T3` ($\mathcal{H}_1^{\mathrm{plain,cof}}$).
+
+*Proof sketch.*
+1. The proof of `DS-1` Thm 2.1 needs exactly three things: algebraic maximality of the small field, purity of its value group, and equal residue fields. Under AM-1 + PU-1 + Prop 1.1(2) it runs verbatim for $A \subseteq K_2$. So for an algebraic centre $\alpha$ of the $H$-stable residue disc $D_q$, $\delta_A(\alpha) = \delta_{K_2}(\alpha) > r$, which gives $x_A \in A \cap D_q$.
+2. $x_A \in A$ means $\operatorname{trdeg}(K_1(p_A, x_A)/K_1) = 1$. So $(p_A, x_A)$ is a $K_2$-point of a 1-dimensional curve $\Gamma_A / K_1$ (take the smooth locus of the Zariski closure and use Lemma S1.1).
+3. "Same moduli reduction" and "$x \in D_q$" must be expressed as finitely many valuation guards on $\Gamma_A$ that are uniform in $p$. **This step is not written out.** It needs the stable-model data to vary algebraically over an open subset of the moduli, which is plausible but unproved here.
+4. Theorem S1 + `T3` then give a $K_1$-point satisfying the guards, and Hensel lifts it to $C_{p_K}(K_1)$. $\square$ (sketch)
+
+### Example 1.3 (CANDIDATE failure of `PU-1` — not yet a counterexample)
 Let $z_2, w_2 \in K_2$ be algebraically independent over $K_1$ with $v(z_2) = \gamma_0 \notin \mathbb{Q}\Gamma_{K_1}$ and $v(w_2) > \gamma_0$, and set
 $$u_2 \;:=\; z_2^p + t w_2^p \;\in\; K_2.$$
-Then $v(u_2) = p\gamma_0 \notin \mathbb{Q}\Gamma_{K_1}$ (since $t w_2^p$ has valuation $1 + p v(w_2) > p\gamma_0$), and $u_2 \notin K_2^p$ (since $\lambda_1(u_2) = w_2 \neq 0$). Because $z_2, w_2$ are algebraically independent over $K_1$, $z_2$ is transcendental over $K_1(u_2)$, so $z_2 \notin A = K_1(u_2)^{\mathrm{alg}} \cap K_2$, and $\gamma_0 = v(z_2) \in \Gamma_{K_2} \setminus \Gamma_A$ while $p\gamma_0 = v(u_2) \in \Gamma_A$. Thus $\Gamma_{K_2}/\Gamma_A$ has nontrivial $p$-torsion!
+Then $v(u_2) = p\gamma_0 \in \Gamma_A$. Also $z_2 \notin A$: if $z_2$ were algebraic over $K_1(u_2)$, then $w_2^p = (u_2 - z_2^p)/t$ would be too, contradicting $\operatorname{trdeg} = 2$. **However**, $\gamma_0 \notin \Gamma_A$ does **not** follow. Some *other* element of $A$ might have value $\gamma_0$, for instance a root in $K_2$ of $Y^p - sY - u_2$ for suitable $s \in K_1(u_2)$, or of $Y^p - u_2 c$ for $c$ with $v(c) = 0$. Turning this into a genuine counterexample needs an explicit $K_2 \models$ (A1) (e.g. a controlled henselian closure of $K_1(z_2, w_2)$ inside a saturated model) in which no element algebraic over $K_1(u_2)$ has value $\gamma_0$.
 
-*Note:* In all concrete curve families tested (tame conics, Artin–Schreier curves $Y^3 - a_0 Y = u + t X^3$), choosing a pure monomial $u_1 = \pi_{\gamma_1} \in K_1$ with $\gamma_1 \in p\Gamma_{K_1} \cap (\alpha, \beta)$ via **RS-1** supplies the $p$-th root $\pi_{\gamma_1/p} \in K_1$ directly and still closes Region 3. Turning this into a general proof for Region 3 (handling Cases B and C as well as `PU-1`) is a concrete, well-posed sub-problem.
+*Note (heuristic, not a proof):* In the concrete curve families examined by hand (tame conics, Artin–Schreier curves $Y^3 - a_0 Y = u + t X^3$), choosing a pure monomial $u_1 = \pi_{\gamma_1} \in K_1$ with $\gamma_1 \in p\Gamma_{K_1} \cap (\alpha, \beta)$ via **RS-1** supplies the $p$-th root $\pi_{\gamma_1/p} \in K_1$ directly and still closes Region 3. Turning this into a general proof for Region 3 (handling Cases B and C as well as `PU-1`) is a concrete, well-posed sub-problem.
 
 ---
 

@@ -1,14 +1,14 @@
-# DS-1 — Galois-Stable Discs, Obstruction to Quantifier-Free $\delta_K(\alpha)$, and Unconditional `(A1)` Persistence
+# DS-1 — Galois-Stable Discs and Unconditional `(A1)` Persistence of $\delta_K(\alpha)$
 
-*Status: working note, 2026-12-08. Resolves **DS-1(b)** from `ROUTE_B_PERFECTNESS_LEDGER.md` §4 in two sharp halves: (1) literal quantifier-free $\lambda$-definability of $\delta_K(\alpha)$ is **FALSE**; (2) yet **exact persistence $\delta_{K_2}(\alpha) = \delta_{K_1}(\alpha)$** (and hence $D(K_2) \neq \emptyset \iff D(K_1) \neq \emptyset$, AND $\mathrm{UKP}_1$) is **PROVED in 8 lines under `(A1)` alone**! Verified by [`scripts/test_ds1.py`](scripts/test_ds1.py).*
+*Status: working note, 2026-12-08, **corrected the same day** (see [`SELF_AUDIT_2026-12-08.md`](SELF_AUDIT_2026-12-08.md)). The first version claimed that literal quantifier-free definability of $\delta_K(\alpha)$ (DS-1(b)) is false. **That claim was wrong and is retracted** (§1). Literal DS-1(b) is **OPEN**. The useful half still stands: **exact persistence $\delta_{K_2}(\alpha) = \delta_{K_1}(\alpha)$** under `(A1)` alone (Thm 2.1, proved). That gives $D(K_2) \neq \emptyset \iff D(K_1) \neq \emptyset$ and $\mathrm{UKP}_1$, which is what transfer actually needs. Checked by [`scripts/test_ds1.py`](scripts/test_ds1.py), which now demonstrates the refutation.*
 
 ---
 
 ## 0. Summary Verdict
 
-1. **Literal DS-1(b) is FALSE (§1):** Even for $p = 2$ and irreducible Artin–Schreier quadratics $P(X) = X^2 + X + b$ over $\mathbb{F}_2((t))$, the best-approximation distance
-   $$\delta_K(\alpha) \;:=\; \sup_{x \in K} v(x - \alpha) \;=\; -\frac{1}{2} \max\bigl(\{0\} \cup \{m \ge 1 \text{ odd} : \Psi_m(b) \neq 0\}\bigr)$$
-   depends on arbitrarily deep $\lambda_0^k$-cancellations between terms of valuations $-2^{k_2} s$ and $-2^{k_1} s$, and **cannot** be expressed by any bounded-depth quantifier-free formula in $\mathcal{L}_{\mathrm{val}} \cup \{t, \lambda_0, \dots, \lambda_{p-1}\}$.
+1. **Literal DS-1(b) is OPEN (§1).** For $p = 2$ and irreducible Artin–Schreier quadratics $P(X) = X^2 + X + b$ over $\mathbb{F}_2((t))$, the best-approximation distance is
+   $$\delta_K(\alpha) \;:=\; \sup_{x \in K} v(x - \alpha) \;=\; -\frac{1}{2} \max\bigl(\{0\} \cup \{m \ge 1 \text{ odd} : \Psi_m(b) \neq 0\}\bigr).$$
+   The earlier "bounded-depth obstruction" (old Prop 1.2) is **refuted**: its own pair $b_1, b_2$ is separated by the depth-0 atomic formula $\mathrm{Sol}_2(1, 1, b + t^{-1})$. Whether $\delta_K(\alpha) > r$ is quantifier-free definable in $\mathcal{L}_{\mathrm{val}} \cup \{t, \lambda_i, \mathrm{Sol}_d\}$ is unresolved. It is also **not needed**, because of §2.
 2. **Transfer consequence of DS-1(b) is UNCONDITIONALLY TRUE under `(A1)` alone (§2):**
    We prove in 8 lines that for **every** embedding $K_1 \subseteq K_2$ of `(A1)`-models (henselian, defectless, residue field $\mathbb{F}_p$, $\mathbb{Z}$-group with minimal positive element $v(t) = 1$, $p$-basis $\{t\}$) and **every** $\alpha \in K_1^{\mathrm{alg}}$ (separable or inseparable!):
    $$\delta_{K_2}(\alpha) \;=\; \delta_{K_1}(\alpha).$$
@@ -28,15 +28,16 @@ $$\delta_K(\alpha) \;=\; \frac{1}{2} \max_{x \in K} v(x^2 + x + b) \;=\; -\frac{
 
 *Proof.* Since $P$ is irreducible over $K$, Hensel's Lemma forces $v(x^2 + x + b) \le 0$ for all $x \in K$, so $v(\alpha - x) = \frac{1}{2} v(P(x))$ for every $x \in K$ (Newton polygon of $Y^2 + Y + P(x)$). By Proposition 1.1 of `NC1_NONCOVERING.md`, $\max_{x \in K} v(\wp(x) + b)$ is attained by cancelling all even-order poles and equals $-\max(\{0\} \cup \{m \ge 1 \text{ odd} : \Psi_m(b) \neq 0\})$. $\blacksquare$
 
-### Proposition 1.2 (Obstruction to bounded-depth quantifier-free $\lambda$-formulas)
-Fix any integer depth $D_0 \ge 1$ and odd integer $s \ge 5$. Put $k_1 := D_0 + 2$, $k_2 := D_0 + 5$, and compare
+### Retraction 1.2 (old "Proposition 1.2" is FALSE)
+The first version of this note took, for depth $D_0 \ge 1$ and odd $s \ge 5$ with $k_1 := D_0 + 2$ and $k_2 := D_0 + 5$,
 $$b_1 \;:=\; t^{-2^{k_2} s} + t^{-2^{k_1} s} + t^{-1}, \qquad b_2 \;:=\; t^{-2^{k_2} s} + t^{-2^{k_1}(s - 2)} + t^{-1}.$$
-Then:
-1. $\Psi_s(b_1) = 1 + 1 = 0$ and $\Psi_1(b_1) = 1$, so $\delta_K(\alpha_1) = -1/2 > -s/2$.
-2. $\Psi_s(b_2) = 1$ (and $\Psi_{s-2}(b_2) = \Psi_1(b_2) = 1$), so $\delta_K(\alpha_2) = -s/2 \ngtr -s/2$.
-3. Yet for **every** $0 \le j \le D_0$, $\lambda_1(\lambda_0^j(b_1)) = \lambda_1(\lambda_0^j(b_2))$ (equals $t^{-1}$ for $j = 0$, and $0$ for $1 \le j \le D_0$) and $v(\lambda_0^j(b_1)) = v(\lambda_0^j(b_2)) = -2^{k_2 - j} s$.
+It correctly computed $\delta_K(\alpha_1) = -1/2$ and $\delta_K(\alpha_2) = -s/2$. It then claimed that no bounded-depth quantifier-free formula in $\mathcal{L}_{\mathrm{val}} \cup \{t, \lambda_0, \lambda_1, \mathrm{Sol}_2\}$ distinguishes them. **This is false.** The term $b + t^{-1}$ has depth 0, and:
+- $b_1 + t^{-1} = t^{-2^{k_2}s} + t^{-2^{k_1}s}$. Here $\Psi_s = 1 + 1 = 0$, every other $\Psi_m$ vanishes, and the constant term is $0$. So $b_1 + t^{-1} \in \wp(K)$ and $K \models \mathrm{Sol}_2(1, 1, b_1 + t^{-1})$. The explicit root is $x = t^{-2^{k_2-1}s} + \dots + t^{-2^{k_1}s}$.
+- $b_2 + t^{-1}$ has $\Psi_s = 1$, so $K \models \neg\mathrm{Sol}_2(1, 1, b_2 + t^{-1})$.
 
-Taking $k_2 - D_0 > \log_2 N_0$ (for any fixed degree bound $N_0$) and replacing $t^{-1}$ by $t^{-m_0}$ (an independent odd integer $1 \ll m_0 \ll s$) prevents any bounded-degree, bounded-$\lambda$-depth quantifier-free formula in $\mathcal{L}_{\mathrm{val}} \cup \{t, \lambda_0, \lambda_1, \mathrm{Sol}_2\}$ from distinguishing $\delta_K(\alpha_1) > -s/2$ from $\delta_K(\alpha_2) \le -s/2$.
+The argument only compared $\lambda$-coefficients and valuations. It ignored the field operations combined with $\mathrm{Sol}_2$, which are exactly what detects Artin–Schreier cancellation.
+
+**Status.** Literal DS-1(b) is **open**: is "$\delta_K(\alpha) > r$" quantifier-free definable, uniformly in the coefficients of the minimal polynomial of $\alpha$, in $\mathcal{L}_{\mathrm{val}} \cup \{t, \lambda_i, \mathrm{Sol}_d\}$? Plausibly yes for AS quadratics: iterate "subtract the best $\wp$-approximation" using Sol on shifted terms. But no proof is given. Thm 2.1 below makes the question irrelevant for transfer.
 
 ---
 
@@ -74,5 +75,6 @@ Multiplying over $j = 1, \dots, n$ yields $v(P(x_1^*)) \ge v(P(x_2))$. $\blacksq
 ## 3. Verification Summary (`scripts/test_ds1.py`)
 
 Executed `python3 next_phase/scripts/test_ds1.py` (`EXIT=0`):
-- Verified Proposition 1.2 ($p = 2$, $D_0 = 4$, $s = 7$, $k_1 = 6$, $k_2 = 9$): $\delta_K(\alpha_1) = -1/2$ vs. $\delta_K(\alpha_2) = -7/2$, while $\lambda_1(\lambda_0^j(b_1)) = \lambda_1(\lambda_0^j(b_2))$ and $v(\lambda_0^j(b_1)) = v(\lambda_0^j(b_2))$ for all $0 \le j \le 4$.
-- Verified Lemma 1.1 exhaustively on $X^2 + X + (t^{-3} + t^{-2} + t^{-1} + 1)$ over $\mathbb{F}_2((t))$ ($\max_x v(x^2 + x + b) = -3$).
+- **Refutes** old Prop 1.2 ($p = 2$, $D_0 = 4$, $s = 7$, $k_1 = 6$, $k_2 = 9$). $\mathrm{Sol}_2(1, 1, b_1 + t^{-1})$ holds: an explicit 3-term root is constructed and $x^2 + x = b_1 + t^{-1}$ is checked exactly. $\mathrm{Sol}_2(1, 1, b_2 + t^{-1})$ fails: a residual odd pole $t^{-7}$ remains.
+- Checks Lemma 1.1 exhaustively on $X^2 + X + (t^{-3} + t^{-2} + t^{-1} + 1)$ over $\mathbb{F}_2((t))$ ($\max_x v(x^2 + x + b) = -3$).
+- Thm 2.1 / Cor 2.2 are pure proofs (no script).

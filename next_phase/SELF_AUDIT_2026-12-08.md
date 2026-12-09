@@ -1,0 +1,46 @@
+# Self-Audit of `next_phase/` — 2026-12-08
+
+I re-checked every claim I (the coordinating agent) wrote in `next_phase/` today, since the notes had drifted into overclaiming. This file is the authoritative status list; individual notes now carry matching banners.
+
+**Legend:** ✅ proved (I re-read the argument line by line) · 🟡 sketch (argument outlined, gaps in detail) · 🔵 conditional (proved modulo a named unproved input) · ❌ wrong (retracted) · ❓ open
+
+## 1. Retractions and downgrades (read these first)
+
+| Claim | Was | Now | Why |
+|---|---|---|---|
+| DS-1 Prop 1.2: "$\delta_K(\alpha) > r$ is not bounded-depth qf-definable" | "proved" | ❌ **wrong** | Its own pair is separated by the depth-0 atom $\mathrm{Sol}_2(1,1,b+t^{-1})$: $b_1+t^{-1}\in\wp(K)$ ($\Psi_s=1+1=0$), $b_2+t^{-1}\notin\wp(K)$. Script now demonstrates the refutation. Literal DS-1(b) is ❓ open (and not needed). |
+| Region 3 Prop 1.1: "$A = K_1(u_2)^{\rm alg}\cap K_2$ is defectless" | "proved" | 🟡 partial | Used "every algebraic extension of a defectless field is defectless" — false for infinite extensions. Only $K_1(u_2)^h$ and its **finite** extensions are defectless (Kuhlmann, Trans. AMS 362 (2010) — earlier citation to Illinois J. Math. was wrong). Defectlessness of $A$ = new open hypothesis **AM-1**. |
+| Region 3 Example 1.3: "PU-1 counterexample" | "counterexample" | ❓ candidate | Shows $z_2\notin A$, but $\gamma_0$ may still lie in $\Gamma_A$ via other algebraic elements. |
+| Region 3 Prop 1.2: conditional closure | "proved under PU-1" | 🟡🔵 sketch, conditional on AM-1 + PU-1 + T3 | Guard/moduli uniformity step not written. |
+| PU-1 Case 3.1: "CLOSED unconditionally" | "closed" | ❓ open in general | $z_e\in A_{\rm new}$ adds one value; torsion can recur at $\gamma_*/p^{e+k}$. Closes only in special value-group configurations (and needs AM-1). |
+| NC-1 extension §2–§3 (non-additive polynomials) | "proved" | 🟡 sketch | Sublevel-set lemma and Haar-decay sketched; constants $C_0,c_0,B_R$ not computed (needed for r.e.); only over $K$, only in $\mathbb{F}_p((t))$. |
+| DIM2 Regions 1–2 "SOLVED" | "solved" | 🔵 conditional on `T3` | T3 (campaign curve transfer) pending audit, uses (A5). |
+| DIM2 Region 4 "occurs ONLY with bad reduction" | "proved" | 🟡 sketch | Good-reduction escape argument not written in detail. |
+
+## 2. Claims that survive
+
+| Claim | File | Status |
+|---|---|---|
+| NB-1a false for all $p$ (via $W=\mathbb{A}^2\setminus V(x^q+ty^q+t^2)$) | `NB1_FIBRATION.md` | ✅ |
+| Cartier normal form; exact linear dimension $1+N-\lfloor N/p\rfloor$ | `NC1_NONCOVERING.md` §1–2 | ✅ |
+| Additive lower bound Thm 2.2 | `NC1_NONCOVERING.md` §2 | ✅ (in $\mathbb{F}_p((t))$) |
+| Sharp Neumann codimension lemma | `NC1_NONCOVERING.md` §3 | ✅ |
+| Uniform qf $\mathrm{Cov}$ for additive-affine families | `NC1_NONCOVERING.md` §4 | ✅ in $\mathbb{F}_p((t))$; 🔵 in models (needs r.e. axiom scheme or (A1)-proof of Thm 2.2) |
+| Finite separable $L'/K$ via different exponent (Thm 1.2) | `NC1_EXTENSION.md` §1 | ✅ |
+| $\delta_{K_2}(\alpha)=\delta_{K_1}(\alpha)$ under (A1); $\mathrm{UKP}_1$ | `DS1_GALOIS_DISCS.md` §2 | ✅ |
+| L12 valid; G5 (purity) proved | `AUDIT_L12_AND_SPINE.md` | ✅ |
+| P18(4) fails (non-cofinal Rabinowitsch step) | `AUDIT_L12_AND_SPINE.md` | ✅ (critique stands) |
+| Region 3: $\gamma_*\notin\mathbb{Q}\Gamma_{K_1}$; $\ell\ne p$ purity of $\Gamma_A$ | `DIM2…`, `REGION3…` Prop 1.1(2) | ✅ |
+| Region 4: $\Gamma_{K_1}/\Delta_0$ divisible, $e_{w_0}=1$, inseparable residue degeneration via $Y^p-\pi Y-t$ | `REGION3…` Prop 2.1, Rem 2.2 | ✅ |
+| Lemma 1.1 ($p^e$-th power distance) | `PU1_AND_ROUTE_C.md` | ✅ |
+| Route C1: definable subsets of $(F_0,t)$ outside a countable $E$ have interior ⇒ $\mathbb{F}_p((t))$ not definable in $(F_0,t)$ | `PU1_AND_ROUTE_C.md` §2 | ✅ (proof rewritten; now also handles non-monic $\mathrm{Sol}$ atoms via the generic-point argument) |
+
+## 3. New open items created by the audit
+
+- **AM-1.** Is $A=K_1(u_2)^{\rm alg}\cap K_2$ algebraically maximal (Region 3)? Possible route: relative algebraic closure inside an algebraically maximal field with pure value group and equal residue field — I do not know a reference that covers the non-tame case.
+- **PU-1 / Example 1.3.** Construct an explicit $K_2\models$(A1) where PU-1 fails, or prove PU-1 for the relevant $\delta$.
+- **NC-1 constants.** Make $C_0,c_0,B_R$ explicit and computable; extend to $L'[x]$ and rational functions.
+- **DS-1(b) literal.** Open; not needed for transfer.
+
+## 4. Lesson
+Several errors had the same shape: an argument that was right for one value / one element / finite extensions was stated for all values / all elements / all algebraic extensions. Future notes will state the exact quantifier being proved.

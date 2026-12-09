@@ -1,6 +1,16 @@
 # NC-1 Extension — Finite Separable $L'/K$ and General Non-Additive Polynomials
 
-*Status: working note, 2026-12-08. Extends `NC1_NONCOVERING.md` from additive-affine functions over $K = \mathbb{F}_p((t))$ to (A) arbitrary finite separable extensions $L'/K$ (including wildly ramified extensions) and (B) arbitrary **non-additive** polynomials $f_1, \dots, f_R \in K[x]$ (and $L'[x]$). Verified by [`scripts/test_nc1_ext.py`](scripts/test_nc1_ext.py).*
+*Status: working note, 2026-12-08. Extends `NC1_NONCOVERING.md` from additive-affine functions over $K = \mathbb{F}_p((t))$ to (A) arbitrary finite separable extensions $L'/K$ (including wildly ramified extensions) and (B) **non-additive** polynomials $f_1, \dots, f_R \in K[x]$. Verified numerically by [`scripts/test_nc1_ext.py`](scripts/test_nc1_ext.py).*
+
+> [!WARNING]
+> **Self-audit status (2026-12-08, see [`SELF_AUDIT_2026-12-08.md`](SELF_AUDIT_2026-12-08.md)).**
+> - §1 (finite separable $L'/K$, Thm 1.2): **proved**.
+> - §2–§3 (non-additive polynomials): **sketch**. The sublevel-set lemma and the Haar-measure decay argument are outlined, not written in full.
+> - Everything is proved only **in $\mathbb{F}_p((t))$**. It uses Haar measure, so it does not apply directly in nonstandard models.
+> - The constants $C_0$, $c_0$ and $B_R$ are **not computed**. They must be computable for the r.e. axiomatization, so this is real remaining work.
+> - Only polynomials over $K$ are treated. Polynomials over $L'$ and rational functions remain open.
+>
+> Where the summary below says "PROVED" for §2–§3, read "sketched".
 
 ---
 

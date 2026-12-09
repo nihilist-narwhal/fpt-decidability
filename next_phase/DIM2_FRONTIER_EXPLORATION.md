@@ -2,6 +2,13 @@
 
 *Status: exploratory analysis, 2026-12-08. Maps the exact geometric structure of the single remaining hard wall on both Route B (imperfect-base fibration) and Route A (Pillar 1: $\mathcal{H}_2^{\mathrm{plain,cof}}$).*
 
+> [!WARNING]
+> **Self-audit status (2026-12-08, see [`SELF_AUDIT_2026-12-08.md`](SELF_AUDIT_2026-12-08.md)).**
+> - **Regions 1–2 are "solved" only conditionally on `T3`.** `T3` is the campaign's curve-transfer theorem $\mathcal{H}_1^{\mathrm{plain,cof}}$; it is pending audit and uses (A5).
+> - **Region 3:** the derivation $\gamma_* \notin \mathbb{Q}\Gamma_{K_1}$ is proved, using residue field $\mathbb{F}_p$ and G5 purity. Closing Region 3 is open; see `REGION3_REGION4_ANALYSIS.md` and `PU1_AND_ROUTE_C.md`.
+> - **Region 4:** the "good-reduction escape" (step 3), and hence the "ONLY when bad reduction" conclusion (step 4), is a **sketch**.
+> - **Bertini:** smoothness of the generic fibre of a generic pencil needs no Veronese. The Veronese is only relevant for Lefschetz-type control of the singular fibres.
+
 ---
 
 ## 1. Why the $d = 1 \to d = 2$ Wall Splits Sharply Between Route B and Route A

@@ -1,6 +1,6 @@
 # NC-1 — Explicit $K/\wp(K)$, Sharp Neumann Bound, and Uniform Non-Covering in $\mathbb{F}_p((t))$
 
-*Status: working note, 2026-12-08. Develops **NC-1(b), NC-1(c), and NC-1(d)** from `ROUTE_B_PERFECTNESS_LEDGER.md` §4. Verified for $p \in \{2, 3, 5\}$ by [`scripts/test_nc1.py`](scripts/test_nc1.py).*
+*Status: working note, 2026-12-08. Develops **NC-1(b), NC-1(c), and NC-1(d)** from `ROUTE_B_PERFECTNESS_LEDGER.md` §4. Verified for $p \in \{2, 3, 5\}$ by [`scripts/test_nc1.py`](scripts/test_nc1.py). Self-audit: §1–§3 proved; §4 proved **in $\mathbb{F}_p((t))$** only — see the scope caveat at the end of §4 and [`SELF_AUDIT_2026-12-08.md`](SELF_AUDIT_2026-12-08.md).*
 
 ---
 
@@ -63,7 +63,7 @@ Let $A(x) = \sum_{k=0}^d a_k x^{p^k} \in K[x]$ have Cartier normal form $\alpha_
 $$L_0(n) := v(\alpha_0) + n, \qquad L_k(n) := \min_{1 \le i \le p-1} \bigl(i + p v(\alpha_{k,i}) + p^k n\bigr) \quad (1 \le k \le d),$$
 (with $\min = +\infty$ if all terms for that $k$ vanish), and define the **cutoff**
 $$n_{\max}(A) \;:=\; \max\Bigl(\{-v(\alpha_0)\} \cup \bigl\{\lceil -(p v(\alpha_{k,i}) + i)/p^k \rceil : 1 \le k \le d,\, 1 \le i \le p-1,\, \alpha_{k,i} \neq 0\bigr\}\Bigr).$$
-(Wait: convention: for every $x$ with $v(x) > n_{\max}(A)$, every term of the Cartier normal form has valuation $\ge 1$, so $A(x) \in \mathfrak{m} \subseteq \wp(K)$.) Then:
+By construction, for every $x$ with $v(x) > n_{\max}(A)$ each term of the Cartier normal form has positive valuation, so $A(x) \in \mathfrak{m} \subseteq \wp(K)$. Then:
 $$\dim_{\mathbb{F}_p} \operatorname{im}\bigl(A : D(K) \to K/\wp(K)\bigr) \;\ge\; \frac{p - 1}{p} \left\lfloor \frac{n_{\max}(A) - \delta - d}{d + 1} \right\rfloor.$$
 
 *Proof.* Put $L(n) := \min_{0 \le k \le d} L_k(n)$ for real $n \in [\delta, n_{\max}(A)]$. Notice:
@@ -109,6 +109,13 @@ $$\forall \text{(config data)}\; \Bigl(\text{certified} \;\wedge\; \neg\mathrm{C
 - Notice how C1 ($f_c(x) = t^{-1}(x^p - x) + c$ on $D = \{v(x) \ge 1\}$) is handled: $n_{\max} - \delta = 1 - 1 = 0 \le B$, and $\mathrm{Cov}$ evaluates to **TRUE** (every $u_0 \in \mathbb{F}_p$ is covered by $f_{u_0}$), so the hypothesis $\neg\mathrm{Cov}$ is **FALSE** and (G4') is vacuously true!
 - Meanwhile, if even ONE $c \in \mathbb{F}_p$ is omitted (only $p-1$ functions), $\mathrm{Cov}$ is **FALSE** and (G4') correctly asserts an uncovered $K$-point.
 - **What remains open:** (i) finite separable extensions $L'/K$ (replacing $K/\wp(K)$ by $L'/\wp(L')$ and tracking $[L':K]$ and the different exponent in $B$); (ii) **non-additive rational functions $f_j \in L'(x)$**, where $f_j^{-1}(\wp(L'))$ is no longer an affine subspace of $D(K)$ — linearization on subdiscs of bounded depth would reduce to Theorem 4.1 if the subdisc depth is uniformly bounded, which is open.
+
+> [!IMPORTANT]
+> **Scope caveat (added in the 2026-12-08 self-audit).** Theorems 2.2 and 4.1 are proved **in $\mathbb{F}_p((t))$**. Using $\mathrm{Cov}$ inside a transfer argument over arbitrary models $K_1 \subseteq K_2$ needs the dimension bound "$n_{\max}(A) - \delta > B \Rightarrow \dim \operatorname{im}(A|_D) \ge R$" to hold in those models. Two ways to get it:
+> - Add it as an r.e. axiom scheme, one axiom for each $(p, d, R)$. This is legitimate, because it is true in $\mathbb{F}_p((t))$.
+> - Or re-prove Thm 2.2 from (A1). The proof uses only the Cartier normal form, $p$-basis digits and Prop 1.1. The digit-basis description of $K/\wp(K)$ (Prop 1.1) is the part that needs care in nonstandard models.
+>
+> **Positive observation (sketch).** A corrected (G4') with hypothesis $\neg\mathrm{Cov}$ would plug into `prop:caseA` of `paper-revised.tex` like this. In $K_2$ at $p_A$, the witness $w_2$ is uncovered, so $K_2 \models \neg\mathrm{Cov}$ at the configuration. $\neg\mathrm{Cov}$ is quantifier-free, so it can be included in $\Theta$ and transfers down to $K_1$, where (G4') then supplies the uncovered point. This is only for additive-affine configurations, and the bookkeeping is not written out.
 
 ---
 

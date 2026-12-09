@@ -80,3 +80,14 @@ Several errors had the same shape: an argument that was right for one value / on
 - **Next bet:** Conjecture EP (eventual periodicity in the distance to a singular point). Proved only in the weighted-homogeneous case, for weighted distance.
 - **RoS claim:** treated as unaudited. If true, existential decidability follows via Denef–Schoutens, and MO's remaining value is quantitative.
 - **Correction made while writing:** a first draft stated exact periodicity for the *plain* distance in the quasi-homogeneous case. Only the weighted-distance version is proved; the plain-distance version is now marked 🔵.
+
+## 8. Addendum (9 Dec): acting as if RoS holds ([ROS_TO_FULL_THEORY.md](ROS_TO_FULL_THEORY.md))
+
+- **Standing hypothesis:** Bhatt–Kollár-hosted Lean release (`overview.pdf` §2: Theorems A, C/L, D, M) treated as a working black box; independent Lean audit still open.
+- **Immediate wins (conditional on Theorem M):**
+  - $\mathrm{Th}_\exists(\mathbb{F}_p((t)), t)$ decidable ✅ (ADF Cor. 1.6);
+  - $\mathrm{Th}_{\forall_1\exists}(\mathbb{F}_p((t)), v_t)$ (without $t$) decidable ✅ (Cambridge Core Sept 2025, Thm 1.4(e); authors to verify 🟡);
+  - **Uniform F-finite Resolution in $\mathcal{L}_{\mathrm{ring},\lambda}(t)$-families** ✅ (proved via extended Jacobian criterion over $p$-basis $\{t\}$ + compactness; exact Matsumura theorem number 🟡);
+  - Campaign Pillar 2 closed in all dimensions ✅; Pillar 1 reduced to **projective regular** geometrically integral $K_1$-varieties ✅.
+- **Why full $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is still open:** no uniform integral models in families ($xy=a$, Wave 47 Kulikov); non-noetherian rank $\ge 2$ base $\mathcal{O}_{K_1}$ in nonstandard models; total-space resolution does not smooth morphisms; Popescu ind-smoothness fails for immediate char-$p$ extensions with transcendence defect.
+- **Next two tracks:** Track 3A ($\mathrm{Th}_{\forall_1\exists}$ with $t \implies \mathrm{Th}_{\forall\exists}$); Track 3B (audit T3 + Pillar 1 on projective regular surfaces).

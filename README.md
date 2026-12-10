@@ -2,9 +2,11 @@
 
 > **Goal:** Prove (or find the exact obstruction to) first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ (Ax–Kochen / Ershov 1965) via model-completeness of a recursively enumerable subtheory $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$ — or via a direct decision procedure.
 >
-> **Honest Status (2026-12-09):** Full first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is **OPEN**. The repository has two complementary layers:
+> **Honest Status (2026-12-10):** Full first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is **OPEN**. The repository has two complementary layers:
 > - **`next_phase/` (Dec 8–9 Strategic & Structural Audits — START HERE):** High-level, dimension-free, degree-free structural theorems, exact refutations of dead ends, and the sharpest live open edges (all backed by exact zero-float Python verifiers in `next_phase/scripts/` and the authoritative audit ledger in [`next_phase/SELF_AUDIT_2026-12-08.md`](next_phase/SELF_AUDIT_2026-12-08.md)).
-> - **Formal Harvest Canon (`core_spine/`, `phase1_ukp2/`, `phase2_ukp3/`, `phase4_r4_cf_engine/`, `notes/`, `audits/`):** `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports closing all-degree $\mathrm{UKP}_2$ (`T17`), curve transfer (`T3`), $D$-dim `FracCore`, all-dim discrete/Hahn-discrete `(R4)`, and broad $n=2,3$ families.
+> - **Formal Harvest Canon (`core_spine/`, `phase1_ukp2/`, `phase2_ukp3/`, `phase4_r4_cf_engine/`, `notes/`, `audits/`):** `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports closing all-degree $\mathrm{UKP}_2$ (`T17`), conditional curve transfer (T3, certificate construction under renewed audit), $D$-dim `FracCore`, all-dim discrete/Hahn-discrete `(R4)`, and broad $n=2,3$ families.
+
+> **Where the proof can break (10 Dec).** A smooth conic defeats induction with a fixed intermediate parameter. One projection of a smooth degree-(p+1) surface fails while another works for the same witness. In every dimension, witnesses whose coarse residues retain the full transcendence degree transfer by coarsened AKE. The older curve-certificate proof uses a false genus-one multiplicity bound. The two-variable reduction needs only a narrower genus-at-least-two certificate, whose uniform construction remains open. [Examples, proofs and next tests](next_phase/LATER_PROOF_STRESS_TEST.md)
 
 > **Two-variable milestone (proof draft, 10 Dec).** Under smooth projective curve transfer from arbitrary immediate extensions, every simultaneous congruence system in two scalar unknowns transfers at arbitrary degree and precision. The proof allows an auxiliary algebraic point outside the original extension. The corresponding pure two-generator case follows; surface witnesses with nontrivial local defect remain open. [Dimension reduction and exact curve hypothesis](next_phase/IMMEDIATE_BALLS_AND_PROJECTIVE_TRANSFER.md) · [Independent interpolation proof on residue charts](next_phase/INTERPOLATION_AT_NONATTAINED_CUTS.md)
 
@@ -47,8 +49,8 @@ OPERATING RULES:
 
 ### What We KNOW (Proved & Audited)
 
-1. **All $d = 1$ curves are closed (`T3`, `T17-AllDeg-UKP2`, `NC-1`):**
-   - Pure curve transfer $C(K_2) \neq \emptyset \implies C(K_1) \neq \emptyset$ holds for all smooth projective curves of all genera over `(A1)+(A5)` ([`next_phase/T3_AUDIT_AND_D2_FRONTIER.md`](next_phase/T3_AUDIT_AND_D2_FRONTIER.md) ✅).
+1. **Curve transfer and separate two-variable results:**
+   - Pure curve transfer follows from suitable lower certificates and the local point checks. Uniform production of certificates true over the standard field remains conditional. [Correction and narrower sufficient input](next_phase/LATER_PROOF_STRESS_TEST.md)
    - All-degree 2-var $\mathrm{UKP}_2$ is 100% closed ([`phase1_ukp2/`](phase1_ukp2/) ✅).
    - Universal $\mathfrak{d}_{L'/K}$-independent, 100% $\lambda$-free polynomial `NC-1` (1-var Artin–Schreier non-covering) is proved with explicit computable constants $(c_0, C_0, B_R)$ across **every** finite extension $L'/K$ ([`next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md`](next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md) Thms 1.1–1.2 ✅).
 2. **Everything without transcendence defect is closed:**

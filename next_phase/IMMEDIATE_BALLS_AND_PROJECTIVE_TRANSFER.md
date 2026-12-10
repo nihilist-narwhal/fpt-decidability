@@ -1,5 +1,7 @@
 # Algebraic replacements for congruences and the projective transfer hierarchy
 
+> **Sharper curve input, 10 December.** With two coordinates and at least one congruence, the integrality guards force the constructed complete-intersection curve to have genus at least two by adjunction. This bypasses a false genus-one estimate in the proposed lower certificate. [Proof and remaining certificate obligation](LATER_PROOF_STRESS_TEST.md)
+
 Proof draft, 10 December 2026. The new valuation lemma has no characteristic restriction. The applications below use the fine valuation, with v(t)=1, in equal characteristic p. The paper-level goal remains conditional on full RoS as in the [roadmap](ROS_TO_FULL_THEORY.md). The curve certificate hypothesis used below is separate.
 
 ## A closed ball with an algebraic point of least degree

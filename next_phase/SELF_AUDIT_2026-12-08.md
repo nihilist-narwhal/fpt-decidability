@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **10 December stress test.** Withdraw the unconditional geometric input for T3. The genus-one bound fails, but unmarked genus-at-least-two guarded complete intersections suffice for the conditional bivariate theorem. Full coarse residue transcendence degree gives existential transfer in all dimensions by coarsened AKE, independently of curve certificates. Fixed-parameter induction fails even on a conic; adaptive joint projection survives the degree-(p+1) surface test. [Proofs and precise open obligations](LATER_PROOF_STRESS_TEST.md)
+
 I re-checked every claim I (the coordinating agent) wrote in `next_phase/` today, since the notes had drifted into overclaiming. This file is the authoritative status list; individual notes now carry matching banners.
 
 **Legend:** ✅ proved (I re-read the argument line by line) · 🟡 sketch (argument outlined, gaps in detail) · 🔵 conditional (proved modulo a named unproved input) · ❌ wrong (retracted) · ❓ open

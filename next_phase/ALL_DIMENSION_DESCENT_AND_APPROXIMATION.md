@@ -2,6 +2,8 @@
 
 Research proof draft, 10 December 2026. We ask for a move that preserves an arbitrary finite test while lowering the number of independent parameters over the **original** lower field. Two different requirements appear in this question. One can ask for a replacement that is as close as prescribed to the actual point, or simply for a replacement satisfying the given test. They differ already on an elementary mixed surface.
 
+**Subsequent round.** [Nonlocal transfer via relative digits and initial schemes](NONLOCAL_INITIAL_DEGENERATION.md) gives two sufficient rules and smooth hypersurface counterexamples to their universal use in fixed coordinates.
+
 ## A strict decrease measured over the completion
 
 Let $K\subset E$ be henselian valued fields in characteristic $p$ in the cofinal Laurent setting. For the following argument the relevant assumptions are that $K$ has singleton $p$-basis $t$, $vK$ has least positive value $v(t)=1$ and is a $\mathbb Z$-group, $v(t)\notin p vE$, and $vK$ is cofinal in $vE$. Write $P=(P_1,\ldots,P_n)$ for a finite tuple in $E$, $F=K(P)$, and $D=\widehat K$, embedded in the completion of the chosen fine henselization $F^h\subset E$. Put

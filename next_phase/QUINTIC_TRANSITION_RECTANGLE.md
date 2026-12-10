@@ -1,6 +1,6 @@
 # The positive quintic transition above 7B/256
 
-The toric change extends the uniform conclusion below to the open bound $w(U)>7B/256$, including part of its endpoint.
+The toric change below gives the open bound $w(U)>7B/256$. Subsequent arguments cover the [endpoint ray](QUINTIC_TRANSITION_ENDPOINT_RAY.md), the [lower open boundary](QUINTIC_TRANSITION_SMALL_X.md) and all [remaining cases at B/40](QUINTIC_B40_RESIDUE.md). This completes the [all-branch proof](QUINTIC_PROGRESS_CHECKPOINT.md). The [reconstruction script](scripts/quintic_transition_table.py) verifies both tables below against the original quintic.
 
 Under the hypotheses of [the positive-shell theorem](TWO_HIDDEN_POSITIVE_SHELLS.md), every point of the characteristic-two quintic with
 $$
@@ -63,7 +63,7 @@ For 0<x<7/68 these calculations leave only the following possible stalls after t
 
 ## A toric change covers the upper remaining boundary
 
-The whole open range $3/32<x<7/68$ also transfers. Thus the uniform bound improves to **$u>7B/256$**. At $x=3/32$ the triple point $k=47/64$ transfers as well, together with $k\ge73/96$. The proof below leaves part of the intervening vertical segment at this endpoint open.
+The whole open range $3/32<x<7/68$ also transfers. Thus the uniform bound improves to **$u>7B/256$**. At $x=3/32$ the triple point $k=47/64$ transfers as well, together with $k\ge73/96$. The [endpoint-ray proof](QUINTIC_TRANSITION_ENDPOINT_RAY.md) treats the intervening vertical segment.
 
 Only the boundary $k=7/8-3x/2$ and its possible derivative cancellation remain from the previous sections. Use the following invertible change of Laurent coordinates:
 $$

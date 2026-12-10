@@ -82,4 +82,22 @@ Indeed the new tail is the single expression $bU^N h^r A(h)$. When integral it c
 
 The same calculation gives a relative reduction in any dimension. Allow the coefficients of $A$ to be rational functions of additional scalars $P_1,\ldots,P_e$, regular and coarse integral at the point, keeping $g_0,g_1$ fixed. On the integral-tail chart retain these $e$ scalars together with the two terminal coordinates. They recover the original tuple in their fine henselization, including the tail correction. The equation therefore reduces a guarded problem on $e+3$ scalars to one on $e+2$. Turning this into unconditional guarded transfer for $e>0$ would require the corresponding lower-arity theorem.
 
-The decreasing integer belongs to (1). In (2) it becomes available after the error in (4) can be removed. A proof for all witnesses, even at fixed $q=4,N=16$, must handle further points at which that error still has negative value. [Positive collision calculations](QUINTIC_COLLISION_CHART.md) · [Exact finite-field polynomial checks](scripts/power_plus_one_checks.py)
+## A local test when an exact coefficient power is unavailable
+
+The final calculation in the [small transition chart](QUINTIC_TRANSITION_SMALL_X.md) suggests the following independent sufficient test. It applies in any characteristic. Let $Q=p^j>1$ and let $n>Q$ be prime to $p$. Suppose a chart with $e$ integral parameters $\mathbf P$ and a fiber coordinate $z$ of positive value has equation
+
+$$
+ \wp(y)=a\big(Uz^n+Cz^Q\big)+bG+E .
+$$
+
+Here $\alpha=w(a)<\beta=w(b)<0$, $a$ has a $Q$th root in the base, and $\alpha/Q\ge\beta$. All coefficient functions are integral and regular on the chart, with denominators that are units on reduction. Allow auxiliary coordinates determined by simple residual equations with invertible auxiliary Jacobian. The following assumptions are identities or divisibilities in these coordinates, so they persist when taking residual derivatives.
+
+* $E/b$ is zero on reduction. There is an available regular $C_0$ on the chart with
+  $C=C_0^Q+z^{\,n-Q}C_1+\theta C_2$, where $w(\theta)\ge\beta-\alpha$ and $C_1,C_2$ are regular integral functions.
+* $U+C_1$ is a unit at the witness. On the residual coefficient chart at $z=0$, the reduction of $G$ has a nonzero derivative in one parameter direction after solving the auxiliary equations.
+
+Then the original point lies in the fine henselization of at most $e+1$ scalars. Indeed remove the $Q$th power $(a^{1/Q}C_0z)^Q$ by the ordinate shift. Its replacement has value strictly above $\beta$. The term $a\theta C_2z^Q$ is also strictly above $\beta$. If $z\ne0$, put $v=w(z)$. When $\alpha+nv\le\beta$, keep $\mathbf P$ and the shifted ordinate. After scaling $z$ to a unit the term with exponent $n$ has a simple derivative. At equality the other possible term reduces to $G$ at $z=0$, independently of the normalized fiber variable. When $\alpha+nv>\beta$, keep $z$, the shifted ordinate and the other $e-1$ parameters. After scaling by $b$, the indicated derivative of $G$ recovers the last parameter by Hensel. The latter argument also handles $z=0$. The auxiliary equations recover their actual roots in either projection.
+
+This criterion allows arbitrarily large contact order $n$ and any number of coefficient parameters. Its substantive hypothesis is the indicated approximation of $C$ by a power *on the chart*, together with a nonvanishing derivative in the next residual coefficient. A value estimate only at one point does not suffice for that derivative argument. Several of the quintic calculations above construct such approximations from new coordinates. The criterion itself supplies no procedure for producing them at an arbitrary singularity.
+
+The decreasing integer belongs to (1). In (2) it becomes available after the error in (4) can be removed. For $q=4,N=16$ in the original characteristic-two quintic, further changes of variables now treat all those points. At other exponents a uniform argument for negative error remains open. [Complete quintic proof](QUINTIC_PROGRESS_CHECKPOINT.md). [Positive collision calculations](QUINTIC_COLLISION_CHART.md) · [Exact finite-field polynomial checks](scripts/power_plus_one_checks.py)

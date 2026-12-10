@@ -1,6 +1,6 @@
 # A Hahn witness on the deep positive quintic tie
 
-> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+> **Later result.** Every affine witness of the sixteenth-power quintic now transfers under the lower curve input, including the colliding roots and both transition endpoints. [All-branch theorem and proof map](QUINTIC_PROGRESS_CHECKPOINT.md)
 
 Take the countable elementary lower field $K$ of the [two-hidden-witness construction](TWO_HIDDEN_QUINTIC_WITNESSES.md), containing $t$ and all $s^q$, in $E=\mathbb F_2((t))((s^{\mathbb Q}))$. Let $w$ be the $s$-valuation. The equation
 $$

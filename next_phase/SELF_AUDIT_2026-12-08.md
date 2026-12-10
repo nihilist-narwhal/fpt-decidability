@@ -1,6 +1,6 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
-> **Quintic collision and unbounded degree (10 Dec).** The two-hidden quintic now transfers at every parameter slope except two remaining equality cases, conditional on lower curve transfer. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [Proofs and exact frontier](QUINTIC_PROGRESS_CHECKPOINT.md)
+> **Quintic collision and unbounded degree (10 Dec).** Every affine point of the two-hidden characteristic-two quintic now transfers all its joint finite tests, conditional on lower curve transfer in the stated monomial setting. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [All-branch theorem, checks and next obstruction](QUINTIC_PROGRESS_CHECKPOINT.md)
 
 > **Two-hidden checkpoint (10 Dec).** The general joint-transfer proof is still conditional on lower curve transfer and incomplete on the positive-parameter tie. There is a quantified obstruction in the fixed coefficient henselization, a uniform nonpositive-value theorem, and a cofinite good open for each fixed coefficient curve and rational fiber function. [Proofs and limitations](TWO_HIDDEN_CHECKPOINT.md)
 

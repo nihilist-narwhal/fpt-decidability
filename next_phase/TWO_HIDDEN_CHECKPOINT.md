@@ -1,6 +1,6 @@
 # What survives when both quintic directions are hidden
 
-> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+> **Later result.** Every affine witness of the sixteenth-power quintic now transfers under the lower curve input, including the colliding roots and both transition endpoints. [All-branch theorem and proof map](QUINTIC_PROGRESS_CHECKPOINT.md)
 
 Research proof drafts, 10 December 2026. In the previous round the coefficient parameter of a wild quintic was visible after coarse reduction. This round tests witnesses whose field has transcendence degree two over K but whose coarse residue adds **zero** transcendence degree. The fixed-parameter strategy fails on an explicit guarded point. Several joint charts still work. An all-branch theorem for this two-hidden quintic remains open.
 

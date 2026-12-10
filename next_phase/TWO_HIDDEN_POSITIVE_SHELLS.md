@@ -1,6 +1,6 @@
 # Positive parameter values in the rank-zero characteristic-two quintic
 
-> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+> **Later result.** Every affine witness of the sixteenth-power quintic now transfers under the lower curve input, including the colliding roots and both transition endpoints. [All-branch theorem and proof map](QUINTIC_PROGRESS_CHECKPOINT.md)
 
 Use the fine-immediate Hahn hypotheses and conditional two-generator transfer input of [the quintic test](RANK_ZERO_QUINTIC_TWISTS.md). Consider
 $$

@@ -1,6 +1,6 @@
 # The quintic at a hidden unit or a parameter of negative value
 
-> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+> **Later result.** Every affine witness of the sixteenth-power quintic now transfers under the lower curve input, including the colliding roots and both transition endpoints. [All-branch theorem and proof map](QUINTIC_PROGRESS_CHECKPOINT.md)
 
 In characteristic two let
 $$

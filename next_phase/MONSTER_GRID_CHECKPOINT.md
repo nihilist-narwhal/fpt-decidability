@@ -2,6 +2,8 @@
 
 Research checkpoint, 10 December 2026. We use the standing full RoS assumption for the broader decidability project. The grid calculations below are local algebra and valuation arguments and do not rely on resolution. Their target is a finite list of report inequalities over a lower valued field $K$, with a henselian fine-immediate upper $E$ in characteristic two.
 
+> **Subsequent round.** Rational arity reductions now cover the intermediate precision range for all unit grids with the stated report demands. A new fixed-boundary obstruction quantifies the difference between retaining raw inputs and computed functions. [Updated results and open issue](GRID_GENERALIZATION_CHECKPOINT.md)
+
 ## The experiment
 
 Place units $X_{ij}$ on an $n$-by-$n$ torus. Write $L_{ij}$ for the sum of the four corners of square $(i,j)$, choose a nonzero $s\in K$ of positive valuation $\sigma$, and report

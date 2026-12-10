@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **Strict decrease (10 Dec).** In a family of Artin–Schreier equations in every characteristic, a stalled step divides the degree of the rational coefficient by $q^2$, where $q=p^r$. In characteristic two this settles the balanced moving four-pole branch under the stated Hahn and lower-curve hypotheses. A varying genus-two quintic also transfers whenever its cubic coefficient is not a sixteenth power. Arbitrary wild surfaces remain open. [Proofs, scope and next test](next_phase/PROVABLE_DECREASE.md)
+
 > **Finite-test surface checkpoint (10 Dec).** A wild positive-genus example defeats any predetermined finite projection list, but moving two coordinates together transfers every finite test on its branch. A genuinely varying family transfers at separated simple poles, and explicit collisions can be handled by moving the base or retaining a product and examining the next term. The high-genus curve certificate survived a second internal audit. Arbitrary wild transfer, unrestricted iteration and the nonconvex value-group bridge remain open. [Six-track findings and proof links](next_phase/FINITE_TEST_ASSAULT.md)
 
 > **Goal:** Prove (or find the exact obstruction to) first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ (Ax–Kochen / Ershov 1965) via model-completeness of a recursively enumerable subtheory $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$ — or via a direct decision procedure.

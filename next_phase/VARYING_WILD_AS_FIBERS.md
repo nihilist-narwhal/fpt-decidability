@@ -1,5 +1,7 @@
 # A genuinely varying wild family with two defective projections
 
+> **Follow-up.** The balanced two-collision branch now has a terminating degree descent for every nonzero diagonal rational separation in the specified monomial setup. [Four-pole proof](FOURTH_POWER_DESCENT.md)
+
 Proof draft, 10 December 2026. The [shared hostile example](HOSTILE_WILD_SURFACE.md) has a positive-genus fiber depending only on constants from the lower field. This variant makes the isomorphism class of the geometric generic fiber vary with the base point. Both displayed projections still have local defect, and the finite joint tests still transfer. The point is to distinguish variation in the family from a genuinely inaccessible valuation branch.
 
 ## The family and its branch points

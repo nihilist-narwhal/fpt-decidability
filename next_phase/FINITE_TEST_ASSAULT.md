@@ -1,5 +1,7 @@
 # Finite-test transfer on wild surfaces — 10 December checkpoint
 
+> **Follow-up.** The balanced four-pole family now has a terminating degree descent under its stated scale and residue hypotheses. The same normal form admits a prime-power generalization. [Strict-decrease checkpoint](PROVABLE_DECREASE.md)
+
 Assume full resolution of singularities as in the roadmap. The target remains first-order decidability of the Laurent series field with its named uniformizer. Six simultaneous tests asked whether a finite formula can be preserved when a projection loses information. The strongest positive results concern **joint** movement of the coordinates. All new geometric and valuation-theoretic results here are research proof drafts.
 
 | Track | Result | Consequence |

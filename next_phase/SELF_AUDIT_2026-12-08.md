@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Choosing coordinates in arbitrary dimension (10 Dec).** At full coarse residue transcendence degree, relative finite specialization is equivalent to residue specialization. Under density, separability decides which coordinates can stay fixed. On the septic five of six pairs pass, while in a smooth affine family every original coordinate must move. Two bounded-cut witnesses require opposite anchors in every finite neighborhood of one generic point. [Four investigations, proofs and the remaining obligation](MOVING_COORDINATES_CHECKPOINT.md)
+
 > **Choosing the next chart (10 Dec).** A determinant-one change reduces the multiplicity of a repeated factor in a family of unbounded degree at every prime. An independent exponent-32 balance transfers on the chosen slope. A three-hidden-parameter septic gives an explicit obstruction to fixing the quotient. [Four tests, exact scopes and remaining walls](FOUR_AGENT_CHART_TEST.md)
 
 > **Quintic collision and unbounded degree (10 Dec).** Every affine point of the two-hidden characteristic-two quintic now transfers all its joint finite tests, conditional on lower curve transfer in the stated monomial setting. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [All-branch theorem, checks and next obstruction](QUINTIC_PROGRESS_CHECKPOINT.md)

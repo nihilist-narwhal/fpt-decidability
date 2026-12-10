@@ -22,3 +22,5 @@ The same calculation admits arbitrarily many extra hidden parameters appearing t
 Two separate issues remain. For the local chart, the clean next stress case has $p\mid d$: the primitive change can leave a residual factor of multiplicity $\gcd(q,d)>1$. Some common-power cases reduce immediately, but the simple-root argument can fail in the others. For the dimension step, the septic gives a concrete test of simultaneous specialization when the original coefficients are determined in the upper field by purely inseparable coefficient operations on the quotient. Holding that quotient fixed fails on an actual witness. A general decision proof would need to select and terminate charts on such inputs while preserving the coupled tests.
 
 The all-prime statements here concern specified shapes and valuation scales. The blind examples did not establish that every input reaches those shapes. The identity and valuation scripts are executable checks of the research proofs; there is no formal verification of the overall decision argument.
+
+[Follow-up on which coordinates can stay fixed and on shared toric factors](MOVING_COORDINATES_CHECKPOINT.md)

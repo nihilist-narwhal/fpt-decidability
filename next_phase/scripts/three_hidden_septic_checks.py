@@ -33,4 +33,15 @@ equal(left, right)
 # Noncancellation and the two disjoint fine cosets in the completion example.
 equal(t + t**3 + t**5, t*(1+t+t**2)**2)
 assert (2 * 1) % 16 != 0
-print("Verified septic quotient, derivative, perturbation, Frobenius lift, collision and example.")
+# Moving either quotient coordinate after perturbing the coefficient pair.
+du, dv = symbols("du dv")
+def equal_perturbed(left, right):
+    assert Poly(left - right, *variables, du, dv, modulus=2).is_zero
+
+error = z**3*(du**16 + z**2*dv**16)
+perturbed = septic(z, u + du, v + dv)
+equal_perturbed(perturbed - septic(z, u, v), error)
+equal_perturbed(z*perturbed.diff(z), septic(z, u, v) + error)
+equal(septic(1, u, 1), (u+1)**16)
+equal(septic(z, 1, 1), z*(1+z)**6)
+print("Verified septic quotient, collision, projection corrections and both anchor examples.")

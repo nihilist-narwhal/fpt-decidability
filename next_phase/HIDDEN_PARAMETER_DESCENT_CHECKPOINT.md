@@ -2,6 +2,8 @@
 
 Research checkpoint, 10 December 2026. The [previous field-change theorem](FINITE_REPLACEMENT_AT_A_COARSE_SCALE.md) required independent residues of all the starting parameters at a chosen scale. This round asks for a genuine drop when the starting tuple fails that requirement. Full RoS remains the standing assumption for the decidability quest. The constructions and approximation lemmas here do not require it.
 
+**Subsequent result.** The unrestricted finite-cover question for this bounded tower now has a proof. Arbitrary cuts remain open. [Proof and scope](BOUNDED_COVERS_AND_MIXED_VALUE_GROWTH.md)
+
 | Question | Result | Scope |
 | --- | --- | --- |
 | Can an unbounded number of missing parameters be removed in one step? | For each $r\ge1$ there is an $(r+1)$-parameter witness over an elementary Laurent lower field whose residue rank is one at **every nontrivial proper coarsening**. Every finite diagram drops to one parameter and then to the lower field. | All primes. The series are scheduled so that successive algebraic truncation fields have the same completion as the witness field. |

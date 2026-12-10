@@ -2,6 +2,8 @@
 
 Work conditionally on the recorded resolution theorems and their existential decision consequence. Fix p. Write U(K) for the provisional assertion that K is existentially closed in **every henselian fine-immediate upper field** in the domain of the projective hierarchy. Use the fine henselian defectless hypotheses of that hierarchy. Where its upper fields have fewer axioms than its lower fields, retain that asymmetry. This note does not prove U(K).
 
+**Subsequent result.** A cofinal nonconvex embedding of actual Laurent models exhibits a mixed witness that keeps its transcendence defect under every immediate change of base. Finite tests nevertheless transfer in this example. [Mixed-rank sufficient conditions and factorization obstruction](BOUNDED_COVERS_AND_MIXED_VALUE_GROWTH.md#value-group-growth-with-two-different-outcomes)
+
 ## The convex case closes
 
 Let K ⊂ L be a valued embedding of the proposed models, with the same named t, residue field F_p and fine Z-groups. If vK is convex in vL, coarsen L by vK. This valuation is trivial on K. Its residue E contains K and the induced valuation has group vK and residue F_p. The induced valuation is henselian by composition, hence E/K is fine-immediate. Under the regular-residue and smooth-point hypotheses of the recorded BQ-w theorem, any L-point on the smooth geometrically integral K-variety under test supplies an E-point. U(K) now supplies a K-point. For a general existential witness one takes its locus, uses relative algebraic closure and separability, and works on its smooth open with the original nonvanishing conditions. Relative algebraic closure here follows from henselian defectlessness, group purity and identical final residue; separability follows from preservation of the p-basis.

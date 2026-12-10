@@ -36,23 +36,23 @@
 <rect x="40" y="476" width="484" height="112" rx="12" fill="#fff5d7" stroke="#e8cd7b" stroke-width="1.4"/>
 <text x="60" y="501" class="tag" style="fill:#76540d">IN PROGRESS   /   BOUNDED APPROXIMATION</text>
 <text x="60" y="530" class="head">Choose a coordinate or field to keep.</text>
-<text x="60" y="556" class="body">Reversing the projection works on a bounded-cut</text>
-<text x="60" y="578" class="body">family under the relevant separability hypothesis.</text>
+<text x="60" y="556" class="body">A cover-dependent choice handles every finite</text>
+<text x="60" y="578" class="body">cover of the constructed bounded tower.</text>
 <path d="M282 588 V615" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
 <rect x="40" y="619" width="484" height="137" rx="12" fill="#fcebe7" stroke="#edb7a9" stroke-width="1.4"/>
 <text x="60" y="644" class="tag" style="fill:#993e30">BLOCKAGE   /   ARBITRARY IMMEDIATE EXTENSIONS</text>
 <text x="60" y="673" class="head">Prove transfer for every finite test.</text>
 <text x="60" y="699" class="body">The present families do not cover all polynomials.</text>
-<text x="60" y="721" class="body">A hard test is an inseparable cover at a bounded</text>
-<text x="60" y="743" class="body">cut with no known coordinate choice.</text>
+<text x="60" y="721" class="body">An arbitrary bounded cut may have no known</text>
+<text x="60" y="743" class="body">projection with enough approximation precision.</text>
 <path d="M803 454 V615" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
 <text x="816" y="534" class="caption">General cofinal case</text>
 <rect x="566" y="619" width="474" height="137" rx="12" fill="#fcebe7" stroke="#edb7a9" stroke-width="1.4"/>
 <text x="586" y="644" class="tag" style="fill:#993e30">BLOCKAGE   /   NONCONVEX VALUE GROUPS</text>
 <text x="586" y="673" class="head">Handle values between old values.</text>
-<text x="586" y="699" class="body">Coarsening can leave a larger value group.</text>
-<text x="586" y="721" class="body">A proof must bridge that gap while preserving</text>
-<text x="586" y="743" class="body">the hypotheses on the lower field.</text>
+<text x="586" y="699" class="body">Mixed witnesses can resist every immediate</text>
+<text x="586" y="721" class="body">base change followed by independent new values.</text>
+<text x="586" y="743" class="body">A finite-test reduction is still missing in general.</text>
 <path d="M282 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
 <path d="M803 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
 <path d="M540 781 V804" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>

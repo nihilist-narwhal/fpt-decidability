@@ -2,6 +2,8 @@
 
 There is a complementary Laurent-model example with two independent parameters, one visible at the canonical coarsening $w$. The hidden one cannot be approximated to coarse value zero by **any** element algebraic over the visible parameter. Even so, the truncations preserve every specified finite diagram, and separable projections of this same witness can have defect $p^e$ for every $e\ge1$.
 
+**Subsequent result.** Choosing a separating parameter on the cover handles every finite cover of this tower, including inseparable induced covers at higher scales. [Proof](BOUNDED_COVERS_AND_MIXED_VALUE_GROWTH.md#moving-the-parameter-on-a-finite-cover)
+
 ## The bounded sequence and its residue field
 
 Use the countable elementary Laurent-ultrapower lower field and diagonal tails from the [cofinal construction](HIDDEN_PARAMETERS_AT_EVERY_COARSENING.md#fields-and-scales), this time containing $S=[t^{n!}]$ and all its compatible $p$-power roots. Write $\sigma=w(S)>0$, $a_n=S^{-1/p^n}$ and $\gamma_n=-\sigma/p^n$ for $n\ge1$; extend the notation to integer indices when exponentiating. Put $x=\lambda_0$, $u_n=\lambda_{n^2}$ and $y_N=\sum_{n=1}^N a_nu_n$. In a countably saturated Laurent ultrapower choose $y$ with $w(y-y_N)=\gamma_{N+1}$ for every standard $N$. One can impose the **fine** requirements $v(y-y_N)=v(a_{N+1}u_{N+1})$ instead; every finite set of them is realized by a sufficiently late truncation. No assertion that these radii are cofinal in all negative coarse values is needed. Let $F=K(x,y)$ and $L=\bigcup_i k(\lambda_i)$ in the coarse residue.

@@ -1,17 +1,99 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
-> **Goal:** Prove first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ (Ax–Kochen / Ershov 1965) via model-completeness of the recursively enumerable 5-axiom system $T_{\mathrm{imp}} = \text{(A1)} + \text{(A2)} + \text{(A3)} + \text{(A4)} + \text{(A5)}$ (all true in $\mathbb{F}_p((t))$ and $\mathbb{F}_p(t)^h$).
+> **Goal:** Prove (or find the exact obstruction to) first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ (Ax–Kochen / Ershov 1965) via model-completeness of a recursively enumerable subtheory $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$ — or via a direct decision procedure.
 >
-> **Honest Status (2026-12-07, Post-Swarm 2 Round 32 Pillar-1 Grand Formal Harvest — Banking ALL 10 Sealed R30–R31 Pillar-1 Labs into 2 Permanent Monographs):** Full decidability is **NOT** yet proved, **but our audited formal canon now spans `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports (`audits/audit_swarm2_*.md` & `notes/audit_swarm2_r14/r17/r20/r22/r24/r27/r30/r32_*.md`, `0` surviving `[Gap]`/`[False]`/`[Overclaim]`, `100%` `#151`-compliant):**
-> 1. **All-Degree $\mathrm{UKP}_2$ (`Master Corollary T17-AllDeg-UKP2`)** is **100% CLOSED** (all $p \ge 2$, all $d \ge 1$, all smooth curves, arbitrary rank);
-> 2. **Dimension-Free $D$-Dim `FracCore` (`Theorem D-FracCore`)** closes **100% of `Core II`** in **ALL dimensions $D \ge 1$** with ZERO `(A5)_D`;
-> 3. **All-Dim Discrete & Hahn-Discrete `(R4)` (`Theorem DISCRETE-FINITE-RANK-UNCONDITIONAL` + `Corollary FINITE-RANK-HENSELIZATION-AND-DISCRETE-HAHN`)** is **100% CLOSED** — unconditionally proving `(R4)` across ALL $d \ge 1$, ALL $p \ge 0$, ALL large $E_0$, and ALL discrete $\mathbb{Z}^r_{\mathrm{lex}}$ & Hahn-discrete $\mathbf{H}_{i \in I}\mathbb{Z}$ value groups (finite or infinite rank) with **ZERO blowups**;
-> 4. **Pillar 1 R11–R32 Audited Breakthroughs:** **`UNCONDITIONAL_PHI2_2P_SMALLP_AND_WILD_FRONTIER.md`** (`39` + `4` audit checks: **UNCONDITIONAL ALL-$p \ge 5$ $\Phi^{\mathcal{O}}_{(A1)+(A2)}(2, \deg_Y \le 2p-1, p) < \infty$** [monic & non-monic, pure `(A1)+(A2)`!], **Wall `W2` smashed through $d \in \{2p, 2p+1\}$ mod ONLY `W1`**, **complete pure `(A1)+(A2)` downgrade** [ZERO $T_p$!] + **UNCONDITIONAL ALL-$p \ge 2$ $\Phi^{\mathcal{O}}_{(A1)+(A2)}(2, \deg_Y \le \max(p, 3), p) < \infty$** [incl. non-monic char-2/3 cubics!], Toric Catalan-Tower all-tame $1 \le m < p$ arbitrary $D \ge m$, universal all-$p^e$ single-`C4` master, Wall `W1` Tier-1 closure + char-3 $J=6$, & all `5/5` R30–R31 Div-A Bosses!) + **`ALLN_LFT_TAME_PSI2_AND_3VAR_CUBICS_QUARTICS.md`** (`107` + `4` audit checks: **UNCONDITIONAL ALL-TAME-DEGREE 2-var $\Psi_{\mathrm{box}}^{\mathrm{div}(m)}(2, d < p, p) < \infty$** [all odd $p \ge 3, d < p, p \nmid m$, pure `(A1)+(A2)`!] + arbitrary-genus complementary-resultant smooth tubes + `SL2Z` weighted-edge resolution, **All-$n$ `(LFT)` Pigeonhole Cycle-Syzygy** directly inside `(A1)+(A2)` + **`Obs N3-1` Codim-$r$ CI Tubes** + **`Obs N3-2` Projective Singular-Subvariety Tubes** + **`Obs N3-3` Mixed-Cone Hyperplane Tubes**, **UNCONDITIONAL ALL $Z$-monic 3-var cubics** [all $p \ge 5$, arbitrary $\deg Q$] + small-$p \in \{5,7,11,13\}$ ternary quartics, & all `5/5` R30–R31 Div-B Bosses!) + R30 `ALGEBRAIC_TUBES_S5_AND_FS2_CLOSURE.md` (`24` + `9`) & `SATURATION_LFT_PHI2_P5_AND_QUARTICS.md` (`46` + `4`) + R27 `UNCONDITIONAL_PHI2_TAME_AS_DEG3_AND_ASW.md` & `ALLN_CUBICS_WEIGHTED_GLOBAL_AND_AS3.md` + R24–R11 canon;
-> 5. **Pillar 2 R11–R27 Audited Breakthroughs:** **`HIGHER_RANK_4FOLDS_AND_PM_WILD_POLE.md`** (`82` checks: **100% of ALL Higher-Rank ($\operatorname{rank} \ge 2$) 4-Folds over EVERY Perfect Large $E_0$ — ZERO exceptions!**, 100% of $\operatorname{rank} \ge 4$ & $r_0 = 3$ over imperfect $E_0$, `NEWTON-VERTEX-PM-DICHOTOMY`, `PM-TORIC-HENSEL`, `NON-MONOMIAL-CURVE-POLE-SHIFT`, `GLOBAL-KEY-POLY-3FOLD-DESTRUCTION`, `OUTSIDE-BALL-AS-WINDOW-JUMP`, `WILD-POLE-AS-CURVE-EXIT`, `DEFECTLESS-ADF-EMBEDDED-DEFECT-OBSTRUCTION`, & all `10/10` verbatim Bosses!) + **`FACE_COLLISION_CREMONA_AND_ADF_VT.md`** (`30` checks: `TORIC-TRANSLATION-FACE-SHATTER`, `CARTIER-FACE-LOCUS-UNFOLDING`, 1-var `BALANCED-RAY-HENSEL-FACE-SHATTER`, `TORIC-MONOMIAL-CREMONA-INVARIANCE` vs Fractional Quadric Cremona Shatter, `RATIONAL-INDEPENDENCE-AUTOMATIC-KILL`, `FINITE-T-CARTIER-ORBIT-SUM-BYPASS`, sharp `INFINITE-UNFOLDING-STALL` / `GREENBERG-ARCHIMEDEAN-GAP` / `CARTIER-NONZERO-SLOT-STASIS` obstructions, & all `7/7` verbatim Bosses!) + R24 `LAYER10_STASIS_SHATTER_AND_ADF_DEFECTLESS.md` + R22 `DISCRETE_ALLDIM_R4_AND_HAHN_BYPASS.md` + R20 `ZERO_RESOLUTION_SYZYGY_AND_WILD_PE_CLOSURE.md` + R11–R17 canon.
+> **Honest Status (2026-12-09):** Full first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is **OPEN**. The repository has two complementary layers:
+> - **`next_phase/` (Dec 8–9 Strategic & Structural Audits — START HERE):** High-level, dimension-free, degree-free structural theorems, exact refutations of dead ends, and the sharpest live open edges (all backed by exact zero-float Python verifiers in `next_phase/scripts/` and the authoritative audit ledger in [`next_phase/SELF_AUDIT_2026-12-08.md`](next_phase/SELF_AUDIT_2026-12-08.md)).
+> - **Formal Harvest Canon (`core_spine/`, `phase1_ukp2/`, `phase2_ukp3/`, `phase4_r4_cf_engine/`, `notes/`, `audits/`):** `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports closing all-degree $\mathrm{UKP}_2$ (`T17`), curve transfer (`T3`), $D$-dim `FracCore`, all-dim discrete/Hahn-discrete `(R4)`, and broad $n=2,3$ families.
 
 ---
 
-## 1. Where Everything Stands at a Glance (Referee-Verified Only)
+## 0. Agent Research Prompt & Strategic Field Guide (Start Here)
+
+If you are an AI agent or mathematician pointed at this repository to push toward **full first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$** (thinking big — without getting trapped in curve-by-curve or degree-by-degree micro-cases), read this section first.
+
+### Copy-Paste Starter Prompt for Autonomous Agents
+
+```text
+You are an autonomous research mathematician attacking the Ax–Kochen / Ershov (1965) open problem:
+is Th(F_p((t)), t) decidable?
+
+FIRST READ (in order):
+1. README.md §0 (this Strategic Field Guide)
+2. next_phase/SELF_AUDIT_2026-12-08.md (authoritative proved/refuted/open ledger, Addenda 1–15)
+3. next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md & next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md
+4. next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md & next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md
+
+OPERATING RULES:
+- THINK BIG (dimension-free, degree-free, prime-free mechanisms). Do NOT chase low-degree or
+  individual-curve micro-cases.
+- DO NOT repeat any of the dead ends listed in README.md §0 ("Where NOT to Go").
+- Distinguish strictly between: unconditional results, results conditional on Resolution of
+  Singularities over F-finite fields (Theorem M), proved theorems (✅), sketches (🟡),
+  refutations (❌), and open problems (❓).
+- Keep the p-basis {t} intact and work intrinsically inside K_1 <= K_2 (all perfect-hull
+  shortcuts have been provably closed).
+- Back every algebraic identity, boundary check, and counterexample with an exact zero-float
+  Python script (pure int/Fraction, `python3 -u -W error`, zero float/numpy/sympy).
+- Pick ONE of the four live open edges in README.md §0 ("Where to Push") and either prove a
+  clean structural theorem or construct an explicit falsifier.
+```
+
+### What We KNOW (Proved & Audited)
+
+1. **All $d = 1$ curves are closed (`T3`, `T17-AllDeg-UKP2`, `NC-1`):**
+   - Pure curve transfer $C(K_2) \neq \emptyset \implies C(K_1) \neq \emptyset$ holds for all smooth projective curves of all genera over `(A1)+(A5)` ([`next_phase/T3_AUDIT_AND_D2_FRONTIER.md`](next_phase/T3_AUDIT_AND_D2_FRONTIER.md) ✅).
+   - All-degree 2-var $\mathrm{UKP}_2$ is 100% closed ([`phase1_ukp2/`](phase1_ukp2/) ✅).
+   - Universal $\mathfrak{d}_{L'/K}$-independent, 100% $\lambda$-free polynomial `NC-1` (1-var Artin–Schreier non-covering) is proved with explicit computable constants $(c_0, C_0, B_R)$ across **every** finite extension $L'/K$ ([`next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md`](next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md) Thms 1.1–1.2 ✅).
+2. **Everything without transcendence defect is closed:**
+   - By `[Kuh16, Thm 1.3]` + Presburger purity, every extension without transcendence defect satisfies AKE$_\exists$ ([`next_phase/KUHLMANN_REDUCTION.md`](next_phase/KUHLMANN_REDUCTION.md) ✅).
+   - By Popescu (2025), every purely transcendental immediate extension satisfies $K_1 \preceq_\exists K_1(X_1^*, \dots, X_r^*)^h$.
+3. **All-dimension Dependent Defect Elimination & Immediate Cut Reduction:**
+   - In any immediate extension $E^*/K_1^*$ of `(A1)`-fields ($p$-basis $\{t\}$), passing to the $\lambda$-closure $F_\lambda = K_1^*\langle X^* \rangle_\lambda \subseteq E^*$ satisfies $E^* \cap ((F_\lambda^h)^{\mathrm{perf}})^h = F_\lambda^h$, eliminating **100% of dependent defect in all dimensions** and leaving purely **independent Artin–Schreier defect** ([`next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md`](next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md) Thm 2.2 ✅).
+   - Smooth polar hypersurfaces ($\nabla \bar{Q}(\bar{x}^*) \neq 0$) and all countable-cofinality cuts ($\Lambda = \mathbb{Z}$, $\Lambda = \gamma_0 + \mathbb{Z}$) are eliminated in all dimensions $r \ge 1$ ([`next_phase/FACE_B_AS_DISSOLUTION.md`](next_phase/FACE_B_AS_DISSOLUTION.md) Thms 1–2' & $\aleph_1$-saturated pairs ✅).
+4. **What Resolution of Singularities over F-finite fields (Theorem M) gives immediately (conditional on RoS):**
+   - Closes **Pillar 2 (`(R4)_D`)** in all dimensions and decides $\mathrm{Th}_\exists(\mathbb{F}_p((t)), t)$ (ADF Cor. 1.6) + $\mathrm{Th}_{\forall_1\exists}(\mathbb{F}_p((t)), v_t)$ without $t$ ([`next_phase/ROS_TO_FULL_THEORY.md`](next_phase/ROS_TO_FULL_THEORY.md) ✅).
+   - Reduces full decidability via `L12` ([`next_phase/ROUTE_A_BRIDGE.md`](next_phase/ROUTE_A_BRIDGE.md)) to **model-completeness of any r.e. $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$** on **projective regular** varieties (without needing $\mathbb{F}_p(t)^h \models T$).
+   - **All-Dimension $\mathrm{Th}_{\forall\exists}$ Transfer & Track 3A(b) Closure (Thm 5):** Uniform F-finite Resolution in $\lambda$-families + compactness of $\mathbb{P}^N(K)$ + density of $\mathbb{F}_p[t]^h$ in every $\lambda$-stratum proves **$\mathrm{Th}_{\forall\exists}(\mathbb{F}_p(t)^h, v_t, t) = \mathrm{Th}_{\forall\exists}(\mathbb{F}_p((t)), v_t, t)$** in all dimensions and makes **$\mathrm{Th}_{\exists\forall}(\mathbb{F}_p((t)), v_t, t)$ r.e. (semi-decidable)** ([`next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md`](next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md) §4 ✅).
+5. **Exact Face A Compression Mechanism & Phase Transition at $d = 2$:**
+   - Wild $\Theta(\log_2 v(a))$-peeling surfaces mod $S_2$, the pure AS Tate genus-change curve $Y^2 + Y = \frac{1}{a(X^2+t)} + 1$, and the 2-var pure AS wild surface $V_a^{\mathrm{surf}} : Y^2 + Y = \frac{1}{a((X_1^2 + t X_1)^2 + t(X_2^2 + t)^2)} + 1$ **all compress** into uniform $O(1)$ bounded-degree `(A1)`-valid existential obstruction certificates ([`next_phase/TRACK3A_AND_FACEA_FALSIFY.md`](next_phase/TRACK3A_AND_FACEA_FALSIFY.md), [`next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md`](next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md) ✅).
+   - Compression of $V_a^{\mathrm{surf}}$ (and coupled non-additive $Q_C$) is governed by **critical codimension density $\rho(Q) \le \frac{1}{2}$**, and **breaks sharply at $\rho > \frac{1}{2}$** on $V_a^{(Q_8)}$!
+
+### Where NOT to Go (Provably Dead, Refuted, or Obstructed Routes)
+
+Save yourself weeks — **do not** attempt any of the following:
+- **❌ Direct port of the perfect-hull fibration proof (`Section 7` / Route B) to $d \ge 2$:** Provably blocked by two independent walls: (1) `NB-1a` is false (`x^q + t y^q + t^2`) and Tate genus change / polar divisors force inseparable marks (`IP-1`), whose hole radius $\mu(a)$ raises $\mathrm{trdeg}$ (`C8`); (2) in purely immediate extensions, $[\Gamma_{A' E_1}:\Gamma_{A'}] = d(A'/A)$ collapses `PU-1` identically into `AM-1` under transcendence defect $1$ ([`next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md`](next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md)).
+- **❌ Algebraic perfect hull $(K_1^*)^{\mathrm{perf}} = \bigcup_{n \in \mathbb{N}} (K_1^*)^{1/p^n}$ as a model of $T_{\mathrm{mc}}$:** Refuted by $\sigma_{\mathrm{peel}} :\equiv \forall x\,\exists y\,(v(x - \wp(y)) \ge -v(t))$ at $x = s^{-1}$ ($v(s) > \mathbb{Z}, p \nmid v(s)$), and its coarsening $((K_1^*)^{\mathrm{perf}}, w)$ is **not** tame ([`next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md`](next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md) Thm 2.1).
+- **❌ Elementary ultrapower perfect-hull pair $(F_1^*, K_1^*) \subseteq (F_2^*, K_2^*)$ for descent:** Airtight Catch-22 — even though $F_1^* \preceq F_2^*$, $F_1^* \cap K_2^* = K_1^*$, and $(F_1^*, w)$ is tame, smooth AS curves ($Z^p - \pi^{p-1} Z = t X^p + \pi^p$, $W^2 + W = t(U + t^2 U^3)^2 + 1$) already have $V(\mathcal{O}_{F_1^*}) \neq \emptyset$ while $V(K_1^*) = \emptyset$, and lifting non-elementary $K_1 \subseteq K_2$ to a pair presupposes the transfer sought ([`next_phase/ULTRAPOWER_PAIR_DESCENT_AUDIT.md`](next_phase/ULTRAPOWER_PAIR_DESCENT_AUDIT.md)).
+- **❌ `{t}`-Cartier normal form over wildly ramified $L'/K$ ($p \mid e$):** Refuted by $A(x) = t^{2s+1} y x^2$ over $y^2 + y = t^{-(4s+3)}$ (cutoff $s + 1 = \mathfrak{d}/4 \to \infty$ yet exact image dim $= 1$; use Frobenius-power collapse $C_m = \sum c_{p^k m}^{p^{d_m - k}}$ instead; [`next_phase/HOSTILE_AUDIT_DEC09_SWARM.md`](next_phase/HOSTILE_AUDIT_DEC09_SWARM.md)).
+- **❌ Pure `(A1)` alone, or constant congruence-ball Hensel covers for Track 3A(a):** `(A1)` alone fails immediate $\exists$-closedness (Kuhlmann 2001); constant Hensel covers fail even when $V_a(K) \neq \emptyset\;\forall a \in R$ (cubic surface $x^3 + t y^3 + t^2 z^3 + t x y z = a$; [`next_phase/TRACK3A_AND_FACEA_FALSIFY.md`](next_phase/TRACK3A_AND_FACEA_FALSIFY.md) Thm 1.1).
+- **❌ Direct Christol / Cartier-finiteness or Pheidas height encodings to separate $R_0$ from $R$:** Every infinite $\exists$-definable subset of $K$ in $\mathcal{L}_{\mathrm{val},\lambda}(t)$ has cardinality $2^{\aleph_0}$ ([`next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md`](next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md) Thm 2).
+- **❌ Naive Temkin Weil-restriction polydisc descent ($\mathbb{A}^{d p^e}$) or global/stratum-local linear dual multipliers at $d \ge 2$:** Denominator clearing relocates high-$w(J)$ singularities (`TRAP 32-EXCEPTIONAL-POLAR-LOCUS`); linear dual multipliers collapse to $0$ on $V_a^{\mathrm{surf}}$ ([`next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md`](next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md) §2).
+- **❌ Coarsening by $\mathbb{Z}$ + naive AKE$_\exists$ for imperfect residue fields, or naive pumping on Frobenius-descent automata (`E2_PUMPING.md`):** Both explicitly refuted.
+
+### Where to Push (The Four Sharpest Live Open Edges)
+
+Every remaining path must work **intrinsically inside $K_1 \subseteq K_2$ with the $p$-basis $\{t\}$ intact**:
+
+1. **Edge 1 — Track 3A(a): Positive r.e.-ness of $\forall a \in \mathbb{F}_p[[t]]\, V_a(\mathbb{F}_p((t))) \neq \emptyset$ under RoS (Closest Landmark Theorem!):**
+   - Since **Track 3A(b) is now 100% CLOSED under RoS** ([`next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md`](next_phase/TRACK3A_ALLDIM_FORALL_EXISTS.md) Thm 5), proving positive semi-decidability of $\forall a \in R\, V_a(K) \neq \emptyset$ (for just **one** universal quantifier!) immediately decides **all of $\mathrm{Th}_{\forall\exists}(\mathbb{F}_p((t)), v_t, t)$** (via the 2025 Cambridge Core theorem).
+   - Constant Hensel covers fail at singular boundaries (e.g. $x^3 + t y^3 + t^2 z^3 + t x y z = a$), where **definable value-group-coset rescaling** ($a = t^r u^3 \varepsilon$) succeeds. **Sharp question:** Does every true $\forall a \in R\, V_a(K) \neq \emptyset$ admit a finite computable cover by definable rescaling / resolution charts across $\lambda$-stratum boundaries?
+2. **Edge 2 — Face A Supercritical Compression ($\rho(Q) > \frac{1}{2}$): The $d = 2$ Benchmark $V_a^{(Q_8)}$:**
+   - Target surface ([`next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md`](next_phase/FACEA_VSURF_AND_DENSITY_THRESHOLD.md) §4):
+     $$V_a^{(Q_8)} : \quad Y^2 + Y \;=\; \frac{1}{a\bigl((X_1^2 + t X_1)^4 + t(X_2^4 + t)^2\bigr)} + 1 \qquad (\rho(Q_8) = \tfrac{3}{4} > \tfrac{1}{2}).$$
+   - It simultaneously defeats global duals, stratum-local linear duals, small-$d$ coverage (empty measure $> 1/3$ for all $M = 8r+2$), AND bounded-precision congruences (proved infinite distinguishing pairs $(a_r, \tilde a_r)$ at relative precision $M/2 \to \infty$!).
+   - **Sharp question:** Does $E_{V^{(Q_8)}}$ still admit a **nonlinear** bounded-degree existential $\mathcal{L}_{\mathrm{val}}(t)$-certificate (which would reveal the true higher-dimensional analogue of `(A5)` Artin–Winters!), OR can one prove $E_{V^{(Q_8)}}$ is NOT existentially definable in $\mathcal{L}_{\mathrm{val}}(t)$ (which would **refute model completeness of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ in $\mathcal{L}_{\mathrm{val}}(t)$**!)?
+3. **Edge 3 — Pure `(A1)+(A2)` vs. Missing Geometric Axioms (`Kuhlmann OP 13`) + Cross-Section `(Q1)`/`(Q2)` on Full $M$:**
+   - Even at $r = 1$, pure `(A1)+(A2)` stalls at Boundary 1 on $Z^2 - \pi Z = \pi(u^2 + u^3) + c_0$ (infinite peeling tower degenerating to supersingular $Y^2 + Y = V^3 + V^2 + \bar{c}$; [`next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md`](next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md) §1.3). Determine whether `(A1)+(A2)` closes this without `(A5)`, and resolve whether **cross-section** $M = \overline{K_1(\chi(\Gamma_{E_1}))} \cap E_1$ ($\chi(1) = t$) satisfies `(Q1)`/`(Q2)` (completing the reduction of cofinal embeddings to purely immediate extensions).
+   - At $r \ge 2$, the core valuation-theoretic wall is **independent Artin–Schreier defect** over $\aleph_1$-saturated immediate pairs $(E^*, K_1^*)$ (after Theorem 2.2 kills all dependent defect).
+4. **Edge 4 — Unconditional Existential Decidability (Without Assuming RoS):**
+   - Independent of the Bhatt–Kollár Lean RoS audit: the **Minimal-Order Problem `(MO)` / Linear Bound Conjecture `(LBC)`** ([`next_phase/STRATEGY_PIVOT_MO.md`](next_phase/STRATEGY_PIVOT_MO.md), [`next_phase/FROBENIUS_DESCENT_LBC.md`](next_phase/FROBENIUS_DESCENT_LBC.md)) and Pillar 2’s surviving rank-1 $\mathbb{Z}[1/p]$ `INFINITE-UNFOLDING-STALL` ([`phase4_r4_cf_engine/FACE_COLLISION_CREMONA_AND_ADF_VT.md`](phase4_r4_cf_engine/FACE_COLLISION_CREMONA_AND_ADF_VT.md)).
+
+---
+
+## 1. Where Everything Stands at a Glance (Pillar 1–2 Formal Canon, Referee-Verified Only)
+
+> **Historical Canon Summary (2026-12-07, Swarm 2 Round 32):** `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports (`0` surviving `[Gap]`/`[False]`/`[Overclaim]`, `100%` `#151`-compliant), closing all-degree $\mathrm{UKP}_2$, $D$-dim `FracCore`, all-dim discrete/Hahn-discrete `(R4)`, and broad $n=2,3$ and Pillar 2 families prior to the Dec 8–9 structural pivot in `next_phase/`.
 
 | Pillar / Phase | Target | Independently Audited `[Proved]` | Exact Remaining Core (`[Open]` / `[False]` Refuted) | Key Entry Doc |
 | :--- | :--- | :--- | :--- | :--- |
@@ -27,21 +109,20 @@
 ## 2. Clean Directory Map
 
 ```text
-research/fpt_decidability/
-├── README.md                                  # This 1-page Master Dashboard
+fpt-decidability/
+├── README.md                                  # Master Dashboard + §0 Agent Research Prompt & Strategic Field Guide
+├── next_phase/                                # START HERE: Dec 8–9 structural audits, SELF_AUDIT ledger, & scripts/
 ├── AUTONOMOUS_LAUNCHPAD_FPT_DECIDABILITY.md   # Full Pillar 1 spine, §5 Graveyard Rules #1–#13, & Roadmap
 ├── core_spine/                                # Foundational T1–T16, L4/P17/P18 addendum, & Launchpad Audit
 ├── phase1_ukp2/                               # COMPLETE Phase 1 (T17) All-Degree UKP_2 proof papers
 ├── phase2_ukp3/                               # Active Phase 2 (T18) & Phase 3 (T19) scaling proof papers
 ├── phase4_r4_cf_engine/                       # Active Phase 4 (BQ-w / R4 / HC-J / FB-1 / KDE-1 / CF) papers
 ├── lean/                                      # Standalone Lake project (CFSpine, Lean 4.36, 0 sorry, PAUSED)
-├── notes/                                     # Standalone strict AST-zero Python verifiers, R14/R17/R20/R22/R24/R27/R30/R32 audits & checks
-├── audits/                                    # Independent hostile-audit ledgers (22 R1–R11 + 19 R14/R17/R20/R22/R24/R27/R30/R32 in notes/)
-├── lab/                                       # Exploratory computational lab scripts & reports (R2, R4–R32)
+├── notes/                                     # Standalone strict AST-zero Python verifiers, R14–R32 audits & checks
+├── audits/                                    # Independent hostile-audit ledgers (22 R1–R11 + 19 R14–R32 in notes/)
+├── lab/                                       # Exploratory computational lab scripts & reports (R2, R4–R38)
 └── archive/                                   # Wave 1–43 campaign summaries, old handoffs, & chat transcripts
 ```
-
-**External companion lab (untouched):** `~/Downloads/MVLean/MVLean/Research/CFLab/`.
 
 ---
 

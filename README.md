@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **Finite-test surface checkpoint (10 Dec).** A wild positive-genus example defeats any predetermined finite projection list, but moving two coordinates together transfers every finite test on its branch. A genuinely varying family transfers at separated simple poles, and explicit collisions can be handled by moving the base or retaining a product and examining the next term. The high-genus curve certificate survived a second internal audit. Arbitrary wild transfer, unrestricted iteration and the nonconvex value-group bridge remain open. [Six-track findings and proof links](next_phase/FINITE_TEST_ASSAULT.md)
+
 > **Goal:** Prove (or find the exact obstruction to) first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ (Ax–Kochen / Ershov 1965) via model-completeness of a recursively enumerable subtheory $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$ — or via a direct decision procedure.
 >
 > **Honest Status (2026-12-10):** Full first-order decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ is **OPEN**. The repository has two complementary layers:

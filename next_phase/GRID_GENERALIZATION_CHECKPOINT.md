@@ -1,5 +1,7 @@
 # What generalizes from the 1,024-cell witness?
 
+> **Subsequent round.** The derived-coordinate rule now terminates for a class in every dimension. The same grid law with arbitrary affine wiring on two columns already encodes the full existential transfer question in characteristic two. [Iteration frontier](ITERATION_FRONTIER.md)
+
 The first grid experiment left open whether all unit witnesses admit a rational dimension reduction in the intermediate range. For the grid's **specified report tests**, the answer is now yes as an arity bound. This round gives two rules, an exact description of the remaining equations on a fixed boundary, and a family where the choice of retained coordinate has a sharp algebraic cost. The global decidability project continues under its standing full RoS assumption.
 
 ## Uniform rules for the given reports

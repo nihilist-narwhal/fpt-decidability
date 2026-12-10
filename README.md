@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **A terminating coordinate rule and its limits (10 Dec).** One monomial direction per factor admits dimension descent in every prime, degree and dimension. Allowing linear trinomials alongside quadratic binomials already encodes the full existential transfer question. A variable-size grid with affine wiring in two columns does so in characteristic two. Smooth examples in every dimension at least two force a rational descent to give up every nonconstant anchor. [Proofs, hypotheses and next question](next_phase/ITERATION_FRONTIER.md)
+
 > **Rational grid reductions at intermediate precision (10 Dec).** Every unit grid admits a rational reduction for its reports. A full-dimensional 32-by-32 example forces degree $2^{247}$ over its fixed boundary, yet one derived function suffices for the same tests when the raw boundary can move. [Uniform rules, sharp obstruction and remaining question](next_phase/GRID_GENERALIZATION_CHECKPOINT.md)
 
 > **The 1,024-variable grid (10 Dec).** At sufficiently high common precision, all unit witnesses admit a simultaneous correction of 992 reports and a replacement finite separable over 32 retained coordinates. A bounded-cut witness forces any move putting a raw input in the lower field to change at least 32 entries. These bounds scale with the side length. [Experiment, proofs and remaining precision range](next_phase/MONSTER_GRID_CHECKPOINT.md)

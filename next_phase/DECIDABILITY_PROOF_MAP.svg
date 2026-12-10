@@ -46,13 +46,13 @@
 <text x="60" y="721" class="body">An arbitrary bounded cut may have no known</text>
 <text x="60" y="743" class="body">projection with enough approximation precision.</text>
 <path d="M803 454 V615" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
-<text x="816" y="534" class="caption">General cofinal case</text>
+<text x="816" y="534" class="caption">Mixed witnesses</text>
 <rect x="566" y="619" width="474" height="137" rx="12" fill="#fcebe7" stroke="#edb7a9" stroke-width="1.4"/>
 <text x="586" y="644" class="tag" style="fill:#993e30">BLOCKAGE   /   NONCONVEX VALUE GROUPS</text>
 <text x="586" y="673" class="head">Handle values between old values.</text>
-<text x="586" y="699" class="body">Mixed witnesses can resist every immediate</text>
-<text x="586" y="721" class="body">base change followed by independent new values.</text>
-<text x="586" y="743" class="body">A finite-test reduction is still missing in general.</text>
+<text x="586" y="699" class="body">Defectless projections transfer. Some defective</text>
+<text x="586" y="721" class="body">ones transfer after a scale or field change.</text>
+<text x="586" y="743" class="body">A general choice of replacement is open.</text>
 <path d="M282 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
 <path d="M803 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
 <path d="M540 781 V804" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>

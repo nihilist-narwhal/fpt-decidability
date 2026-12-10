@@ -2,6 +2,8 @@
 
 Research proof draft, 10 December 2026. The two questions concern different embeddings. On the immediate side we work with the particular bounded tower of [the previous construction](BOUNDED_HIDDEN_TOWER_AND_DEFECT.md). On the value-growth side the lower field may be an arbitrary nonstandard Laurent model. We continue to assume full resolution of singularities for the final decision route. The calculations below use no resolution.
 
+**Subsequent round.** The mixed-surface results now cover arbitrary defectless local projections and give two criteria for defective ones. [Proofs](MIXED_SURFACES_AND_LOCAL_DEFECT.md) · [Stress tests](MIXED_SURFACE_STRESS_TESTS.md)
+
 ## Moving the parameter on a finite cover
 
 **Claim.** For the bounded tower $F=K(x,y)$ above, take any finite algebraic cover $T/F$ and a prolongation fine-immediate over $K$. Every finite valued-field diagram of $T^h$ over $K$ is realizable in $K$. The degree and the inseparable degree of the cover are unrestricted. The claim concerns this constructed tower, with its specific reversal polynomials.

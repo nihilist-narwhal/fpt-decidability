@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **One missing value direction (10 Dec).** In arbitrary dimension, a defectless local projection suffices even for wild finite covers. Two further criteria cover defective projections. An actual cofinal mixed surface defeats every nontrivial coarsening, and a smooth projective curve over a retained parameter has no point in the original relative algebraic closure although an outside degree-$p$ field supplies one. [Transfer proofs](next_phase/MIXED_SURFACES_AND_LOCAL_DEFECT.md) · [Counterexamples and exact scopes](next_phase/MIXED_SURFACE_STRESS_TESTS.md)
+
 > **All finite covers of the bounded tower, and a limit on value-group reductions (10 Dec).** Choosing a separating coordinate on the cover settles the inseparable case for the constructed bounded tower, including at higher scales. A cofinal nonconvex embedding of actual Laurent models realizes fields with arbitrarily large transcendence defect that persists after every immediate base change. Each finite test in the example still reduces to one value direction. [Proofs and remaining cases](next_phase/BOUNDED_COVERS_AND_MIXED_VALUE_GROWTH.md)
 
 > **Parameters hidden at every proper scale (10 Dec).** In every dimension a constructed Laurent-model witness has residue rank one at all nontrivial proper coarsenings. Its finite diagrams and all fine-immediate finite algebraic covers descend. Every fixed rational coordinate can cost unbounded degree. On a separate bounded cut, reversing the projection restores approximation at the controlling scale. [Proofs, scope and outstanding case](next_phase/HIDDEN_PARAMETER_DESCENT_CHECKPOINT.md)

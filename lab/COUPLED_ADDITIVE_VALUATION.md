@@ -166,7 +166,7 @@ Each hypothesis of Theorem 6 is sharp:
 | Equal-drift $p$-automaticity ($p=2$ always insoluble; odd $p$ count $p\cdot 2^{k-1}$; $\lambda=-1$ kills $(p-1)\mid a$) | **Proved** | Theorem 7; verified for $p=2,3,5,7$. |
 | Sharp boundary counterexamples (congruent shifts, $\mu=1+t^2$, $r_1=4$, $\mathbb F_9$) | **Proved & verified** | Explicit algebraic witnesses + exact sparse linear checks in script. |
 | Exact count $98\cdot 3^{k-3}$ for $p=5,m=3,s=(0,1,2)$ on $\Delta\in[5^k,5^{k+1})$ ($k\ge3$) | **Observed** | Computed for $k=1,\dots,5$ ($10,32,98,294,882$); follows from finite-automaton transfer matrix (not written out here). |
-| Branching-DAG regime ($\mu(t)\in R^\times\setminus\mathbb F_p^\times$, e.g. $\mu=1+t^2$) | **Open** | Observed flips at $a=12,21,30,32,33,39,42$ ($a\le44$); whether soluble set remains $3$-automatic is open. |
+| Branching-DAG regime ($\mu(t)\in R^\times\setminus\mathbb F_p^\times$) | **Resolved for $t+t^3$, $t+t^2$, $[t^1]\mu\ne0$, $1\pm t^4$** | In [CARTIER_COORDINATE_REDUCTION.md](CARTIER_COORDINATE_REDUCTION.md): $D=Y+tZ$ resolves $t+t^3$ to $L_a(Y)-tL_{a+2}(Z)$ (explaining $a=12,33$); Cartier cross-product diagonalizes all $\mu\in\mathbb F_3[[t]]^\times$, proving $t+t^2$ (and every $[t^1]\mu\ne0$) is soluble iff $a=3^r+2$. General $\mu_1=0$ units with non-constant $\tilde\mu_0$ remain open. |
 | Multi-row rank-1 coupling ($\ge3$ rows sharing one $X$) & independently varying $(a_1,a_2)$ | **Open** | Single-row Forest Theorem covers fixed $a_1,a_2$ in $O(\log\max a_i)$ steps, but 2-variable automaticity and simultaneous multi-forest coupling remain open. |
 
 ## 8. Significance for choosing a simplifying move and transfer

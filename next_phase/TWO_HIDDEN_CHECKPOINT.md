@@ -1,5 +1,7 @@
 # What survives when both quintic directions are hidden
 
+> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+
 Research proof drafts, 10 December 2026. In the previous round the coefficient parameter of a wild quintic was visible after coarse reduction. This round tests witnesses whose field has transcendence degree two over K but whose coarse residue adds **zero** transcendence degree. The fixed-parameter strategy fails on an explicit guarded point. Several joint charts still work. An all-branch theorem for this two-hidden quintic remains open.
 
 The common standing hypotheses are the fine-immediate henselian pair, the coarse residue inside $\mathbb F_2((t))$, the indicated negative monomial scale $b$ and its roots, and $c\in K$ coarse integral. The general transfer results use the project's lower curve input, in addition to the standing full resolution assumption for the decision project.

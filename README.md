@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **Quintic collision and unbounded degree (10 Dec).** The two-hidden quintic now transfers at every parameter slope except two remaining equality cases, conditional on lower curve transfer. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [Proofs and exact frontier](next_phase/QUINTIC_PROGRESS_CHECKPOINT.md)
+
 > **Two hidden directions (10 Dec).** An exact guarded quintic witness defeats specialization in the henselization with its coefficient fixed, yet its joint tests transfer. All powers $A=U^{2^m}$ transfer for $w(U)\le0$ in the specified setting. For $A=U^{16}$ the remaining two-hidden issue is concentrated near $U=0,z=1$. [Results, realized obstruction and remaining tie](next_phase/TWO_HIDDEN_CHECKPOINT.md)
 
 > **Arbitrary coefficient dimension (10 Dec).** The exceptional quintic branch occurs and transfers. A proof draft now gives finite-test transfer for $y^p-y=bz^j L(P,z^p)+c$, $p\nmid j$, at every rational degree and with arbitrarily many fully visible coefficient parameters in the specified immediate monomial setup. General mixed exponents and multiple hidden directions remain open. [New proof and limits](next_phase/ARTIN_SCHREIER_DIMENSION_CHECKPOINT.md)

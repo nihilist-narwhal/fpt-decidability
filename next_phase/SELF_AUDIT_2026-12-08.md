@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Quintic collision and unbounded degree (10 Dec).** The two-hidden quintic now transfers at every parameter slope except two remaining equality cases, conditional on lower curve transfer. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [Proofs and exact frontier](QUINTIC_PROGRESS_CHECKPOINT.md)
+
 > **Two-hidden checkpoint (10 Dec).** The general joint-transfer proof is still conditional on lower curve transfer and incomplete on the positive-parameter tie. There is a quantified obstruction in the fixed coefficient henselization, a uniform nonpositive-value theorem, and a cofinite good open for each fixed coefficient curve and rational fiber function. [Proofs and limitations](TWO_HIDDEN_CHECKPOINT.md)
 
 > **Arbitrary coefficient dimension, 10 December.** The new proof drafts give contact-order descent for zeros and poles and a separate full-rank projection argument extending the Artin–Schreier family to any number of fully visible coefficients. Finite-test conclusions retain the lower curve hypothesis. A realized mixed-exponent example raises contact order from six to nine. [Theorem and boundary](ARTIN_SCHREIER_DIMENSION_CHECKPOINT.md)

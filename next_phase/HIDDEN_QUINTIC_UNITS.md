@@ -1,5 +1,7 @@
 # The quintic at a hidden unit or a parameter of negative value
 
+> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+
 In characteristic two let
 $$
  y^2+y=b(z+U^{16}z^3+z^5)+c,

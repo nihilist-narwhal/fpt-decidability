@@ -1,5 +1,7 @@
 # Positive parameter values in the rank-zero characteristic-two quintic
 
+> **Later result.** Every witness on the separated positive tie now transfers under the lower curve input. The full calculation also handles the colliding roots below $B/40$. [Current results and remaining cases](QUINTIC_PROGRESS_CHECKPOINT.md)
+
 Use the fine-immediate Hahn hypotheses and conditional two-generator transfer input of [the quintic test](RANK_ZERO_QUINTIC_TWISTS.md). Consider
 $$
   \wp(y)=b(z+U^{16}z^3+z^5)+c,\qquad \wp(y)=y^2+y.

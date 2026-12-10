@@ -1,5 +1,7 @@
 # From an exceptional quintic point to descent in arbitrary coefficient dimension
 
+> **Subsequent test.** The two-hidden quintic has an actual obstruction to keeping its coefficient fixed, and joint charts settle substantial ranges. [Two-hidden checkpoint](TWO_HIDDEN_CHECKPOINT.md)
+
 Research proof drafts, 10 December 2026. Under the project's lower curve-transfer and valued-field hypotheses, the previously exceptional quintic surface now transfers for **every** diagonal rational coefficient. The resulting method covers all primes, arbitrarily many fully visible coefficient parameters, and rational functions of unbounded degree in one fiber parameter.
 
 ## The test that led to the theorem

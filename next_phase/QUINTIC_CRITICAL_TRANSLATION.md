@@ -1,5 +1,7 @@
 # Guarded transfer for the varying quintic in characteristic two
 
+> **Hidden coefficients.** Later work removes the visible-residue condition in several ranges and identifies an open positive-value tie. [Precise hypotheses and branches](TWO_HIDDEN_CHECKPOINT.md)
+
 In the Hahn setting of [the varying quintic](VARYING_QUINTIC_DECREASE.md), every affine witness of
 $$
  y^2+y=b\bigl(z+A(U)z^3+z^5\bigr)+c,\qquad

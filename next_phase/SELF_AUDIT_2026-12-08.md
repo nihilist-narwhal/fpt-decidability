@@ -347,3 +347,19 @@ Key outcomes (**Two standalone publishable results reshaping BOTH the undecidabi
     - **Strictly Exceeding the $N = 1$ Ceiling $r$ (`W2, W3b`):** Self-gated `r=3, D_ring=4, D_bool=3` jumps from `d_PC = 0` ($N=1,2$) to **`d_PC = 4 > 3 = r`** ($N=3,4$); 1-selector Frobenius 4-branch `r=4, N=4, D_bool=4` hits **`d_PC = 5 > 4 = r`** (matching 2-selector `W3a` at `d_PC = 5`).
     - **Pure Quadratic (`D_ring = D_bool = 2`) Break (`W4`):** $5 \times 5$ skew-symmetric linear matrix $A(w)$ (irreducible degree-2 Pfaffian left kernel!) hits **`d_PC = 4`** at `r=8, D=2, N=2` (`24/79`, `prof=[8,0]`) and `r=9, D=2, N=2` (`31/32`).
   - **Honest Remaining Frontier (❓):** Unbounded growth $d_{\mathrm{PC}}(N) = \omega(1)$ at *strictly fixed* $(r, D)$ remains open (Tseitin degree reduction drops `d_PC` by $-1$ per step, and Frobenius $2^k$-gating grows $D_{\text{ring}} = \Theta(2^k)$).
+
+## 25. Addendum (9 Dec): Swarm Run 13 — Ring-Ideal PC Lifting, Bivariate ($r = 2$) Resultant & Adjugate Ceilings, Toeplitz-Causality Obstruction, & $7 \times 7$ Pfaffian Collapse
+
+Archived report + exact zero-float script:
+- [DPC_FIXED_RD_GROWTH_OR_CEILING.md](DPC_FIXED_RD_GROWTH_OR_CEILING.md) + [`scripts/dpc_fixed_rd_growth_or_ceiling.py`](scripts/dpc_fixed_rd_growth_or_ceiling.py)
+
+Key outcomes (**Major step toward a universal fixed-$(r, D)$ PC ceiling $\implies \mathrm{POLY\text{-}SYS}_{r,D}(\mathbb{F}_p[t]/(t^N)) \in \mathrm{P}$, while closing the $7 \times 7$ Pfaffian conjecture!**):
+- **1. Ring-Ideal PC Lifting & Bivariate ($r = 2$) Resultant Ceiling (Lemma 1 + Theorem 1 ✅ / 🟡):**
+  - **Lemma 1 ✅:** Any ring-level identity $H = \sum A_i F_i$ in $R_N[\bar x]$ lifts to PC derivations of ALL $N$ bit-level layers of $H \equiv 0 \pmod{t^N}$ in degree $\le \max_i(\deg A_i + \deg F_i)$ independent of $N$!
+  - **Theorem 1 ✅:** Sylvester resultant $R_x = \mathrm{Res}_y(F_1, F_2)$ derives in PC degree $\le D^2$, yielding an **$N$-independent ceiling** $d_{\mathrm{PC}}(F_1, F_2) \le \max(D^2, p) + (p-1)\lfloor 2\log_2 D\rfloor$ (**$\le D^2$** for $p=2, D \ge 2$) on ALL Resultant-UNSAT and isolated-root / half-depth bivariate systems (leaving only the degenerate common-component gap $R_x \equiv 0 \pmod{t^N}$ ❓).
+  - **Minimal break of $d_{\mathrm{PC}} > r = 2$ (`W_BIV2_MIN` 🟡):** `r=2, D=2, s=2, N=2, n=4` hits exact **`d_PC = 3 > 2 = r`** (`prof=[1,0]`, Resultant-UNSAT). Across `582` random and common-factor ($R_x \equiv 0$) bivariate UNSAT systems with $D \le 5, N \le 6$, **`max d_PC = 3`** (`0/582` hit `4`; first `d_PC = 4` appears only at $D=6, N=4$ where $D_{\mathrm{bool}}=4$).
+- **2. Adjugate Ceiling, Toeplitz Causality, & `0/982` Fixed-$(r, D)$ Growth to `5` (Thm 2, Prop 3 ✅ / 🟡):**
+  - **Theorem 2 ✅:** Every fixed-$d$ single-parameter linear-in-$\bar x$ system $M(w)\bar x = \bar b(w)$ obeys an $N$-independent PC ceiling $O_{d,D,p}(1)$ via $\mathrm{adj}(M(w))$.
+  - **Proposition 3 (Toeplitz Causality ✅):** $\partial F_{N-1}/\partial \bar x_{N-1} = J_{F_0}(\bar x_0)$ blocks pure top-layer circuit/3-SAT traps. Across **`982` UNSAT instances** (`Rand`, `ConvAS`, `NLFSR-Trap`, `FrobSingJac`, `W2` $N=1..5$), **zero** fixed-$(r, D)$ families climb to `d_PC = 5` (`625/625` deep convolutional/Frobenius systems cap at $d_{\mathrm{PC}} \le 3$!). Bit-extractor $w^2+w=tu$ hits `d_PC = 5` at `r=5, D_ring=5, D_bool=4, N=2`, but costs $+1$ variable per bit.
+- **3. $7 \times 7$ Pfaffian Pure-$D = 2$ Conjecture Disproved at $k \le 5$ (Theorem 4 ✅ / ❌ / 🟡):**
+  - **Theorem 4 ✅:** $\bar x^T A(\bar w)\bar x \equiv 0$ derives $\bar b(\bar w)^T \bar x = 0$ at degree $\le 3$, collapsing unitriangular Pfaffians to `d_PC = 3` for **all** $m \ge 2$. Even truly generic rank-$6$-everywhere $7 \times 7$ $A(w)$ (`k=5, r=12`) with all 7 Pfaffians of ANF deg 3 and **zero** deg-$\le 2$ pure-$w$ left kernel (`0/112` nullity $\implies$ static syzygy deg $\ge 5$) refutes in **dynamic PC degree `d_PC = 4`** (`6/6` affine $\bar b$, `3/3` quadratic $\bar b$)!

@@ -1,5 +1,7 @@
 # A sharp fixed-coefficient test on the wild septic
 
+> **Parameters hidden at every proper scale (10 Dec).** In every dimension a constructed Laurent-model witness has residue rank one at all nontrivial proper coarsenings. Its finite diagrams and all fine-immediate finite algebraic covers descend. Every fixed rational coordinate can cost unbounded degree. On a separate bounded cut, reversing the projection restores approximation at the controlling scale. [Proofs, scope and outstanding case](HIDDEN_PARAMETER_DESCENT_CHECKPOINT.md)
+
 The [previous round](NONDENSE_ANCHOR_CHECKPOINT.md) asked whether the slope correction survives genuinely coupled tests at arbitrary fine precision. The two investigations used the same septic equation. The standing full RoS assumption is unchanged; these arguments do not invoke it.
 
 | Question | Result | Limitation |

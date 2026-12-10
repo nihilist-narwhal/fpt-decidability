@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Parameters hidden at every proper scale (10 Dec).** In every dimension a constructed Laurent-model witness has residue rank one at all nontrivial proper coarsenings. Its finite diagrams and all fine-immediate finite algebraic covers descend. Every fixed rational coordinate can cost unbounded degree. On a separate bounded cut, reversing the projection restores approximation at the controlling scale. [Proofs, scope and outstanding case](HIDDEN_PARAMETER_DESCENT_CHECKPOINT.md)
+
 > **Coupled septic tests (10 Dec).** On the strict slope branch, deep affine intercept tests transfer with both coefficients fixed. One quadratic test forces full dimension in every compatible immediate upper. Every finite diagram here descends through a test-dependent quadratic extension. A monic-polynomial theorem gives a terminating descent in every prime when discarded parameters disappear in the reduction. [Proofs, scope and next question](SEPTIC_COUPLED_GUARD_CHECKPOINT.md)
 
 > **Separating coordinates at nondense cuts (10 Dec).** The least successful polynomial degree can be prescribed already on a smooth surface. Any finite list of linear ratios can be defeated at a fixed point, yet every finite smooth chart diagram with a lower solution admits a different translated slope. On a wild septic branch a slope computed from the coefficients succeeds where both axis corrections fail. [Proofs and limits](NONDENSE_ANCHOR_CHECKPOINT.md)

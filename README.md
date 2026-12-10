@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **The 1,024-variable grid (10 Dec).** At sufficiently high common precision, all unit witnesses admit a simultaneous correction of 992 reports and a replacement finite separable over 32 retained coordinates. A bounded-cut witness forces any move putting a raw input in the lower field to change at least 32 entries. These bounds scale with the side length. [Experiment, proofs and remaining precision range](next_phase/MONSTER_GRID_CHECKPOINT.md)
+
 > **Choosing coordinates in arbitrary dimension (10 Dec).** At full coarse residue transcendence degree, relative finite specialization is equivalent to residue specialization. Under density, separability decides which coordinates can stay fixed. On the septic five of six pairs pass, while in a smooth affine family every original coordinate must move. Two bounded-cut witnesses require opposite anchors in every finite neighborhood of one generic point. [Four investigations, proofs and the remaining obligation](next_phase/MOVING_COORDINATES_CHECKPOINT.md)
 
 > **Choosing the next chart (10 Dec).** A determinant-one change reduces the multiplicity of a repeated factor in a family of unbounded degree at every prime. An independent exponent-32 balance transfers on the chosen slope. A three-hidden-parameter septic gives an explicit obstruction to fixing the quotient. [Four tests, exact scopes and remaining walls](next_phase/FOUR_AGENT_CHART_TEST.md)

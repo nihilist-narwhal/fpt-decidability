@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+[Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
+
 > **Parameters hidden at every proper scale (10 Dec).** In every dimension a constructed Laurent-model witness has residue rank one at all nontrivial proper coarsenings. Its finite diagrams and all fine-immediate finite algebraic covers descend. Every fixed rational coordinate can cost unbounded degree. On a separate bounded cut, reversing the projection restores approximation at the controlling scale. [Proofs, scope and outstanding case](next_phase/HIDDEN_PARAMETER_DESCENT_CHECKPOINT.md)
 
 > **Coupled septic tests (10 Dec).** On the strict slope branch, deep affine intercept tests transfer with both coefficients fixed. One quadratic test forces full dimension in every compatible immediate upper. Every finite diagram here descends through a test-dependent quadratic extension. A monic-polynomial theorem gives a terminating descent in every prime when discarded parameters disappear in the reduction. [Proofs, scope and next question](next_phase/SEPTIC_COUPLED_GUARD_CHECKPOINT.md)

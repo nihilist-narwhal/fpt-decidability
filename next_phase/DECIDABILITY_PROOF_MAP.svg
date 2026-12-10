@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1090" role="img" aria-labelledby="title desc">
+<title id="title">A proof map for first-order decidability of the Laurent series field</title>
+<desc id="desc">Under full resolution of singularities, existential decidability and the coarsening reduction are available. Special cases of immediate transfer are proved. General immediate transfer and the bridge for nonconvex value-group embeddings are open. Both are needed uniformly over the chosen recursively enumerable theory for the model-completeness route.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 4 L0 8" fill="none" stroke="#52647a" stroke-width="1.4"/></marker></defs>
+<style>text{font-family:Inter,"DejaVu Sans",Arial,sans-serif;fill:#172738}.title{font-size:34px;font-weight:700}.head{font-size:20px;font-weight:700}.body{font-size:16px}.tag{font-size:12px;font-weight:700;letter-spacing:1.35px}.caption{font-size:14px;fill:#425469}.lane{font-size:16px;font-weight:700;fill:#31475a}</style>
+<rect width="1080" height="1090" fill="#fafbfd"/>
+<text x="40" y="48" class="title">A proof map for first-order decidability</text>
+<text x="41" y="80" class="caption">The Laurent series field  𝔽ₚ((t))  with t named   ·   Model-completeness route   ·   10 December 2026</text>
+<circle cx="48" cy="114" r="6" fill="#176341"/>
+<text x="61" y="119" class="caption">Established in the stated scope</text>
+<circle cx="363" cy="114" r="6" fill="#76540d"/>
+<text x="376" y="119" class="caption">In progress</text>
+<circle cx="536" cy="114" r="6" fill="#993e30"/>
+<text x="549" y="119" class="caption">Missing theorem</text>
+<circle cx="766" cy="114" r="6" fill="#3a506a"/>
+<text x="779" y="119" class="caption">Assumption or goal</text>
+<rect x="40" y="146" width="1000" height="110" rx="12" fill="#eaf6ef" stroke="#b0d7c0" stroke-width="1.4"/>
+<text x="60" y="171" class="tag" style="fill:#176341">FOUNDATION   /   ASSUMING FULL RESOLUTION OF SINGULARITIES</text>
+<text x="60" y="200" class="head">The existential fragment has a decision procedure.</text>
+<text x="60" y="226" class="body">Resolution also supplies the geometric specialization step used to reduce general embeddings to cofinal ones.</text>
+<text x="40" y="298" class="lane">Immediate extensions</text>
+<text x="566" y="298" class="lane">Embeddings with value-group growth</text>
+<rect x="40" y="317" width="484" height="137" rx="12" fill="#eaf6ef" stroke="#b0d7c0" stroke-width="1.4"/>
+<text x="60" y="342" class="tag" style="fill:#176341">ESTABLISHED   /   SPECIAL CASES</text>
+<text x="60" y="371" class="head">Finite tests descend in these families.</text>
+<text x="60" y="397" class="body">Full visible residue rank, and constructed towers</text>
+<text x="60" y="419" class="body">with arbitrarily many hidden parameters and all</text>
+<text x="60" y="441" class="body">their fine-immediate finite covers.</text>
+<rect x="566" y="317" width="474" height="137" rx="12" fill="#eaf6ef" stroke="#b0d7c0" stroke-width="1.4"/>
+<text x="586" y="342" class="tag" style="fill:#176341">ESTABLISHED   /   CONDITIONAL REDUCTION</text>
+<text x="586" y="371" class="head">Convexity reduces the problem.</text>
+<text x="586" y="397" class="body">After coarsening, the residue extension in this</text>
+<text x="586" y="419" class="body">case has the lower field’s value group and</text>
+<text x="586" y="441" class="body">residue field. Immediate transfer would finish it.</text>
+<path d="M282 454 V472" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<rect x="40" y="476" width="484" height="112" rx="12" fill="#fff5d7" stroke="#e8cd7b" stroke-width="1.4"/>
+<text x="60" y="501" class="tag" style="fill:#76540d">IN PROGRESS   /   BOUNDED APPROXIMATION</text>
+<text x="60" y="530" class="head">Choose a coordinate or field to keep.</text>
+<text x="60" y="556" class="body">Reversing the projection works on a bounded-cut</text>
+<text x="60" y="578" class="body">family under the relevant separability hypothesis.</text>
+<path d="M282 588 V615" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<rect x="40" y="619" width="484" height="137" rx="12" fill="#fcebe7" stroke="#edb7a9" stroke-width="1.4"/>
+<text x="60" y="644" class="tag" style="fill:#993e30">BLOCKAGE   /   ARBITRARY IMMEDIATE EXTENSIONS</text>
+<text x="60" y="673" class="head">Prove transfer for every finite test.</text>
+<text x="60" y="699" class="body">The present families do not cover all polynomials.</text>
+<text x="60" y="721" class="body">A hard test is an inseparable cover at a bounded</text>
+<text x="60" y="743" class="body">cut with no known coordinate choice.</text>
+<path d="M803 454 V615" fill="none" stroke="#52647a" stroke-width="1.7" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<text x="816" y="534" class="caption">General cofinal case</text>
+<rect x="566" y="619" width="474" height="137" rx="12" fill="#fcebe7" stroke="#edb7a9" stroke-width="1.4"/>
+<text x="586" y="644" class="tag" style="fill:#993e30">BLOCKAGE   /   NONCONVEX VALUE GROUPS</text>
+<text x="586" y="673" class="head">Handle values between old values.</text>
+<text x="586" y="699" class="body">Coarsening can leave a larger value group.</text>
+<text x="586" y="721" class="body">A proof must bridge that gap while preserving</text>
+<text x="586" y="743" class="body">the hypotheses on the lower field.</text>
+<path d="M282 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
+<path d="M803 756 V781 H540" fill="none" stroke="#52647a" stroke-width="1.7"/>
+<path d="M540 781 V804" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="40" y="808" width="1000" height="111" rx="12" fill="#eaf6ef" stroke="#b0d7c0" stroke-width="1.4"/>
+<text x="60" y="833" class="tag" style="fill:#176341">ESTABLISHED IMPLICATION   /   REQUIRES BOTH OPEN THEOREMS</text>
+<text x="60" y="862" class="head">Uniform transfer gives model completeness by Robinson’s test.</text>
+<text x="60" y="888" class="body">The transfer proof must cover every embedding of models of one sound, recursively enumerable theory T.</text>
+<path d="M540 919 V953" fill="none" stroke="#52647a" stroke-width="1.7" marker-end="url(#arrow)"/>
+<rect x="40" y="957" width="1000" height="107" rx="12" fill="#edf2f7" stroke="#cad4e0" stroke-width="1.4"/>
+<text x="60" y="982" class="tag" style="fill:#3a506a">GOAL   /   STILL OPEN</text>
+<text x="60" y="1011" class="head">Decide every first-order sentence about 𝔽ₚ((t)), with t named.</text>
+<text x="60" y="1037" class="body">Model completeness would let us find an equivalent existential sentence and use the decision procedure above.</text>
+</svg>

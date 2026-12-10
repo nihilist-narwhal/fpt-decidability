@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **Choosing the next chart (10 Dec).** A determinant-one change reduces the multiplicity of a repeated factor in a family of unbounded degree at every prime. An independent exponent-32 balance transfers on the chosen slope. A three-hidden-parameter septic gives an explicit obstruction to fixing the quotient. [Four tests, exact scopes and remaining walls](next_phase/FOUR_AGENT_CHART_TEST.md)
+
 > **Quintic collision and unbounded degree (10 Dec).** Every affine point of the two-hidden characteristic-two quintic now transfers all its joint finite tests, conditional on lower curve transfer in the stated monomial setting. A separate algebraic descent works in every characteristic at unbounded degree and gives a positive-parameter theorem for polynomial perturbations. [All-branch theorem, checks and next obstruction](next_phase/QUINTIC_PROGRESS_CHECKPOINT.md)
 
 > **Two hidden directions (10 Dec).** An exact guarded quintic witness defeats specialization in the henselization with its coefficient fixed, yet its joint tests transfer. All powers $A=U^{2^m}$ transfer for $w(U)\le0$ in the specified setting. For $A=U^{16}$ the remaining two-hidden issue is concentrated near $U=0,z=1$. [Results, realized obstruction and remaining tie](next_phase/TWO_HIDDEN_CHECKPOINT.md)

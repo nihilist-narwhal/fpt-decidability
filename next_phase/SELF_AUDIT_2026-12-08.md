@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Coupled septic tests (10 Dec).** On the strict slope branch, deep affine intercept tests transfer with both coefficients fixed. One quadratic test forces full dimension in every compatible immediate upper. Every finite diagram here descends through a test-dependent quadratic extension. A monic-polynomial theorem gives a terminating descent in every prime when discarded parameters disappear in the reduction. [Proofs, scope and next question](SEPTIC_COUPLED_GUARD_CHECKPOINT.md)
+
 > **Separating coordinates at nondense cuts (10 Dec).** The least successful polynomial degree can be prescribed already on a smooth surface. Any finite list of linear ratios can be defeated at a fixed point, yet every finite smooth chart diagram with a lower solution admits a different translated slope. On a wild septic branch a slope computed from the coefficients succeeds where both axis corrections fail. [Proofs and limits](NONDENSE_ANCHOR_CHECKPOINT.md)
 
 > **A terminating coordinate rule and its limits (10 Dec).** One monomial direction per factor admits dimension descent in every prime, degree and dimension. Allowing linear trinomials alongside quadratic binomials already encodes the full existential transfer question. A variable-size grid with affine wiring in two columns does so in characteristic two. Smooth examples in every dimension at least two force a rational descent to give up every nonconstant anchor. [Proofs, hypotheses and next question](ITERATION_FRONTIER.md)

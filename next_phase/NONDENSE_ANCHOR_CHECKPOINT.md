@@ -1,5 +1,7 @@
 # The nondense separating-coordinate test
 
+> **Coupled septic tests (10 Dec).** On the strict slope branch, deep affine intercept tests transfer with both coefficients fixed. One quadratic test forces full dimension in every compatible immediate upper. Every finite diagram here descends through a test-dependent quadratic extension. A monic-polynomial theorem gives a terminating descent in every prime when discarded parameters disappear in the reduction. [Proofs, scope and next question](SEPTIC_COUPLED_GUARD_CHECKPOINT.md)
+
 The [previous checkpoint](ITERATION_FRONTIER.md) asked whether lack of density could defeat every separating coordinate for a finite diagram of a generic smooth point. Two results distinguish the existence of a coordinate from a method for finding it. The standing assumption for the decidability project is full RoS; neither argument below uses it.
 
 | Tested assertion | Outcome |

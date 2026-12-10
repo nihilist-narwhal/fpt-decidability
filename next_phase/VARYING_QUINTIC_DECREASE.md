@@ -1,5 +1,7 @@
 # Testing the descent on quintics with varying geometric moduli
 
+> **Resolved follow-up.** The sixteenth-power exception in the tests below occurs. An exact local translation to a cubic settles it and every remaining coefficient under the same hypotheses. [Witness](QUINTIC_EXCEPTIONAL_WITNESS.md) · [Proof](QUINTIC_CRITICAL_TRANSLATION.md)
+
 In the characteristic-two setup of the [prime-power descent](PRIME_POWER_DESCENT.md), consider
 $$
  y^2+y=b\bigl(z+A(U)z^3+z^5\bigr)+c,\qquad

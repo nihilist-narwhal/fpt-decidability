@@ -1,5 +1,7 @@
 # When a stalled lifting step forces a smaller equation
 
+> **Subsequent round.** The previously open quintic test now transfers for every diagonal rational coefficient. The new contact-order theorem also works with arbitrarily many fully visible coefficient directions. [Updated checkpoint](ARTIN_SCHREIER_DIMENSION_CHECKPOINT.md)
+
 Research checkpoint, 10 December 2026. These are research proof drafts, with exact arithmetic checks of the displayed identities and independent internal reviews of the two principal descents. The main progress is a well-founded integer for a family in which the degree, fiber genus and valuation precision have no fixed bound.
 
 ## The main decrease

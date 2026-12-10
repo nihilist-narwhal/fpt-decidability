@@ -1,5 +1,7 @@
 # A terminating degree descent in every characteristic
 
+> **Subsequent extension.** The prime-power proof now supplies the equal-order case of an induction for arbitrary zero and pole multiplicities, including coefficients varying in higher dimension. [Proof and scope](ARTIN_SCHREIER_DIMENSION_CHECKPOINT.md)
+
 Let p be any prime and let $q=p^r$, $r\ge1$. Consider the following affine equation in three scalars:
 $$
  y^p-y=b\bigl(z+D(U)z^{q+1}\bigr)+c. \tag{1}

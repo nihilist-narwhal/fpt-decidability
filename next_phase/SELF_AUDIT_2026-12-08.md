@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Arbitrary coefficient dimension, 10 December.** The new proof drafts give contact-order descent for zeros and poles and a separate full-rank projection argument extending the Artin–Schreier family to any number of fully visible coefficients. Finite-test conclusions retain the lower curve hypothesis. A realized mixed-exponent example raises contact order from six to nine. [Theorem and boundary](ARTIN_SCHREIER_DIMENSION_CHECKPOINT.md)
+
 > **Strict-decrease checkpoint (10 Dec).** The exact prime-power reset terminates in its specified normal form. Its application to a moving four-pole surface and the separate varying-moduli quintic test assume a visible base residue and the indicated scales. Finite-test transfer uses the lower curve input. Local degree, pole count and plane-curve resolution give other decreases with distinct hypotheses. [Proofs and boundaries](PROVABLE_DECREASE.md)
 
 > **Finite-test and dimension checkpoint.** The second internal curve audit supports the unmarked proof with the constrained Taylor form and correct axiom disjunction. New results cover joint specialization on a wild positive-genus example and varying separated-pole fibers. A fixed fiber can fail at two missing residue directions, and a cofinal nonconvex value-group bridge remains necessary for the stated decision route. [Research checkpoint](FINITE_TEST_ASSAULT.md)

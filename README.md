@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **Which singular branches survive? (10 Dec).** A census of 20,451 additive equations led to an odd-characteristic three-digit criterion in arbitrary dimension and fixed-degree characteristic-two examples where the branch with the most lifts eventually disappears. Paired tests measure how often a shared residue still gives incompatible parameter digits. [Experiment, proofs and reproduction](lab/SINGULAR_BRANCH_CENSUS.md) · [Executable census](lab/singular_branch_census.py)
+
 > **Moving a finite test without moving near the witness (10 Dec).** Finite relative digits and a Jacobian bound, or a smooth rational torus point on the whole weighted special fiber, suffice for exact lower transfer. Two smooth equations with identical raw coefficient values and all identical standard relative digits have opposite answers. An extracted Frobenius coordinate resolves the first pair; a reduced quadratic norm example needs a different change of coordinates. [Rules, proofs and obstructions](next_phase/NONLOCAL_INITIAL_DEGENERATION.md)
 
 > **How far dimension descent can go by approximation (10 Dec).** In any dimension, algebraic dependence over the completion of the original lower field gives a strict decrease in the same upper field, including on finite covers. A mixed surface has a whole ball of algebraically independent pairs even though each of its finite tests descends. Reverse padding and a smooth single-polynomial encoding isolate two circular induction proposals. [Proofs and quantifiers](next_phase/ALL_DIMENSION_DESCENT_AND_APPROXIMATION.md)

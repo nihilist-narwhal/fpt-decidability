@@ -1,5 +1,7 @@
 # Where an iterative coordinate rule works, and where it meets the full problem
 
+> **Subsequent round.** In nondense pairs, successful polynomial anchors can require unbounded degree. A single translated slope suffices whenever the finite smooth chart diagram has a lower point. [The nondense test and its limits](NONDENSE_ANCHOR_CHECKPOINT.md)
+
 Research checkpoint, 10 December 2026. The starting point was a 31-layer example made tractable by retaining one derived coordinate. The standing assumption for the decidability project is full RoS. The new arguments below do not need RoS themselves.
 
 | Question | Result of this round | Scope |

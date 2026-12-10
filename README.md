@@ -1,5 +1,7 @@
 # First-Order Decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ — Master Dashboard
 
+> **Separating coordinates at nondense cuts (10 Dec).** The least successful polynomial degree can be prescribed already on a smooth surface. Any finite list of linear ratios can be defeated at a fixed point, yet every finite smooth chart diagram with a lower solution admits a different translated slope. On a wild septic branch a slope computed from the coefficients succeeds where both axis corrections fail. [Proofs and limits](next_phase/NONDENSE_ANCHOR_CHECKPOINT.md)
+
 > **A terminating coordinate rule and its limits (10 Dec).** One monomial direction per factor admits dimension descent in every prime, degree and dimension. Allowing linear trinomials alongside quadratic binomials already encodes the full existential transfer question. A variable-size grid with affine wiring in two columns does so in characteristic two. Smooth examples in every dimension at least two force a rational descent to give up every nonconstant anchor. [Proofs, hypotheses and next question](next_phase/ITERATION_FRONTIER.md)
 
 > **Rational grid reductions at intermediate precision (10 Dec).** Every unit grid admits a rational reduction for its reports. A full-dimensional 32-by-32 example forces degree $2^{247}$ over its fixed boundary, yet one derived function suffices for the same tests when the raw boundary can move. [Uniform rules, sharp obstruction and remaining question](next_phase/GRID_GENERALIZATION_CHECKPOINT.md)

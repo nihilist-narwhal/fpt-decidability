@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **One multiplication already represents arbitrary circuits (10 Dec).** Distinct Frobenius coordinates pack any number of multiplication instructions into one product with additive side equations. Even fixing one packed operand can require recovering the entire original witness. [Reduction and proposed decisive test](next_phase/ONE_PRODUCT_UNIVERSALITY.md)
+
 > **Joint additive transfer (10 Dec).** A scalar projection detects any missed additive target in a standard truncated ring. A first-order separation scheme and scalar reflection then transfer arbitrary finite systems of additive polynomials, with shared inputs and mixed Frobenius heights, from the upper field to an elementary Laurent lower field. One mixed product already defeats the projection test. [Proof, lower hypotheses and limits](next_phase/JOINT_ADDITIVE_TRANSFER.md) · [Finite checks](lab/check_joint_additive_separation.py)
 
 > **The additive lab at nonstandard scales (10 Dec).** For one scalar sum of Frobenius powers and linear terms on a prescribed box, an extremal lower Laurent field attains the same best approximation as the upper field, even when the value group grows. Two embeddings of one henselian coefficient field give opposite answers to the lab equation and identify its missing maximum. [Proof and scope](next_phase/ADDITIVE_BOX_TRANSFER_AT_NONSTANDARD_SCALES.md)

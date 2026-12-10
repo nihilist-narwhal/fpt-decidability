@@ -8,7 +8,7 @@ $$ F_\lambda(x,y,z) := z^3 - z - tx^3 - t^2y^3 - \lambda x^2y = c, \tag{$\Sigma_
 
 together with its integral singular specialization $Z^3-S^2Z=tX^3+t^2Y^3+\lambda X^2Y+B$ ($X,Y,Z,S,B,\lambda\in\mathcal O_K$, $v(\lambda)\ge2$).
 
-**Answer: YES — one single list of FOUR purely existential valued-field certificates {(G0), (G1), (G2), (G3)} (and only THREE when $\overline{\lambda/t^\ell}=+1$ or $\ell$ is odd) is sound in every fine upper field and exhaustive over every fine extremal lower field, uniformly across EVERY $\lambda$ with $v(\lambda)\ge2$, including nonstandard values.**
+**Answer: YES — one single list of FOUR purely existential valued-field certificates {(G0), (G1), (G2), (G3)} (and only THREE when $-\lambda$ is not a square in the henselian lower field) is sound in every fine upper field and exhaustive over every fine extremal lower field, uniformly across EVERY $\lambda$ with $v(\lambda)\ge2$, including nonstandard values.**
 
 ## 1. Why the new invariant crosses all gap widths at once
 
@@ -29,11 +29,11 @@ For $(x_0,y_0,z_0)\in K^3$, write $\alpha=v(x_0),\ \beta=v(y_0)\in\Gamma_K\cup\{
 - **(G0) (Constant-term / residue obstruction — swallows the entire convolution gap):**
   $$ \exists x_0,y_0,z_0\in K:\quad v(r)=0 \;\land\; \ell+2\alpha'\ge1 \;\land\; \ell+\alpha'+\beta'\ge1. $$
 - **(G1) ($\Delta x$ cube–linear Artin–Schreier obstruction, Shape I):**
-  $$ \exists x_0,y_0,z_0,\pi_L\in K^\times:\quad v(\lambda x_0y_0 - t\pi_L^2)>2v(\pi_L)+1 \;\land\; v(r)=1+3v(\pi_L)<0 \;\land\; \alpha<\ell+\beta-1 \;\land\; \beta<\alpha. $$
+  $$ \exists x_0,y_0,\pi_L\in K^\times,\ z_0\in K:\quad v(\lambda x_0y_0 - t\pi_L^2)>2v(\pi_L)+1 \;\land\; v(r)=1+3v(\pi_L)<0 \;\land\; \alpha<\ell+\beta-1 \;\land\; \beta<\alpha. $$
 - **(G2) ($\Delta x$ cube–quadratic obstruction $\bar u^3-\bar u^2=2$, Shape II):**
   $$ \exists x_0,y_0,z_0\in K:\quad y_0\ne0 \;\land\; \ell+\beta\le0 \;\land\; \alpha>\ell+\beta-1 \;\land\; v\bigl(r + t^{-2}\lambda^3y_0^3\bigr)>3\ell+3\beta-2. $$
-- **(G3) ($\Delta y$ cube–linear Artin–Schreier obstruction — occurs only when $\ell\in2\Gamma$ and $\overline{\lambda/t^\ell}=-1$):**
-  $$ \exists x_0,y_0,z_0,\pi_Y\in K^\times:\quad v(\lambda x_0^2 + t^2\pi_Y^2)>2v(\pi_Y)+2 \;\land\; v(r)=2+3v(\pi_Y)<0 \;\land\; \beta\ge\alpha. $$
+- **(G3) ($\Delta y$ cube–linear Artin–Schreier obstruction — requires the leading term of $-\lambda$ to be a square):**
+  $$ \exists x_0,\pi_Y\in K^\times,\ y_0,z_0\in K:\quad v(\lambda x_0^2 + t^2\pi_Y^2)>2v(\pi_Y)+2 \;\land\; v(r)=2+3v(\pi_Y)<0 \;\land\; \beta\ge\alpha. $$
 
 All four formulas are purely existential in $\mathcal L_{\mathrm{val}}(t)$ in the parameters $(\lambda,c)$ (with no cross-section, residue symbol, or dependence on $\ell$).
 
@@ -81,7 +81,7 @@ By the bounded-box argument of Section 1 and 3-variable (A2), $v(c-F_\lambda(x,y
 
 ### Proof of (3)
 
-The cases $\lambda=0$ and $v(\lambda)\le1$ are proved in [HEIGHT_ONE_ADDITIVE_SURFACES.md](HEIGHT_ONE_ADDITIVE_SURFACES.md) (Sections 1–4 and 6). For $v(\lambda)\ge2$, bare point existence transfers by parts (1) and (2) since (G0)–(G3) are existential; because the homogeneous cubic part at infinity is anisotropic, any projective $E$-point is affine, supplies an affine $K$-point, and transfers all finite quantifier-free tests by base-point projection. $\blacksquare$
+For $\lambda=0$ use the same bounded-box maximum. Any negative optimal residual can be improved by its matching pure-cube axis. A positive residual lifts by Artin–Schreier, and a unit residual at a center is impossible to match upstairs by the unique-minimum and residue argument of (G0). For $v(\lambda)\le1$, the simple point at infinity from [HEIGHT_ONE_ADDITIVE_SURFACES.md](HEIGHT_ONE_ADDITIVE_SURFACES.md) also gives an affine lower point directly: take $z=0$, choose $x\ne0$ with $v(c/(t x^3))>0$, and put $y=-(t/\lambda)xu$. The equation becomes $1-u-(t^4/\lambda^3)u^3+c/(tx^3)=0$, with simple residue root $1$. For $v(\lambda)\ge2$, bare point existence transfers by parts (1) and (2) since (G0)–(G3) are existential; because the homogeneous cubic part at infinity is anisotropic, any projective $E$-point is affine, supplies an affine $K$-point, and transfers all finite quantifier-free tests by base-point projection. $\blacksquare$
 
 ## 4. Integral singular surface $Z^3-S^2Z=tX^3+t^2Y^3+\lambda X^2Y+B$ and swapped family
 
@@ -92,6 +92,8 @@ Clearing $S^3$ (and verifying $S=0$ directly, where $s=\infty$ and (IG0) drops o
 - **(IG3):** $\exists X_0,Y_0,Z_0,\Pi_Y\in\mathcal O_K:\; X_0\Pi_Y\ne0\land v(\lambda X_0^2+t^2\Pi_Y^2)>2v(\Pi_Y)+2\land v(R_0)=2+3v(\Pi_Y)<3s\land b_0\ge a_0$.
 
 By symmetry of $1\leftrightarrow2\pmod3$, the exact same 3-variable maximizer proof gives four uniform existential certificates for the swapped family $z^3-z=tx^3+t^2y^3+\lambda xy^2+c$ across all $v(\lambda)\ge2$ (with the $\Delta x$ cube–linear Artin–Schreier vertex occurring at odd $\ell$).
+
+The [independent threshold proof](MIXED_CUBIC_THRESHOLD_AUDIT.md) supplies all four tests for both orders of the pure-coefficient values and proves the $S=0$ case directly. It also treats both mixed monomials together. In the calculations above any modulus written as a power of $t$ with group-valued exponent means the corresponding valuation inequality. No cross-section is assumed.
 
 ## 5. Reproducible verification
 

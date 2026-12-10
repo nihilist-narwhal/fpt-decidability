@@ -1,5 +1,7 @@
 # Audit of `T3` (`Thm 46S.1`) & the Exact $d \ge 2$ Frontier for Full Decidability (9 Dec 2026)
 
+> **Unmarked replacement, proof draft.** A separate argument for curves of genus at least two constructs a bounded projective model with two-digit or node-parity exclusions. This is the input needed for the bivariate hierarchy. [Construction and status](UNMARKED_CURVE_CERTIFICATE.md)
+
 > **Correction, 10 December 2026.** The conditional point-transfer check in step 4 uses a supplied atlas. The earlier endorsement of its uniform construction in steps 1–3 is withdrawn. A smooth genus-one torsor has minimal fiber multiplicity seven, and a fixed genus-two family has unbounded raw fiber types. References below to closed curve cases require a valid lower certificate. [Counterexamples and high-genus bypass](LATER_PROOF_STRESS_TEST.md)
 
 > **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)

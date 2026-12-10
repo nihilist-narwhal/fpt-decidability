@@ -1,5 +1,7 @@
 # Where the dimension argument can break
 
+> **Follow-up.** The unmarked certificate and the one-missing-direction surface criterion now have dedicated proof drafts. [Unmarked curves](UNMARKED_CURVE_CERTIFICATE.md) · [Coarse defectless projections](ONE_MISSING_DIRECTION.md) · [Infinite residue tower](INSEPARABLE_VISIBLE_PARAMETER_TOWER.md)
+
 Research checkpoint, 10 December 2026. Assume full resolution of singularities as in the project. The examples below concern steps proposed *after* that input. Write K₀ = F_p((t)). An immediate extension preserves the value group and residue field. The fine valuation has v(t)=1.
 
 | Question tested | Outcome |

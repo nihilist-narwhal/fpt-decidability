@@ -1,5 +1,7 @@
 # Self-Audit of `next_phase/` — 2026-12-08
 
+> **Subsequent checkpoint, 10 December.** New proof drafts give point-or-exclusion certificates for the unmarked high-genus input and immediate transfer with one missing coarse residue direction under a defectless projection. The finite point tests do not revive Wave 46’s genus-one numerical claim or its marked approximation scheme. The infinite residue tower and wild genus-three examples delineate failures of fixed-parameter and fixed-precision arguments. [Curve draft](UNMARKED_CURVE_CERTIFICATE.md) · [Projection criterion](ONE_MISSING_DIRECTION.md) · [Infinite residue tower](INSEPARABLE_VISIBLE_PARAMETER_TOWER.md) · [Wild descent tests](WILD_CONSTANT_DESCENT_TESTS.md)
+
 > **10 December stress test.** Withdraw the unconditional geometric input for T3. The genus-one bound fails, but unmarked genus-at-least-two guarded complete intersections suffice for the conditional bivariate theorem. Full coarse residue transcendence degree gives existential transfer in all dimensions by coarsened AKE, independently of curve certificates. Fixed-parameter induction fails even on a conic; adaptive joint projection survives the degree-(p+1) surface test. [Proofs and precise open obligations](LATER_PROOF_STRESS_TEST.md)
 
 I re-checked every claim I (the coordinating agent) wrote in `next_phase/` today, since the notes had drifted into overclaiming. This file is the authoritative status list; individual notes now carry matching banners.

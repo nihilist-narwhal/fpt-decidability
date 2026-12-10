@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **Decisive one-product round (10 Dec).** A fixed quadratic test at depth $2m$ needs exactly $m+1$ scalar Fourier observations to distinguish its missing target. Every fixed polynomial gate over the prime field outside the affine additive class already represents arbitrary circuits. A transverse additive motion gives a positive transfer criterion and a compactness argument locates the remaining countermodel search at soluble singular limits. [Certificate audit](next_phase/ONE_PRODUCT_CERTIFICATE_AUDIT.md) · [Polynomial gate dichotomy](next_phase/FIXED_POLYNOMIAL_GATE.md)
+
 > **One multiplication already represents arbitrary circuits (10 Dec).** Distinct Frobenius coordinates pack any number of multiplication instructions into one product with additive side equations. Even fixing one packed operand can require recovering the entire original witness. [Reduction and proposed decisive test](next_phase/ONE_PRODUCT_UNIVERSALITY.md)
 
 > **Joint additive transfer (10 Dec).** A scalar projection detects any missed additive target in a standard truncated ring. A first-order separation scheme and scalar reflection then transfer arbitrary finite systems of additive polynomials, with shared inputs and mixed Frobenius heights, from the upper field to an elementary Laurent lower field. One mixed product already defeats the projection test. [Proof, lower hypotheses and limits](next_phase/JOINT_ADDITIVE_TRANSFER.md) · [Finite checks](lab/check_joint_additive_separation.py)

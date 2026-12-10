@@ -89,15 +89,17 @@ Equivalently, for $S\ne0$ in normalized coordinates $c=B/S^3$ (with $z_0=Z_0/S, 
 
 ## 4. Recognizing the certificate directly from the input
 
-Over standard input $(S,B)\in\mathbb F_3[[t]]^2$ (or over any elementary model via the Artin–Schreier reduction of $c=B/S^3$):
+Over standard input $(S,B)\in\mathbb F_3[[t]]^2$, the following digit description applies. For a nonstandard value of $v(S)$, Theorem 2 uses an attained best approximation; a standard-length digit loop need not reach it.
 1. **If $S=0$:** Remove all cube terms $t^{3j}$ from $B$ up to the first exponent $v$ not divisible by $3$ (giving $B^*=B-Z_0^3$). If $B^*=0$ or $v\equiv1\pmod3$, the fiber is soluble. If $v=3k+2$, absorb $[t^{3k+3}]B^*$ into $Z_0^3$ and compare the two single digits $[t^{3k+2}]B^*$ and $[t^{3k+4}]B^*$: equality $\iff$ (C2); otherwise soluble.
-2. **If $S\ne0$:** Form $c=B/S^3$ modulo $t$ (equivalently work integrally modulo $t^{3v(S)+1}$). Repeatedly strip the leading negative $3$-multiple exponent $-3k$ of $c$ by subtracting $c_{-3k}(t^{-3k}-t^{-k})$ (adding $c_{-3k}t^{-k}$ to $z_0$) until $v(c^*)\ge0$ or $v(c^*)\not\equiv0\pmod3$ (at most $v(S)$ steps; $O(\log v(S))$ for sparse $B$):
+2. **If $S\ne0$:** Form $c=B/S^3$ modulo $t$ (equivalently work integrally modulo $t^{3v(S)+1}$). Repeatedly strip the leading negative $3$-multiple exponent $-3k$ of $c$ by subtracting $c_{-3k}(t^{-3k}-t^{-k})$ (adding $c_{-3k}t^{-k}$ to $z_0$) until $v(c^*)\ge0$ or $v(c^*)\not\equiv0\pmod3$ (at most $v(S)$ leading-term cancellations):
    - $v(c^*)>0$ or ($v(c^*)<0$ and $v(c^*)\equiv1\pmod3$): **soluble**;
    - $v(c^*)=0$: **(C0)**;
    - $v(c^*)=-1$: check $[t^0]c^*\ne0\iff$ **(C1)**;
    - $v(c^*)=-(3k+1)\le -4$: check $[t^{1-3k}]c^*=[t^{-(3k+1)}]c^*\iff$ **(C2)** (note that absorbing $[t^{-3k}]c^*$ into $z_0$ adds to exponent $-k>1-3k$, leaving both tested digits unchanged!).
 
 Notice the calibration from the brief: even if a fiber like $S=t^{3^N}, B=t^{2\cdot 3^N}+t^{3\cdot 3^N}$ survives millions of digits or $N$ Artin–Schreier steps before failing, its explanation does **not** get harder — it is still one of the same three fixed one-line existential certificates, with $z_0=\sum_{j=0}^{N-1}t^{-3^j}$ absorbed into a single quantifier $\exists Z_0$.
+
+Sparsity of $B$ alone gives no logarithmic bound on this loop. Take $S=t^{3d}(1-t)$ and $B=t^{6d}$ for ordinary $d\ge1$. Then $c=t^{-3d}/(1-t^3)$ has coefficient one at each negative multiple of three starting at $-3d$. Cancelling any of those exponents adds a term only at an exponent $\ge-d$. Every multiple of three in $[-3d,-d)$ must therefore be cancelled individually. This takes at least $d-\lfloor d/3\rfloor$ iterations even though $S$ has two terms and $B$ has one. The three existential certificates remain the same.
 
 ## 5. Transferable mechanism and second families
 
@@ -129,3 +131,5 @@ The script independently checks:
 - **Exhaustive $S=0$ fiber check** modulo $t^6$ over all $729$ targets ($54$ missed, matching (C2));
 - **Explicit Hensel-lifted power-series solutions** modulo $t^{60}$ for the [HEIGHT_ONE_ADDITIVE_SURFACES.md](HEIGHT_ONE_ADDITIVE_SURFACES.md) test point $c=-(t^{-2}+2t^{-1})$ and $200$ randomized integral pairs $(S,B)\in\mathbb F_3[[t]]^2$;
 - **Explicit certificate witnesses** for nearby and Artin–Schreier-masked insoluble fibers approaching $(0,0)$.
+
+**Independent audit.** [Integral image verifier](../lab/check_mixed_surface_integral_image.py) uses NumPy to evaluate the original three-variable equation over $R=\mathbb F_3[t]/(t^7)$, and independently enumerates the existential witness sets of C0, C1 and C2 in that ring. On $S=1,t,t^2,0$ it compares all 2,187 target residues per choice. Respectively 729, 1,701, 1,971 and 2,025 targets are attained. In each case the three visible certificate sets are disjoint and their union equals the full complement. For $S=0$ these are claims at this precision: a target which survives can still have a failing lift at greater precision. The all-depth and nonstandard conclusions use Theorem 2.

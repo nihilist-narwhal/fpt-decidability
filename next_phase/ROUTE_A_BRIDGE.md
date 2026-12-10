@@ -1,5 +1,7 @@
 # Route A bridge: resolution / local uniformization ⇒ (R4), UKP ⇒ decidability of Th(F_p((t)), t)
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Status: working memo, 2026-12-08. I wrote it as an outside reader of the campaign repo and the cited sources. Nothing here is audited. I edited no existing repo file and committed nothing.*
 
 **Epistemic tags used throughout.**

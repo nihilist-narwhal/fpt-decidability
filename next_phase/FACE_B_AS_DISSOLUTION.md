@@ -1,5 +1,7 @@
 # Face B Test: Artin–Schreier Hypersurfaces in Immediate Extensions — Positive-Cut & Smooth-Pole Dissolution in All Dimensions (9 Dec 2026)
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Attacking Face B from [T3_AUDIT_AND_D2_FRONTIER.md](T3_AUDIT_AND_D2_FRONTIER.md): testing $V : y^p - y = P(x_1, \dots, x_r)/Q(x_1, \dots, x_r)$ over an immediate extension $E/K_1$ of henselian defectless valued fields of char $p$ with residue field $\mathbb{F}_p$.*
 
 Labels: ✅ proved here · 🟡 published citation hypothesis to double-check · ❓ open.

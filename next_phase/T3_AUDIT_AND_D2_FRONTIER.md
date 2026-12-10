@@ -1,5 +1,7 @@
 # Audit of `T3` (`Thm 46S.1`) & the Exact $d \ge 2$ Frontier for Full Decidability (9 Dec 2026)
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Continuation of [EXTREMALITY_IMMEDIATE_TEST.md](EXTREMALITY_IMMEDIATE_TEST.md). Labels: ✅ proved/audited here · 🟡 published citation to verify at source · ❓ open.*
 
 ---

@@ -1,5 +1,7 @@
 # Testing Big Idea #1: Extremality $\implies$ Immediate $\exists$-Closedness & Value-Group Splitting (9 Dec 2026)
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Goal: test the most promising path to full decidability of $\mathrm{Th}(\mathbb{F}_p((t)), t)$ under RoS — model completeness of an r.e. $T \subseteq \mathrm{Th}(\mathbb{F}_p((t)), t)$ via Robinson's test + Pillar 2 (closed by RoS) + L12 ([ROS_TO_FULL_THEORY.md](ROS_TO_FULL_THEORY.md)).*
 
 Labels: ✅ proved here, or standard with citation · ❌ disproved · 🟡 detail/citation to check · ❓ open.

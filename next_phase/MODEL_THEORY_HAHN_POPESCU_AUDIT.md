@@ -1,5 +1,7 @@
 # Pure Model-Theoretic & Valuation-Theoretic Fork Audit: Hahn Fields, Popescu Desingularization, and $\mathrm{qftp}$-Splitting for $\mathrm{Th}(\mathbb{F}_p((t)), t)$
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Audit completed 9 Dec 2026. Labels: ✅ proved here · 🟡 published citation / finite verification · ❌ disproved · ❓ open. Zero-float verification script: [`scripts/model_theory_hahn_popescu_audit.py`](scripts/model_theory_hahn_popescu_audit.py) (all 3 suites pass under `python3 -u -W error`).*
 
 ---

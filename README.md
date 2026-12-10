@@ -6,6 +6,10 @@
 > - **`next_phase/` (Dec 8–9 Strategic & Structural Audits — START HERE):** High-level, dimension-free, degree-free structural theorems, exact refutations of dead ends, and the sharpest live open edges (all backed by exact zero-float Python verifiers in `next_phase/scripts/` and the authoritative audit ledger in [`next_phase/SELF_AUDIT_2026-12-08.md`](next_phase/SELF_AUDIT_2026-12-08.md)).
 > - **Formal Harvest Canon (`core_spine/`, `phase1_ukp2/`, `phase2_ukp3/`, `phase4_r4_cf_engine/`, `notes/`, `audits/`):** `73,380` exact zero-float `STRICT_AST8 = 0` checks across 41 independent hostile-referee audit reports closing all-degree $\mathrm{UKP}_2$ (`T17`), curve transfer (`T3`), $D$-dim `FracCore`, all-dim discrete/Hahn-discrete `(R4)`, and broad $n=2,3$ families.
 
+> **Good reduction, including the transition case (proof draft).** Under the Run 36 hypotheses, restriction is injective on all p-primary torsors for an elliptic curve with good reduction at the coarsened valuation. [Transition proof and earlier cases](next_phase/TRANSITION_FROBENIUS_DESCENT.md)
+
+> **Run 36 follow-up.** Period-p torsors transfer for elliptic schemes with ordinary special fiber under the Run 36 hypotheses. The regular model of the wild test curve has genus 3 over the base field and its geometric normalization has genus 1. [Proof and scope](next_phase/ORDINARY_GOOD_REDUCTION_DESCENT.md)
+
 ---
 
 ## 0. Agent Research Prompt & Strategic Field Guide (Start Here)
@@ -47,7 +51,7 @@ OPERATING RULES:
    - Universal $\mathfrak{d}_{L'/K}$-independent, 100% $\lambda$-free polynomial `NC-1` (1-var Artin–Schreier non-covering) is proved with explicit computable constants $(c_0, C_0, B_R)$ across **every** finite extension $L'/K$ ([`next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md`](next_phase/NC1_LAMBDA_FREE_AND_ROUTE_B_VERDICT.md) Thms 1.1–1.2 ✅).
 2. **Everything without transcendence defect is closed:**
    - By `[Kuh16, Thm 1.3]` + Presburger purity, every extension without transcendence defect satisfies AKE$_\exists$ ([`next_phase/KUHLMANN_REDUCTION.md`](next_phase/KUHLMANN_REDUCTION.md) ✅).
-   - By Popescu (2025), every purely transcendental immediate extension satisfies $K_1 \preceq_\exists K_1(X_1^*, \dots, X_r^*)^h$.
+   - **Purely transcendental immediate extensions (citation correction).** Theorem 4 of Popescu, arXiv:2206.00472v9, states the arbitrary-arity smoothness input previously used here. An explicit one-generator Hahn-field construction conflicts with its unrestricted statement and a coefficient-dominance step in its proof. The example has a defective base. Arbitrary-arity transfer for the target defectless bases still needs an independent argument. [Primary-source check](next_phase/POPESCU_V9_SOURCE_CHECK.md) · [Why this affects the immediate case](next_phase/PURE_TRANSCENDENTAL_INPUT_SCOPE.md)
 3. **All-dimension Dependent Defect Elimination & Immediate Cut Reduction:**
    - In any immediate extension $E^*/K_1^*$ of `(A1)`-fields ($p$-basis $\{t\}$), passing to the $\lambda$-closure $F_\lambda = K_1^*\langle X^* \rangle_\lambda \subseteq E^*$ satisfies $E^* \cap ((F_\lambda^h)^{\mathrm{perf}})^h = F_\lambda^h$, eliminating **100% of dependent defect in all dimensions** and leaving purely **independent Artin–Schreier defect** ([`next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md`](next_phase/IMMEDIATE_DEFECT_AND_PERFECT_HULL_AUDIT.md) Thm 2.2 ✅).
    - Smooth polar hypersurfaces ($\nabla \bar{Q}(\bar{x}^*) \neq 0$) and all countable-cofinality cuts ($\Lambda = \mathbb{Z}$, $\Lambda = \gamma_0 + \mathbb{Z}$) are eliminated in all dimensions $r \ge 1$ ([`next_phase/FACE_B_AS_DISSOLUTION.md`](next_phase/FACE_B_AS_DISSOLUTION.md) Thms 1–2' & $\aleph_1$-saturated pairs ✅).

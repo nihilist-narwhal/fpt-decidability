@@ -1,5 +1,7 @@
 # Track 1: Immediate Artin–Schreier Defect, Perfect-Hull Audit, and `Q1`/`Q2` on $M = \overline{M_0} \cap E_1$
 
+> **Dependency update.** Arguments below invoking arbitrary-arity purely transcendental immediate transfer from Popescu require a replacement input. The supplied v9 statement and the obstruction in its one-generator proof are audited separately. [Source check and scope](POPESCU_V9_SOURCE_CHECK.md)
+
 *Deliverable archived 9 Dec 2026. Labels: ✅ proved here (or verified at source) · 🟡 sketch / published citation · ❌ disproved · ❓ open. Exact zero-float checks in [`scripts/test_immediate_defect_audit.py`](scripts/test_immediate_defect_audit.py) (all 4 suites pass).*
 
 ---

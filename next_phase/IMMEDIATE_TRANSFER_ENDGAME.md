@@ -1,5 +1,8 @@
 # What all-dimensional immediate transfer would buy
 
+> **Subsequent result.** The one-direction intermediate field can fail two-variable extremality in a nonconvex elementary Laurent pair. The algebraic Hahn intermediate field over the standard constants also fails it. [Counterexample](ONE_VALUE_DIRECTION_EXTREMALITY_COUNTEREXAMPLE.md) · [Review and scope](ONE_DIRECTION_COUNTEREXAMPLE_REVIEW.md)
+
+
 Work conditionally on the recorded resolution theorems and their existential decision consequence. Fix p. Write U(K) for the provisional assertion that K is existentially closed in **every henselian fine-immediate upper field** in the domain of the projective hierarchy. Use the fine henselian defectless hypotheses of that hierarchy. Where its upper fields have fewer axioms than its lower fields, retain that asymmetry. This note does not prove U(K).
 
 **Subsequent result.** A cofinal nonconvex embedding of actual Laurent models exhibits a mixed witness that keeps its transcendence defect under every immediate change of base. Finite tests nevertheless transfer in this example. [Mixed-rank sufficient conditions and factorization obstruction](BOUNDED_COVERS_AND_MIXED_VALUE_GROWTH.md#value-group-growth-with-two-different-outcomes)

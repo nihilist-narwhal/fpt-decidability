@@ -1,5 +1,8 @@
 # Adding one rational value direction at a time
 
+> **Subsequent result.** The one-direction intermediate field can fail two-variable extremality in a nonconvex elementary Laurent pair. The algebraic Hahn intermediate field over the standard constants also fails it. [Counterexample](ONE_VALUE_DIRECTION_EXTREMALITY_COUNTEREXAMPLE.md) · [Review and scope](ONE_DIRECTION_COUNTEREXAMPLE_REVIEW.md)
+
+
 The [nonconvex embedding problem](IMMEDIATE_TRANSFER_ENDGAME.md) asks how to use an immediate-transfer theorem when the upper field introduces values between lower ones. The intermediate-field strategy requires an intermediate field with the full upper value group that still satisfies the lower hypotheses of that theorem. We reduce **preservation of the lower hypotheses** to a single rational value direction, for defectlessness, extremality, and more generally the axioms specified below. The one-direction preservation assertion itself remains open.
 
 Work with a henselian defectless lower field $K$ inside a henselian upper field $E$ in characteristic $p$, with common residue $\mathbb F_p$, common $p$-basis $t$, and fine value groups that are $\mathbb Z$-groups with the same least positive value $v(t)=1$. Retain any additional ambient hypotheses of the particular immediate-transfer theorem. We may pass to a countably saturated elementary extension of the pair when testing a first-order counterexample. The construction needs no global multiplicative section.

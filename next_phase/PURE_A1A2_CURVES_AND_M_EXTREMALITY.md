@@ -1,5 +1,8 @@
 # Pure `(A1) + (A2)` All-Genus Curve Transfer, Smooth Genus-1 Quadric Intersections, and Extremality of $M$
 
+> **Subsequent result.** The one-direction intermediate field can fail two-variable extremality in a nonconvex elementary Laurent pair. The algebraic Hahn intermediate field over the standard constants also fails it. [Counterexample](ONE_VALUE_DIRECTION_EXTREMALITY_COUNTEREXAMPLE.md) · [Review and scope](ONE_DIRECTION_COUNTEREXAMPLE_REVIEW.md)
+
+
 *Verification:* [`scripts/pure_a1a2_curves_and_m_extremality.py`](scripts/pure_a1a2_curves_and_m_extremality.py) (`156` lines, exact `int`/`Fraction`, `python3 -u -W error`: **4/4 suites PASS**).  
 *Legend:* ✅ proved · 🟡 exact finite verification / cited theorem · ❌ disproved · ❓ open.
 

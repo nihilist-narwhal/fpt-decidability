@@ -39,6 +39,20 @@ Start at $h_0=1$ and put $h_{j+1}=D h_j+C+1$. The $k+1$ disjoint integer interva
 
 Integral translation preserves the least coefficient value by applying the translation and its inverse. Rescaling each variable by $t^h$ then raises it by at most $Dh$. Let $m'_i$ be the resulting least coefficient values. Normalize each transformed row to least coefficient value zero. Their product still has least coefficient value zero, since reduction modulo $t$ gives a product of nonzero polynomials. At one interpolation grid point the sum of their excess values over $m'_i$ is at most $C$. Each excess is nonnegative, so every row has value at most $m_i+Dh+C$ at this point. The loose bounds are respected, and the tight ones already held throughout the box. Take $B=Dh_k+C$. Constants, an empty list, and zero-dimensional cubes also admit direct tests.
 
+## A quantitative form of the precision bound
+
+For $s,k,D\ge1$ the bound $B$ above can be taken polynomial in the number of variables $s$, the number of rows $k$, and their maximum total degree $D$. Normalize Haar measure on $O^s$ to one. Put $H=\lfloor kD/(p-1)\rfloor+1$. A nonempty region defined just by the $k$ polynomial upper bounds in the $W$ coordinates has measure at least $p^{-sH}$, uniformly in coefficients and thresholds.
+
+In one variable a forbidden sublevel $v(P)>n$ for a nonzero polynomial is a union of at most $\deg P$ balls on $O$, except for the trivial constant cases. To see this, factor over the valued algebraic closure. For a point in the sublevel choose a closest root and take the closed ball about this root through the point. All root distances on that ball have valuation at least their previous values, so it stays in the sublevel. Balls from the same root are nested. Their union intersected with $O$ is a ball, possibly empty or a singleton. For a successful point $w$, each forbidden ball intersects at most one of the $(p-1)H$ siblings of its residue path down to depth $H$. Each sibling is a residue ball diverging from the path at one specific digit and occupies at least one depth-$H$ class. At most $kD$ forbidden balls cannot cover all siblings. Therefore **any** choice of one representative per depth-$H$ class contains a successful point. In several variables replace one coordinate at a time while preserving every upper bound. The Cartesian product of any such representative sets meets the region. Choose each representative uniformly in its class. The expected number of successful grid points is $p^{sH}$ times the measure of the region, proving the lower bound.
+
+For a polynomial $P$ of degree at most $D$ with least coefficient valuation zero, and any integer $u\ge1$,
+$$
+        \mu\{W:v(P(W))>sDu\}\le sD\,p^{-u}.
+$$
+In one variable the valuation in excess of the least coefficient value equals the sum of the root distances $v(W-\alpha)$ over integral geometric roots with multiplicity. This follows from Gauss multiplicativity applied to the factorization, since nonintegral roots contribute their own valuation at every integral input. Excess greater than $Du$ requires distance of valuation greater than $u$ to at least one root. Its intersection with $O$ has measure at most $p^{-u}$. For the induction choose one coefficient in the last variable which is a primitive polynomial in the preceding $s-1$ variables. By induction its value exceeds $(s-1)Du$ only on a set of measure at most $(s-1)D p^{-u}$. Elsewhere the specialized polynomial has least coefficient valuation at most $(s-1)Du$, so the one-variable bound applies in the last coordinate. Integration proves the displayed bound.
+
+Choose $u=sH+\lceil\log_p(ksD)\rceil+1$. The union of the $k$ regions where the respective polynomials exceed their least coefficient value by more than $B=sDu$ has measure at most $ksD p^{-u}<p^{-sH}$. Every nonempty set of successful witnesses therefore contains one that also satisfies the clipped bounds for this explicit $B$. This estimate applies inside the independent integral coordinates on each lattice; lattice volumes in the original coordinates can shrink with the radii.
+
 ## Eliminating all the scales
 
 On each affine piece first expand

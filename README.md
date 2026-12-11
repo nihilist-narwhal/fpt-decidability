@@ -4,6 +4,8 @@
 
 ## Current research
 
+One fixed isometry of the integral ball has an image on a fixed subgroup whose affine sections encode every integral polynomial system. In characteristic two, one moving scalar difference between two factors suffices. A separate reduction brings actual operand rank two within the conditional two-witness theorem. [Fixed isometry and moving coefficient](next_phase/ONE_MOVING_COEFFICIENT_ON_A_FROBENIUS_MAP.md) · [Exact rank reduction and curve assumption](next_phase/POSITIVE_VALUATION_TESTS_AT_FIXED_MULTIPLIER_RANK.md)
+
 A finite matrix test classifies monomial images of principal units inside affine additive systems. Every dependent case after normalization can encode exact multiplication, including a single reciprocal relation. [Statement, proof and limits](next_phase/MONOMIAL_IMAGES_IN_ADDITIVE_SYSTEMS.md)
 
 **How much can one digit decide?** Finite lists of digits of polynomial values admit uniform omission. This extends to rational functions whose denominators have bounded valuation spread on the input box. With unrestricted spread, one rational output digit already tests an entire polynomial congruence. Shared monomial congruences of arbitrary precision can be handled with finite digit observations, while one moving affine congruence on a monomial graph can encode general incidence. [Rational digit theorem](next_phase/RATIONAL_DIGIT_TESTS_WITH_UNIT_DENOMINATORS.md) · [Shared monomials](next_phase/SHARED_MONOMIAL_CONGRUENCES_WITH_DIGIT_PROBES.md) · [Boundary for affine observations](next_phase/DIGIT_OBSERVATIONS_WITH_AFFINE_VALUATION_GUARDS.md)

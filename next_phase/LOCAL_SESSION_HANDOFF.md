@@ -8,6 +8,8 @@ The objective is full first-order decidability of $(\mathbb F_p((t)),t)$ for fix
 
 ## Where to resume
 
+One fixed isometry of the integral ball has an image on a fixed subgroup whose affine sections encode every integral polynomial system. In characteristic two, one moving scalar difference between two factors suffices. A separate reduction brings actual operand rank two within the conditional two-witness theorem. [Fixed isometry and moving coefficient](ONE_MOVING_COEFFICIENT_ON_A_FROBENIUS_MAP.md) · [Exact rank reduction and curve assumption](POSITIVE_VALUATION_TESTS_AT_FIXED_MULTIPLIER_RANK.md)
+
 Read the [monomial image classification](MONOMIAL_IMAGES_IN_ADDITIVE_SYSTEMS.md) first. It gives a finite test for every fixed integer exponent matrix, with an exact multiplication encoding on the dependent side, including negative rational power relations. The independently scaled case uses a test on column prefixes. The next proof question is whether one can recognize and simplify the specific affine side equations in a dependent instance. The matrix alone can retain the whole problem.
 
 - The [strategy review](PROOF_STRATEGY_SELF_REVIEW.md) explains how parameter-preserving existential omission would finish the logical proof. Sentence-level decidability could also follow from a weaker argument. The missing theorem is a procedure covering arbitrary joint constraints.

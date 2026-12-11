@@ -4,6 +4,12 @@ These reports preserve the original hypotheses, links to proofs and records of f
 
 ## Existential images and coverage
 
+One arbitrary quadratic lower bound can coexist with simultaneous polynomial upper bounds and affine valuation constraints on all its witnesses. A descent on the number of coordinates retains the entire ball allowed at each step. [Mixed-guard proof](ONE_QUADRATIC_AND_SEVERAL_FAVORABLE_GUARDS.md) · [Unit-invariant scales](ELIMINATING_UNIT_INVARIANT_SCALES.md)
+
+A single tame power on principal units, or a single reciprocal near one, can already test a general quadratic circuit between two independently generated Frobenius sets. An elimination by unit matrix pivots can return the original polynomial unchanged. Fixed tame input gates have a positive image theorem; one varying tame family recovers the full decision difficulty. [Tame power and circuits](READ_ONCE_ARITHMETIC_AND_A_TAME_POWER.md) · [Reciprocal](ONE_RECIPROCAL_ON_DEEP_PRINCIPAL_UNITS.md) · [Multiplier rank and the elimination cycle](CARTIER_RANK_OF_A_PACKED_MULTIPLIER.md) · [Fixed and varying gates](TAME_PHASES_AND_UNBOUNDED_CENTERS.md)
+
+Neon's review gives an all-scales obstruction to nonlinear digitwise proof checkers under resolution and a pair of quadratics that defeats all constant pencils. The pure-power-only promise and general joint omission remain open. [Review, block extension and norm application](REVIEW_OF_NEON_PRECISION_CHECKERS.md)
+
 An exponent-matrix criterion eliminates a whole nonlinear witness block in arbitrary dimension. One invariant equal to $p$ can already carry general field multiplication. A Hensel precision theorem isolates a diverging-allowance certificate sufficient for full decidability. A projective pivot handles one quadratic in every characteristic. Arbitrary polynomial upper bounds can also be eliminated jointly on moving affine lattices. [Nonlinear witness checkpoint](NONLINEAR_WITNESS_CHECKPOINT.md)
 
 Under resolution, four-block truth with an existential first block has an effective analytic upper bound. A countable field obtained from iterated hyperjumps agrees through four blocks with its parameters retained. A factorial-digit example rules out encoding every effectively open predicate by two field blocks. [Statements and proofs](FOUR_BLOCK_SENTENCES_AND_OPEN_TESTS.md)

@@ -59,4 +59,6 @@ Only Presburger quantifiers over the radii and upper bounds remain. Eliminate th
 
 ## What remains for the full theory
 
+Upper tests have a genuine limitation even for one variable. Over every prime the polynomial $X^2-t^{2N+1}$ has least coefficient valuation zero. The two terms have different valuation parity at every nonzero input. Its only attained odd valuation is $2N+1$, which is arbitrarily far above zero. Thus replacing an upper test by a parity test already invalidates the uniform clipping conclusion.
+
 The arbitrary polynomial rows enter through upper bounds on their valuations. Moving a witness to make such a polynomial vanish to *higher* precision can destroy the upper bound, which is precisely the behavior the finite-precision lemma avoids. Compiling a general circuit requires positive congruences on independent nonlinear outputs. The theorem allows some such outputs when their valuations have certified affine descriptions. The [single quadratic projective recursion](QUADRATIC_WITH_POLYNOMIAL_PRECISION.md) handles an arbitrary common quadratic numerator through a different argument. A general rule for simultaneous nonlinear lower bounds remains open.

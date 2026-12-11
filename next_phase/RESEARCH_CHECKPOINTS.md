@@ -6,6 +6,8 @@ These reports preserve the original hypotheses, links to proofs and records of f
 
 An exponent-matrix criterion eliminates a whole nonlinear witness block in arbitrary dimension. One invariant equal to $p$ can already carry general field multiplication. A Hensel precision theorem isolates a diverging-allowance certificate sufficient for full decidability. A projective pivot handles one quadratic in every characteristic. Arbitrary polynomial upper bounds can also be eliminated jointly on moving affine lattices. [Nonlinear witness checkpoint](NONLINEAR_WITNESS_CHECKPOINT.md)
 
+Under resolution, four-block truth with an existential first block has an effective analytic upper bound. A countable field obtained from iterated hyperjumps agrees through four blocks with its parameters retained. A factorial-digit example rules out encoding every effectively open predicate by two field blocks. [Statements and proofs](FOUR_BLOCK_SENTENCES_AND_OPEN_TESTS.md)
+
 The two-block decision problem can be concentrated at one exceptional value on a projective line. A comparison of two explicit wild maps explains why their common leading angular image and logarithmic differential do not decide coverage. The positive results include tame or transverse strata in all dimensions and exact elimination of a normal variable for a class with moving wild cancellations. [Wild fibers and the remaining proof obligation](WILD_FIBER_CHECKPOINT.md)
 
 

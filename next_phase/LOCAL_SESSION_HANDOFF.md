@@ -1,0 +1,17 @@
+# Continue the Laurent-field research locally
+
+The objective is full first-order decidability of $(\mathbb F_p((t)),t)$ for fixed $p$, under the project's standing full resolution hypothesis. The full theorem is open. The target is a credible Markdown proof through all degrees, dimensions and quantifier alternations. The working estimate of success is about 52%, a personal assessment. Prioritize results that could sharply change that assessment in either direction.
+
+## Restart prompt for local Codex
+
+> Read this handoff, the linked proofs, and the README of the local fpt-decidability checkout. Continue the decidability research under full RoS. Use independent agents for different bottlenecks. Prefer a general simplification theorem or a counterexample to a proposed proof step over another bounded-degree case. Check results against earlier repo work, distinguish proved claims from conjectures, and checkpoint checked findings on main. For compute-heavy work use the local machine. Check whether the external deep-packing lab has already returned results before duplicating it. Report promptly if a finding changes the proof architecture.
+
+## Where to resume
+
+- The [strategy review](PROOF_STRATEGY_SELF_REVIEW.md) explains how parameter-preserving existential omission would finish the logical proof. Sentence-level decidability could also follow from a weaker argument. The missing theorem is a procedure covering arbitrary joint constraints.
+- The [one-ball reduction](ONE_MISSING_BALL_AT_A_SMOOTH_MAP.md) shows that the ability to improve a known approximation by a single digit can already encode an arbitrary feasibility problem, even for everywhere smooth maps. The [extremality argument](OMISSION_NEAR_FROBENIUS_PACKING.md) gives an actual improving step for a structured family.
+- The [scalar all-precision argument](SCALAR_PACKING_WITH_A_MOVING_LINEAR_TERM.md) balances an arbitrarily small derivative against the packing terms. [Two coupled outputs](TWO_COUPLED_PACKINGS_WITH_A_LINEAR_TERM.md) can store and read back an arbitrary polynomial, defeating the unrestricted vector extension even with a unit linear coefficient.
+- The [constant-coefficient theorem](FINITE_CONSTANT_COEFFICIENT_CONSTRAINTS.md) handles a fixed finite number of prescribed polynomial output digits at arbitrary positions. A Fourier estimate forces either coverage of every pattern or a linear combination that depends on boundedly many input digits and removes one constraint. This also handles a polynomial target modulo an additive image of bounded residue-field codimension. The main unsolved issue is a precision parameter that asks for an unbounded number of digits at once. A valuable next test is whether an unsatisfied instance in an explicitly identified family must admit a bounded list of annihilators, or must instead produce a provably simpler residual system. The two-output encoding is an adversarial example for any proposed hypothesis.
+- For local SAT and exact enumeration, the [external lab prompt](EXTERNAL_LAB_DEEP_PACKING_CONTACT.md) specifies two coupled quartic packing maps, a proved missing target, a scaling identity, and what qualifies as a result. The prompt was supplied to the user. Whether another machine has started the experiment is unverified.
+
+The reference checkout for the separate perfect-hull proof is nihilist-narwhal/fpt-hull-decidability. Most current work needs only fpt-decidability.

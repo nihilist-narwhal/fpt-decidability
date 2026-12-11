@@ -4,6 +4,8 @@
 
 ## Current research
 
+**The remaining arithmetic question can be posed for one smooth hypersurface.** Under the standing resolution hypothesis, universal–existential truth in the Laurent field is equivalent to coverage by families of single smooth projective hypersurfaces. They can have degree $d$ and a number of homogeneous variables arbitrarily close in ratio to $d^2$, above which a point is automatic. A uniform existential test for an empty fiber in these families would settle full decidability. This test remains open. [Proof route and gap](next_phase/DECISION_ROUTE_THROUGH_SMOOTH_QUADRICS.md) · [Single-hypersurface reduction](next_phase/SINGLE_HYPERSURFACE_AT_THE_C2_BOUND.md) · [Equivalence with all finite truncations](next_phase/FIELD_AND_TRUNCATION_TWO_BLOCK_EQUIVALENCE.md)
+
 **Existential images in every dimension and degree.** Under the standing resolution hypothesis, a proof draft gives a uniform decision method for whether the successful inputs of a polynomial system contain an open ball. The hypotheses allow arbitrary parameters and a shared witness for all equations. A dimension and multiplicity argument also terminates when one follows exceptional fibers. A ball around one *prescribed* point already encodes whether every input has a witness. Effective coverage by smooth images remains open. [Round results and next question](next_phase/PROJECTION_AND_COVERAGE_CHECKPOINT.md) · [Projection and interior proofs](next_phase/INSEPARABLE_PROJECTION_DECREASE.md)
 
 | Approach | What the work establishes | Where the argument stops |

@@ -2,6 +2,10 @@
 
 These reports preserve the original hypotheses, links to proofs and records of failed approaches. Several entries describe proof drafts. The [project overview](../README.md) gives the current open questions.
 
+## Existential images and coverage
+
+An all-dimensional projection procedure decides nonempty interior under the standing resolution hypothesis and produces a uniform existential formula with parameters free. Prescribing the center of the ball already captures arbitrary universal–existential coverage. The same round records the results of six parallel investigations and their independent checks. [Round checkpoint](PROJECTION_AND_COVERAGE_CHECKPOINT.md) · [Projection theorem](INSEPARABLE_PROJECTION_DECREASE.md)
+
 ## Arithmetic and valuation representatives
 
 **What survives field quantification.** Precise valuation representatives have a uniform length bound for affine additive conditions at every auxiliary quantifier depth, including nested moving thresholds. Independent proofs cover witnesses entering linearly with rational output-dependent coefficients, projections from prime-to-$p$ Kummer towers, and simultaneous Laurent Artin–Schreier pencils with separate root witnesses. These are exclusions for one possible encoding of arithmetic. Full decidability remains open. [Additive proof](ADDITIVE_PROJECTIONS_AND_VALUATION_REPRESENTATIVES.md) · [Moving valuations](PROJECTED_LINEAR_VALUATION_COMPARISONS.md) · [Tame curves](RAMIFIED_CURVE_REPRESENTATIVE_BOUND.md) · [Wild pencils](THIN_LAURENT_PENCILS.md) · [Logic and finite substitution](WHAT_THE_REPRESENTATIVE_TEST_CAN_DECIDE.md) · [Partial divisibility test](PARTIAL_RECIPROCAL_MARKERS_AND_DIVISIBILITY.md)

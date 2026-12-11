@@ -4,6 +4,8 @@
 
 ## Current research
 
+**Existential images in every dimension and degree.** Under the standing resolution hypothesis, a proof draft gives a uniform decision method for whether the successful inputs of a polynomial system contain an open ball. The hypotheses allow arbitrary parameters and a shared witness for all equations. A dimension and multiplicity argument also terminates when one follows exceptional fibers. A ball around one *prescribed* point already encodes whether every input has a witness. Effective coverage by smooth images remains open. [Round results and next question](next_phase/PROJECTION_AND_COVERAGE_CHECKPOINT.md) · [Projection and interior proofs](next_phase/INSEPARABLE_PROJECTION_DECREASE.md)
+
 | Approach | What the work establishes | Where the argument stops |
 | --- | --- | --- |
 | Transfer between valued fields | Finite polynomial and valuation tests transfer on several families, including an additive surface where both the scale and the solution must move. | General immediate transfer and the passage between models with nonconvex value-group inclusions remain open. [Transfer program](next_phase/IMMEDIATE_TRANSFER_ENDGAME.md) · [Joint replacement proof](next_phase/JOINT_REPLACEMENT_ON_THE_ADDITIVE_SURFACE.md) · [Counterexample to fixing the scale](next_phase/ONE_DIRECTION_COUNTEREXAMPLE_REVIEW.md) |

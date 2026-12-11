@@ -4,6 +4,8 @@
 
 ## Current research
 
+Every fixed projection with independent product terms has a computable finite membership table for rational coefficients. Letting a single operator coefficient tend to zero across these projections can encode the full omission problem. [Regular witnesses and the one-parameter limit](next_phase/REGULAR_FIBERS_AND_A_DEGENERATING_PROJECTION.md)
+
 One fixed isometry of the integral ball has an image on a fixed subgroup whose affine sections encode every integral polynomial system. In characteristic two, one moving scalar difference between two factors suffices. A separate reduction brings actual operand rank two within the conditional two-witness theorem. [Fixed isometry and moving coefficient](next_phase/ONE_MOVING_COEFFICIENT_ON_A_FROBENIUS_MAP.md) · [Exact rank reduction and curve assumption](next_phase/POSITIVE_VALUATION_TESTS_AT_FIXED_MULTIPLIER_RANK.md)
 
 A finite matrix test classifies monomial images of principal units inside affine additive systems. Every dependent case after normalization can encode exact multiplication, including a single reciprocal relation. [Statement, proof and limits](next_phase/MONOMIAL_IMAGES_IN_ADDITIVE_SYSTEMS.md)

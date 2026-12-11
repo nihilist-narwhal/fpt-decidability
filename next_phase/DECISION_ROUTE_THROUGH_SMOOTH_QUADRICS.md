@@ -17,6 +17,8 @@ The missing step can be tested even on a **single smooth projective hypersurface
 
 The quadratic range has an unconditional boundary. For $s$ homogeneous quadrics in $V>4s$ variables, a nonzero common point always exists. Under resolution the two-block problem retains its full difficulty arbitrarily close to this ratio from below. The difference $4s-V$ can grow, and smooth empty examples exist at equality. [Proof of both bounds](QUADRATIC_COVERAGE_THRESHOLD.md)
 
+The same two-block difficulty occurs at one exceptional rational value of a map to the projective line. In one construction the source is rational and the multiplicity at every rational point of the exceptional fiber is exactly $p$. Another construction gives smooth geometrically integral intersections of quadrics away from a finite geometric exceptional set. There is a positive decision theorem at tame or transverse strata, and certain wild stationary fibers have an exact additive test. [Curve reductions, proof obligations and examples](WILD_FIBER_CHECKPOINT.md)
+
 ## Evidence at the remaining step
 
 * **Small-dimensional fibers.** Finite algebras admit explicit absence certificates. Geometric fibers of dimension at most one admit an effective existential absence formula conditional on the earlier bounded unmarked curve certificate. This includes varying singular or affine fibers and arbitrary parameter dimension. That dependence on a geometric proof draft is extra to the resolution input. [Finite fibers](FINITE_FIBER_ROOT_CERTIFICATES.md) · [Curve fibers](COVERAGE_WITH_CURVE_FIBERS.md)

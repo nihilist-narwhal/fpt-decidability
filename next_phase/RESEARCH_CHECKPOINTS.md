@@ -4,6 +4,9 @@ These reports preserve the original hypotheses, links to proofs and records of f
 
 ## Existential images and coverage
 
+The two-block decision problem can be concentrated at one exceptional value on a projective line. A comparison of two explicit wild maps explains why their common leading angular image and logarithmic differential do not decide coverage. The positive results include tame or transverse strata in all dimensions and exact elimination of a normal variable for a class with moving wild cancellations. [Wild fibers and the remaining proof obligation](WILD_FIBER_CHECKPOINT.md)
+
+
 The two-block field problem reduces to the same two blocks over every finite truncation, and to a single smooth projective hypersurface near the automatic-point bound. Uniform empty-fiber certificates for this restricted class would complete the full proof. The research ledger records the open step, the bounded-fiber results, the obstruction to selecting witnesses, and the comparison with Fehm’s global-field work. [Decision route](DECISION_ROUTE_THROUGH_SMOOTH_QUADRICS.md) · [Single hypersurface](SINGLE_HYPERSURFACE_AT_THE_C2_BOUND.md) · [Finite truncations](FIELD_AND_TRUNCATION_TWO_BLOCK_EQUIVALENCE.md)
 
 An all-dimensional projection procedure decides nonempty interior under the standing resolution hypothesis and produces a uniform existential formula with parameters free. Prescribing the center of the ball already captures arbitrary universal–existential coverage. The same round records the results of six parallel investigations and their independent checks. [Round checkpoint](PROJECTION_AND_COVERAGE_CHECKPOINT.md) · [Projection theorem](INSEPARABLE_PROJECTION_DECREASE.md)

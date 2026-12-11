@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **Nonconvex value groups.** For the intermediate-field strategy, preservation of defectlessness and fine extremality reduces to adjoining one coherent value direction at a time. The one-direction case and general immediate transfer remain open. [Reduction and exact hypotheses](next_phase/ONE_VALUE_DIRECTION_SECTION_REDUCTION.md)
+
 > **Simultaneous mixed corrections (10 Dec).** Separated Frobenius powers plus arbitrary products of distinct variables admit finite omission certificates for a single equation, in unbounded dimension and degree across the family. A lower square can create an entirely singular residue fiber. In characteristic two these fibers can realize every independent vertex set of a Boolean cube. [Theorem, sharp examples and quotient checks](next_phase/MULTIAFFINE_FROBENIUS_CONTACT.md)
 
 > **Audit of uniform mixed-cubic transfer (10 Dec).** Four competing valuation thresholds explain why joint corrections cannot repair a certified obstruction. The same proof handles the singular fiber and arbitrary unit parts; an integral change of variables extends it to both mixed cubic monomials together. [Audit, hypotheses and checks](next_phase/MIXED_CUBIC_THRESHOLD_AUDIT.md)

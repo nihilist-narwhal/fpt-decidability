@@ -2,6 +2,8 @@
 
 [Proof map under full resolution of singularities — established steps, work in progress, and the two open transfer theorems](next_phase/DECIDABILITY_PROOF_MAP.svg)
 
+> **Finite valuation representatives and arithmetic.** One fixed formula selecting sufficiently precise representatives across arbitrarily long finite valuation intervals would define natural-number multiplication, even with changing parameters and nonunique representatives. Every quantifier-free family has an explicit degree bound. [Criterion, proof and remaining question](next_phase/FINITE_VALUATION_REPRESENTATIVES_AND_ARITHMETIC.md)
+
 > **Moving the scale and the solution together.** For the two-input additive row with a rationally independent scale value, all finite polynomial and valuation conditions on the solution tuple transfer under the stated field hypotheses, including a prescribed finite coherent root prefix. The three-input case leaves two free coordinates. In the separate characteristic-two norm problem, six fixed lines can miss a whole ball of targets. [Moving-scale proof](next_phase/MOVING_SCALE_CARTIER_CHARTS.md) · [Explicit replacement](next_phase/JOINT_REPLACEMENT_ON_THE_ADDITIVE_SURFACE.md) · [Four-variable lab](next_phase/TWO_FREE_AXIS_LINE_LAB.md) · [Sentence-level alternative](next_phase/SENTENCE_TRANSFER_AND_TRUNCATION_SPECTRA.md)
 
 > **Review of characteristic-two singular contacts.** A two-coordinate critical point gives an exact parity test. One-variable rational valuation tests then give uniform omission certificates for all three-variable binary-norm branches. The proposed repeating quartic also has an exact image on its origin branch. [Review and proofs](next_phase/CHAR2_SINGULAR_CONTACT_REVIEW.md)

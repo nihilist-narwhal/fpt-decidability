@@ -4,6 +4,8 @@
 
 ## Current research
 
+A finite matrix test classifies monomial images of principal units inside affine additive systems. Every dependent case after normalization can encode exact multiplication, including a single reciprocal relation. [Statement, proof and limits](next_phase/MONOMIAL_IMAGES_IN_ADDITIVE_SYSTEMS.md)
+
 **How much can one digit decide?** Finite lists of digits of polynomial values admit uniform omission. This extends to rational functions whose denominators have bounded valuation spread on the input box. With unrestricted spread, one rational output digit already tests an entire polynomial congruence. Shared monomial congruences of arbitrary precision can be handled with finite digit observations, while one moving affine congruence on a monomial graph can encode general incidence. [Rational digit theorem](next_phase/RATIONAL_DIGIT_TESTS_WITH_UNIT_DENOMINATORS.md) · [Shared monomials](next_phase/SHARED_MONOMIAL_CONGRUENCES_WITH_DIGIT_PROBES.md) · [Boundary for affine observations](next_phase/DIGIT_OBSERVATIONS_WITH_AFFINE_VALUATION_GUARDS.md)
 
 **A compact coverage test and a joint correction.** Neon's example defeats finite algebraic witness selections around a singular line. Extremality nevertheless proves its coverage at every scale, including nonstandard scales. The same correction works for coupled nonlinear perturbations of Frobenius packing with a stated Jacobian condition. [Branch review](next_phase/REVIEW_OF_NEON_COMPACT_COVERAGE_BRANCH.md) · [Proof and precision range](next_phase/OMISSION_NEAR_FROBENIUS_PACKING.md)

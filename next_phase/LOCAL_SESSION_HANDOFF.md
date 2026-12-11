@@ -8,6 +8,8 @@ The objective is full first-order decidability of $(\mathbb F_p((t)),t)$ for fix
 
 ## Where to resume
 
+Read the [monomial image classification](MONOMIAL_IMAGES_IN_ADDITIVE_SYSTEMS.md) first. It gives a finite test for every fixed integer exponent matrix, with an exact multiplication encoding on the dependent side, including negative rational power relations. The independently scaled case uses a test on column prefixes. The next proof question is whether one can recognize and simplify the specific affine side equations in a dependent instance. The matrix alone can retain the whole problem.
+
 - The [strategy review](PROOF_STRATEGY_SELF_REVIEW.md) explains how parameter-preserving existential omission would finish the logical proof. Sentence-level decidability could also follow from a weaker argument. The missing theorem is a procedure covering arbitrary joint constraints.
 - The [one-ball reduction](ONE_MISSING_BALL_AT_A_SMOOTH_MAP.md) shows that the ability to improve a known approximation by a single digit can already encode an arbitrary feasibility problem, even for everywhere smooth maps. The [extremality argument](OMISSION_NEAR_FROBENIUS_PACKING.md) gives an actual improving step for a structured family.
 - The [scalar all-precision argument](SCALAR_PACKING_WITH_A_MOVING_LINEAR_TERM.md) balances an arbitrarily small derivative against the packing terms. [Two coupled outputs](TWO_COUPLED_PACKINGS_WITH_A_LINEAR_TERM.md) can store and read back an arbitrary polynomial, defeating the unrestricted vector extension even with a unit linear coefficient.

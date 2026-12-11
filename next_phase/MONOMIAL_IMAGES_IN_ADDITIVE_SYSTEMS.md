@@ -1,0 +1,49 @@
+# Which monomial images can be eliminated in additive systems?
+
+Fix a prime $p$, let $K=\mathbb F_p((t))$, $O=\mathbb F_p[[t]]$ and $H=1+tO$. For a fixed integer matrix $B$, introduce one tuple $w=x^B$ with hidden $x\in H^n$. Outside this condition the variables $x$ occur only through $w$. Allow any finite simultaneous system of affine additive equations in the outputs and additional integral unknowns. An additive term is a sum of coefficient multiples of $p$-powers of individual unknowns. Field parameters are retained. Congruences of named precision are included by adding an integral slack variable.
+
+**Dichotomy.** Delete zero rows, divide each remaining row by the greatest common power of $p$ in its entries, then identify identical integer rows. If the resulting rows are independent modulo $p$, substitution reduces the whole system to an affine additive system. Otherwise there is a fixed system of affine additive equations that uses the monomial map just once and defines the graph of multiplication on $O$. This gives an effective finite test for every fixed integer matrix. The second conclusion is an equivalence of expressive power with general integral polynomial incidence. Decidability of the full theory remains open.
+
+## Independence and projection
+
+A deleted row outputs $1$. If an original row is $p^e b$, use an auxiliary output $W$ for $b$ and set the original output equal to $W^{p^e}$. Frobenius is injective, so any constraints imposed on the new outputs are sound in either direction. Equal normalized rows use the same auxiliary output. If the distinct rows are independent modulo $p$, Smith normal form gives a surjection onto the product of one copy of $H$ per row. Integer unimodular operations act invertibly, and every power prime to $p$ is an automorphism of $H$ by Hensel's lemma. Substituting $W=1+tU$ for independent $U\in O$ finishes the reduction. Uniform existential omission for the resulting system follows from [additive duality](../notes/fpt_fusion_cartier_adjoint_duality_wave66.md).
+
+Otherwise choose a minimal dependent row set of size $k$. Its mod-$p$ rank is $k-1$ and its unique relation modulo $p$ has full support. Leaving every other row unrestricted projects the image onto the image of this submatrix. Its rational rank is $k$ or $k-1$. In rank $k$, exactly one Smith invariant is divisible by $p$, and the image condition is $\prod W_i^{r_i}\in H^q$ for a fixed power $q=p^b>1$. In rank $k-1$ the condition is $\prod W_i^{r_i}=1$. Here $r$ is the last row of a unimodular output change in Smith form. In both cases it reduces to the unique mod-$p$ relation up to scalar, so every $r_i$ is a unit modulo $p$. All other Smith invariants act surjectively.
+
+## A Smith invariant divisible by the characteristic
+
+Fix all but two outputs at $1$. In $H/H^q$ the condition becomes $W_2=W_1^c$ with $1\le c<q$ and $c\equiv-r_1/r_2\pmod q$. For integral $L,R,S$, impose
+$$
+ W_1=1+tR^q,\qquad W_2=\sum_{j<q}t^j C_j^q,\qquad C_0=1+tL,\qquad C_1=c(R+tS).
+$$
+In the field, $W_2=W_1^c U^q$ for some $U\in H$. The $q$-power slots are independent. Slot zero forces $U=C_0$ and slot one forces $C_1=cUR$. Hence $S=LR$. Conversely, for $S=LR$, take $C_j=\binom cj UR^j$ for $j\le c$ and zero otherwise. All outside equations are affine additive.
+
+## An exact rational power relation
+
+Fix all but two outputs at $1$, choosing a pair for which $\gamma=-r_1/r_2\ne1$. For $k=2$ equality would make the two normalized rows identical. For $k\ge3$ three nonzero rational numbers cannot be pairwise negatives. Thus $W_2=W_1^\gamma$, with numerator and denominator prime to $p$. The following constructions encode exact powers, including when $\gamma$ is negative.
+
+Write $F=K^Q$ for a sufficiently large $p$-power $Q$. Evaluation at $t$ on $F[T]$ has kernel $(T^Q-t^Q)$. We may prescribe $W_1=P(t)$ and $W_2=A(t)$ with fixed degree bounds and coefficients in $O^Q$ using affine additive equations and fresh integral variables. Prescribing a coefficient to be a named $Q$th power times a field constant in $\mathbb F_p$ is also affine additive.
+
+**Positive ratio.** Write $\gamma=n/m$ in lowest positive terms. Take $Q>mn$, degrees at most $m,n$ respectively, and $P(0)=A(0)=1$. The relation $P(t)^n=A(t)^m$ is an identity of formal polynomials by the degree bound. Unique factorization in $F[T]$, normalizing factors to have constant term one, gives $P=B^m$, $A=B^n$ for $B=1+vT$. Prescribe $[T]P=mX^Q$, so $v=X^Q$. One of $s=m,n$ exceeds one. In the corresponding power $B^s$ we can read a coefficient $\binom{s}{D}X^{QD}$ with $\binom{s}{D}\ne0$ modulo $p$ and either $D=2$ with $p$ odd, or $D=1+h$ with $h=p^j>1$. Indeed if the units digit of $s$ is at least two take $D=2$. Otherwise take the first nonzero higher digit and use Lucas's theorem. Prescribing that coefficient to equal $\binom{s}{D}Z^Q$ defines $Z=X^D$. Every $X\in O$ gives the required principal unit outputs and integral coefficient witnesses.
+
+**Negative ratio.** Write $\gamma=-n/m$ in lowest positive terms. Choose $Q=p^k$ sufficiently large and $d,e>0$ with $nd+me=Q$. For odd $p$ require $d\equiv2\pmod p$, and for $p=2$ require $d\equiv3\pmod 4$. Such a $d$ exists in a bounded positive interval independently of $Q$ by solving $nd\equiv Q\pmod m$ and applying the Chinese remainder theorem. Take $\deg P\le d$, $\deg A\le e$, $P(0)=1$. Now $P(t)^n A(t)^m=1$ implies the polynomial identity
+$$
+ P(T)^n A(T)^m=1+c(T^Q-t^Q),\qquad c\in F .
+$$
+For $c=0$ both factors are constant. Otherwise the right side has degree $Q$ and just one root over an algebraic closure. Hence $P$ has degree $d$ and equals $(1+vT)^d$. Its linear coefficient $dv$ puts $v$ in $F$. For $c=0$ the same expression holds with $v=0$. Prescribe this coefficient to be $dX^Q$, and prescribe coefficient $D=2$ for odd $p$ or $D=3$ for $p=2$ to be $\binom dD Z^Q$. The binomial coefficient is nonzero, so $Z=X^D$. Conversely take $P=(1+X^QT)^d$ and $A=u^Q(1+X^QT)^e$, where $u\in H$ is the unique solution of $u^m=(1+tX^Q)^{-1}$. These have integral $Q$-power coefficients, evaluate in $H$, and satisfy the required identity at $t$.
+
+**Recover multiplication from the extracted power.** Choose a second $p$-power $J>D$. For $D=1+h$, $h>1$, set $X=L^J+t(R^h)^J$. In $X^{1+h}=X X^h$, slot one over $K^J$ is $((LR)^h)^J$. Prescribe it to be $(S^h)^J$. For $D=2$ with $p$ odd, use $X=L^J+tR^J$ and prescribe slot one to equal $(2S)^J$. Every other slot is an unconstrained $J$th power coefficient, integral for integral inputs. This proves the graph equivalence. The [one-product packing argument](ONE_PRODUCT_UNIVERSALITY.md) now combines any finite circuit into one use of this graph. This part of the result is exact and uses no resolution assumption.
+
+## Different radii on different input units
+
+Write $H_d=1+t^d O$. Sort the input columns by their required depths, grouping ties, and let $B_h$ be the prefix ending at the group with depth $d_h$. The image equals the product of the images of $B_h$ acting on inputs of common depth $d_h$. Each original column occurs at its required depth. Extra copies at deeper depths can be absorbed into that original input.
+
+If every prefix passes the row test above, its image at that depth has the form $1+L_h$. Here $L_h$ consists of tuples whose entries are $U_{\pi(i)}^{p^{e_i}}$ according to that prefix's normalization, with independent $U_j\in t^{d_h}O$ and zeros on absent rows. The proof by Smith form works on $H_{d_h}$ as well. Every product of earlier factors belongs to the unrestricted principal-unit image of the later prefix. Its coordinates therefore have compatible principal-unit roots on each of the later row classes. Multiplication by this tuple coordinatewise carries $L_h$ bijectively to itself, by multiplying each independent $U_j$ by its corresponding unit. Induction now gives the full image as $1+\sum_h L_h$. Visible nonzero scale parameters can generate each ideal in these expressions. Only their order of valuation enters the choice of prefixes.
+
+When radii vary independently, testing all column subsets is sufficient for every ordering. If some subset fails, setting the other inputs to $1$ realizes its multiplication encoding. If singleton balls are unavailable and all witnesses range over compact boxes, a uniform existential *omission* test at arbitrary finite depths still yields omission for the singleton restriction. For each fixed parameter tuple, if witnesses existed with the extra inputs arbitrarily close to $1$, the nested nonempty compact solution sets would intersect in a singleton-restricted solution. Thus omission at the singleton restriction is equivalent to omission at some finite depth, expressible by existentially choosing a nonzero scale. This uses closed side conditions. It gives no a priori bound on that depth.
+
+For instance, the rows $(1,0),(p+1,1)$ form a unimodular matrix. With both input units unrestricted every pair of principal units occurs. Fixing the second input at $1$ leaves the graph of $x\mapsto x^{p+1}$, which already encodes exact multiplication in an affine additive system. The rows $(1,0),(1,1)$ pass the test on every subset. Their apparent dependency on the first column disappears because its two restricted rows are identical.
+
+## What remains
+
+The test decides when this particular monomial substitution eliminates arbitrary additive side equations. On the other side, replacing a polynomial system by the classified monomial map can preserve the entire original problem. A general proof still needs a way to handle the *particular* equations presented, or a sentence-level argument that avoids uniform omission. The [earlier exponent matrix result](EXPONENT_MATRICES_AND_ONE_WILD_MULTIPLICATION.md) also treats inputs of arbitrary valuation and other Boolean tests on the independent side. The theorem here concerns a monomial image on principal units inside a simultaneous affine additive system.

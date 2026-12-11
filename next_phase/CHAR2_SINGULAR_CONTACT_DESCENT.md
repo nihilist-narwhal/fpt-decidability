@@ -1,5 +1,7 @@
 # Quadratic Collapse and Critical-Point Parity Jumps After Characteristic-Two Singular Contacts
 
+> **Subsequent review.** The parity theorem and the three worked families check out. The review proves finite omission certificates for every three-variable F3 branch under one-variable extremality and gives exact images for the displayed quartic repetition, including its origin branch. It also clarifies the scope of the F1 classification. [Proofs and independent checks](CHAR2_SINGULAR_CONTACT_REVIEW.md)
+
 ## Summary
 
 This note answers what constrains the evolution of an all-singular residue fiber in characteristic two for a single integral equation with separated top Frobenius powers, an arbitrary multiaffine correction, and lower additive powers on occupied axes:
